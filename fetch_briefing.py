@@ -188,13 +188,12 @@ def call_gemini(api_key: str, prompt: str):
     payload = json.dumps({
         "contents": [{"parts": [{"text": prompt}]}],
         "generationConfig": {
-            "responseMimeType": "application/json",
-            "temperature": 0.2
+            "responseMimeType": "application/json"
         }
     }).encode("utf-8")
 
     last_err = None
-    for model in ("gemini-2.5-flash", "gemini-2.0-flash"):
+    for model in ("gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-4-hydrogen"):
         endpoint = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={api_key}"
         try:
             req = urllib.request.Request(endpoint, data=payload, headers={"Content-Type": "application/json"})
@@ -204,7 +203,6 @@ def call_gemini(api_key: str, prompt: str):
             last_err = exc
             continue
     raise RuntimeError(f"All Gemini endpoints failed: {last_err}")
-
 
 def synthesize_briefing(indices, articles):
     api_key = os.environ["GEMINI_API_KEY"]
