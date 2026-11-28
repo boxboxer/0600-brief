@@ -1,6 +1,160 @@
 {
-  "generated_ist": "Initial Cockpit Check \u00b7 Ready for 06:00 AM IST",
-  "atis_code": "INFO ALPHA",
+  "generated_ist": "28 Nov 2026 · 11:15 PM IST",
+  "atis_code": "INFO FOXTROT",
+  "motorsport_schedule": [
+    {
+      "series": "F1",
+      "session": "Qualifying",
+      "ist_time": "Saturday, 10:30 PM IST"
+    },
+    {
+      "series": "MotoGP",
+      "session": "Race",
+      "ist_time": "Sunday, 6:30 PM IST"
+    }
+  ],
+  "items": [
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "IPO Platform",
+      "headline": "SEBI Weighs Dedicated Trading Platform for Pre-IPO Shares",
+      "summary": "SEBI is examining the creation of a specialized trading platform exclusively limited to shares of companies preparing for an initial public offering. Chairman Tuhin Kanta Pandey noted that a formal consultation paper will be released soon to address the rapid growth of India's primary market.",
+      "takeaway": "This framework could vastly improve pre-listing liquidity and valuation discovery for institutional investors tracking upcoming mega-IPOs.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "FPI Flows",
+      "headline": "HSBC Reports Broad-Based Rebound for Indian Markets in November",
+      "summary": "Indian financial markets staged a strong recovery in November, reversing months of underperformance against emerging market peers. Falling crude oil prices, a correction in global AI investments, and renewed foreign portfolio inflows significantly improved overall investor sentiment.",
+      "takeaway": "Large-cap heavyweights and financial sector leaders are positioned to absorb returning FII liquidity as global asset allocators rebalance portfolios.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Nifty Resistance",
+      "headline": "Dalal Street Week Ahead: Nifty Eyes Consolidation Near 26,000–26,300 Hurdle",
+      "summary": "The Nifty declined 0.75% over the past week, facing firm overhead resistance near the 26,000 mark. Analysts recommend a selective, stock-specific approach while IT, banking, and financial services continue to lead sectoral performance.",
+      "takeaway": "Traders should prepare for extended range-bound consolidation before any definitive breakout towards the 26,300 ceiling.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Exchange Rankings",
+      "headline": "NSE Overtakes LSE and Deutsche Boerse to Become 3rd Largest Listed Exchange",
+      "summary": "The National Stock Exchange has vaulted past major European counterparts in valuation metrics, backed by high operating margins. Market experts emphasize its long-term appeal tied directly to India's expanding retail and institutional participation.",
+      "takeaway": "Secular volume growth cements NSE's premier standing as a core infrastructure asset class within domestic portfolios.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/nse-overtakes-lse-and-deutsche-boerse-to-become-3rd-largest-listed-exchange-should-you-buy-nse-shares-for-longterm-11795859823253.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Fiscal Efficiency",
+      "headline": "NITI Aayog to Audit 49 National Missions for Spending Efficiency",
+      "summary": "NITI Aayog has initiated a comprehensive review to evaluate the fiscal impact and execution efficacy of 49 major national government programs. The assessment will determine whether specific schemes should be sustained, restructured, consolidated, or terminated.",
+      "takeaway": "Rigorous expenditure rationalization will directly influence central budgetary allocations and medium-term fiscal deficit targets.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/niti-aayog-to-assess-49-national-missions-for-impact-spending-efficiency-126112800545_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Inflation Risks",
+      "headline": "Finance Ministry Flags Weather and Seasonal Pressures on Q3FY27 Inflation",
+      "summary": "The Monthly Economic Review for November 2026 highlights that while Q3FY27 growth momentum remains resilient, retail inflation faces upward risks. Policymakers point to food and non-food demand surges driven by festive periods and the ongoing wedding season.",
+      "takeaway": "Persistent inflationary pressures complicate the Reserve Bank of England/India trajectory, keeping real interest rate calculations sensitive to supply shocks.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Geopolitics & Energy",
+      "headline": "Iran Implements 'Double Tapping' Strategy to Deter Tanker Traffic in Strait of Hormuz",
+      "summary": "At least six commercial vessels have been subjected to repeat missile strikes over the past two months in the strategic Strait of Hormuz. The targeted military tactic is designed to severely disrupt maritime shipping lanes and escalate regional insurance premiums.",
+      "takeaway": "Persistent Persian Gulf choke-point volatility directly threatens global energy supplies, stoking refined product costs and seasonal holiday transport inflation.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "F1 Aero & Regulations",
+      "headline": "FIA Explores DRS Return Alongside Push-to-Pass for 2026 V8 Regulations",
+      "summary": "As the FIA finalizes the 2.1-litre turbocharged V8 power unit framework featuring reduced electrical components for 2026, overtaking mechanisms remain under intense review. Engineers are actively testing a combination of DRS retreads and push-to-pass protocols to maintain competitive racing deltas.",
+      "takeaway": "Power unit architecture shifts will force aerodynamic departments to radically alter drag packages and energy recovery harvesting strategies.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "F1 Cost Cap",
+      "headline": "Williams F1 Confirms Minor 2025 Cost Cap Breach Totaling £627,000",
+      "summary": "The Grove-based Formula 1 constructor was found to have committed a minor overspend breach of £627,000 for the 2025 season. The discrepancy stemmed directly from a legal interpretation gap between team accountants and FIA adjudicators regarding corporate restructuring and asset migration into a new limited liability partnership.",
+      "takeaway": "Strict financial regulations continue to trip up legacy outfits undergoing corporate reorganization, highlighting compliance vulnerabilities in modern motorsport engineering.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Civil Aviation Safety",
+      "headline": "FAA Investigates Wing-Clipping Incident Between Two American Airlines Jets at Reagan Airport",
+      "summary": "Two American Airlines commercial aircraft clipped wings while actively taxiing for takeoff at Reagan National Airport. The Federal Aviation Administration confirmed zero injuries resulted from the ground incident, though an immediate operational safety probe has commenced.",
+      "takeaway": "Ground control bottlenecks and tarmac congestion continue to plague high-density U.S. hubs, keeping aviation insurers and carrier safety boards on high alert.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Technical",
+      "headline": "Pirelli Confronts Extreme 100% Tyre Wear in 15 Laps at Lusail Circuit",
+      "summary": "Pirelli's pre-event simulations faced severe strain as free practice sessions in Qatar revealed extreme tread degradation reaching 100% wear within just 15 laps. Consequently, race control enforced a strict maximum stint limit of 27 laps per compound set for safety compliance.",
+      "takeaway": "Thermal degradation extremes at abrasive circuits force strict multi-stop strategic iterations, heavily penalizing high-downforce setups that overdrive front axle loads.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Governance",
+      "headline": "Liberty Media and Series Bosses Schedule High-Level Strategy Summit with MotoGP Teams",
+      "summary": "Liberty Media President Derek Chang alongside F1 and MotoGP CEOs Stefano Domenicali and Carmelo Ezpeleta are convening a major stakeholder summit near Valencia. Executives will present the long-term commercial roadmap and entertainment architecture for MotoGP's future direction.",
+      "takeaway": "Commercial integration under Liberty Media ownership signals an aggressive push toward broadcast monetization and global audience expansion for two-wheeled premier racing.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Corporate Litigations",
+      "headline": "OpenAI Counter-Sues Apple Over Alleged Systematic Trade Secret Theft",
+      "summary": "The ChatGPT developer has filed a formal counter-suit against tech titan Apple, alleging the unlawful acquisition of proprietary trade secrets through a former employee. The legal escalation deepens corporate friction within the generative artificial intelligence sector.",
+      "takeaway": "Heightened IP litigation between mega-cap technology firms underscores the ruthless race for foundational AI talent and proprietary model architectures.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Judicial & Ecclesiastical",
+      "headline": "Knanaya Community Members Petition Supreme Court Challenging Kerala High Court Endogamy Verdict",
+      "summary": "Litigants from the Knanaya community have formally approached the Supreme Court of India against a prior Kerala High Court ruling on endogamous marriage rules. Petitioners argue that the judicial precedent infringes upon foundational ecclesiastical autonomy and internal community traditions.",
+      "takeaway": "The apex court's eventual review will set crucial constitutional boundaries regarding the interplay between civil judiciary oversight and religious community personal laws.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/kerala/knanaya-community-members-move-supreme-court-against-kerala-hc-verdict-on-endogamy/article71755391.ece"
+    }
+  ],
   "indices": {
     "india": [
       {
@@ -23,101 +177,63 @@
       },
       {
         "name": "INDIA VIX",
-        "value": "14.82",
-        "change": "+3.40%",
-        "up": true
+        "value": "16.55",
+        "change": "-1.75%",
+        "up": false
       }
     ],
     "global": [
       {
         "name": "S&P 500",
         "value": "7,297.49",
-        "change": "+1.60%",
+        "change": "+1.34%",
         "up": true
       },
       {
         "name": "NASDAQ",
         "value": "24,129.50",
-        "change": "+2.31%",
+        "change": "+1.67%",
         "up": true
       },
       {
         "name": "DOW JONES",
         "value": "50,774.94",
-        "change": "+1.18%",
+        "change": "+1.51%",
         "up": true
       },
       {
         "name": "NIKKEI 225",
-        "value": "58,640.38",
-        "change": "+1.98%",
+        "value": "58,711.11",
+        "change": "+2.11%",
         "up": true
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+2.45%",
+        "change": "+1.72%",
         "up": true
       },
       {
         "symbol": "HAL",
-        "change": "+1.88%",
+        "change": "+3.35%",
         "up": true
       },
       {
         "symbol": "INFOSYS",
-        "change": "+1.32%",
-        "up": true
+        "change": "-2.68%",
+        "up": false
+      },
+      {
+        "symbol": "RELIANCE",
+        "change": "-0.97%",
+        "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "-0.64%",
+        "change": "-0.55%",
         "up": false
       }
     ]
-  },
-  "motorsport_schedule": [],
-  "items": [
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "NSE Institutional Flows",
-      "headline": "Defense & Capital Goods Outperform as FPIs Rotate Into Domestic Capex",
-      "summary": "Nifty India Defence gained 1.9% on strong institutional block volume even as benchmark indices consolidated ahead of monthly derivatives expiry.",
-      "takeaway": "Order-book visibility across state-owned aerospace and electronics suppliers continues to insulate earnings multiples from global rate volatility.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "RBI Liquidity & G-Sec",
-      "headline": "10-Year G-Sec Yield Holds Near 7.27% Amid Tight Overnight Call Rates",
-      "summary": "Sovereign bond auction demand remained selective with primary dealers absorbing supply cleanly while overnight WACR stayed anchored near the policy repo corridor.",
-      "takeaway": "Banks are prioritizing short-duration T-bills over long-dated sovereign paper ahead of the upcoming MPC liquidity guidance.",
-      "source": "Reserve Bank of India",
-      "url": "https://www.rbi.org.in"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Civil & Defense Aerospace",
-      "headline": "Indian MRO & Commercial Launch Ecosystem Accelerates Capacity Expansion",
-      "summary": "Domestic airframe maintenance facilities and private launch-vehicle integrators expanded hangar and propulsion test infrastructure under updated DGCA and IN-SPACe frameworks.",
-      "takeaway": "Localizing widebody C-checks and small-satellite launch cadence reduces foreign exchange outflow for Indian carriers and payload operators.",
-      "source": "FlightGlobal",
-      "url": "https://www.flightglobal.com"
-    },
-    {
-      "category": "motorsport",
-      "priority": true,
-      "tag": "F1 & Endurance Tech",
-      "headline": "FIA Tightens Active Aero & Power-Unit Energy Recovery Scrutineering",
-      "summary": "Technical directives clarified front-and-rear wing flap actuation tolerances and MGU-K deployment telemetry checks ahead of upcoming rounds.",
-      "takeaway": "Teams running aggressive low-drag straight-line trim face stricter plank and flap-deflection load tests during post-qualifying parc ferm\u00e9.",
-      "source": "Formula 1",
-      "url": "https://www.formula1.com"
-    }
-  ]
+  }
 }
