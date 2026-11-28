@@ -1,0 +1,46 @@
+name: 0600 IST ATIS Morning Brief
+
+on:
+  schedule:
+    - cron: '30 0 * * *' # 00:30 UTC = 6:00 AM IST every day
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-flight-deck:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Fetch Tier-1 Intel & Market Radar
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python fetch_briefing.py
+
+      - name: Publish updated briefing.json
+        run: |
+          git config user.name "0600-atis-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add briefing.json
+          git commit -m "ATIS Update: 06:00 AM IST Briefing" || exit 0
+          git push
+
+      - name: Send 06:00 AM IST Phone Push Notification
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          APP_URL: ${{ secrets.APP_URL }}
+        run: |
+          curl -H "Title: 0600 ATIS · Cleared for Takeoff" \
+               -H "Priority: high" \
+               -H "Click: $APP_URL" \
+               -H "Tags: airplane,chart_with_upwards_trend" \
+               -d "Equities, RBI Macro, Aerospace & Motorsport brief is live." \
+               https://ntfy.sh/$NTFY_TOPIC
