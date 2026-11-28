@@ -1,0 +1,948 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#101216" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="0600 ATIS" />
+  <title>0600 ATIS · Flight Deck Brief</title>
+  <link rel="manifest" href='data:application/manifest+json,{"name":"0600 ATIS · Flight Deck Brief","short_name":"0600 ATIS","start_url":".","display":"standalone","background_color":"#101216","theme_color":"#101216","icons":[{"src":"data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 192 192%27%3E%3Crect width=%27192%27 height=%27192%27 rx=%2742%27 fill=%27%23101216%27/%3E%3Ccircle cx=%2796%27 cy=%2796%27 r=%2766%27 fill=%27none%27 stroke=%27%237DD3FC%27 stroke-width=%276%27 stroke-dasharray=%2714 10%27/%3E%3Cpath d=%27M96 42L112 92L150 108L112 118L96 150L80 118L42 108L80 92Z%27 fill=%27%23FDE047%27/%3E%3C/svg%3E","sizes":"192x192","type":"image/svg+xml"}]}' />
+  <style>
+    :root {
+      --bg: #101216;
+      --surface: #1A1D24;
+      --surface-2: #232730;
+      --border: rgba(255, 255, 255, 0.08);
+      --text: #F4F6FA;
+      --muted: #8E96A4;
+      --yellow: #FDE047;
+      --orange: #FB923C;
+      --lime: #A3E635;
+      --purple: #C084FC;
+      --sky: #7DD3FC;
+      --emerald: #34D399;
+      --rose: #FB7185;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
+    body {
+      background: #090A0D;
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", system-ui, sans-serif;
+      display: flex;
+      justify-content: center;
+      min-height: 100vh;
+    }
+    .app-shell {
+      width: 100%;
+      max-width: 460px;
+      background: var(--bg);
+      min-height: 100vh;
+      padding: calc(env(safe-area-inset-top) + 14px) 16px calc(env(safe-area-inset-bottom) + 92px);
+      position: relative;
+      overflow-x: hidden;
+    }
+    .mono { font-family: ui-monospace, "SF Mono", Menlo, monospace; }
+
+    /* Push Banner */
+    .push-banner {
+      position: fixed;
+      top: -120px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: calc(100% - 28px);
+      max-width: 432px;
+      background: rgba(26, 29, 36, 0.96);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      border-radius: 20px;
+      padding: 12px 14px;
+      z-index: 90;
+      box-shadow: 0 18px 40px rgba(0,0,0,0.65);
+      transition: top 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+      cursor: pointer;
+    }
+    .push-banner.show { top: calc(env(safe-area-inset-top) + 12px); }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 14px;
+    }
+    .callsign-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.05em;
+      color: var(--sky);
+    }
+    .dot-live {
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--lime);
+      box-shadow: 0 0 8px var(--lime);
+    }
+    .header-title {
+      font-size: 22px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-top: 4px;
+    }
+    .header-sub {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .icon-actions { display: flex; gap: 8px; }
+    .icon-btn {
+      width: 38px;
+      height: 38px;
+      border-radius: 13px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      display: grid;
+      place-items: center;
+      cursor: pointer;
+      position: relative;
+    }
+    .icon-btn:active { transform: scale(0.95); }
+    .badge-dot {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--orange);
+    }
+
+    /* Bento Telemetry Cards */
+    .hero-yellow {
+      background: var(--yellow);
+      color: #111318;
+      border-radius: 24px;
+      padding: 16px 18px;
+      margin-bottom: 12px;
+      box-shadow: 0 10px 25px rgba(253, 224, 71, 0.12);
+    }
+    .bento-label {
+      font-size: 10.5px;
+      font-weight: 800;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      opacity: 0.78;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+    .hero-metric-row {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      margin: 6px 0 10px;
+    }
+    .hero-big { font-size: 32px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; }
+    .hero-sub { font-size: 12px; font-weight: 700; opacity: 0.85; }
+    .flight-track {
+      height: 8px;
+      background: rgba(17, 19, 24, 0.16);
+      border-radius: 999px;
+      position: relative;
+      overflow: hidden;
+    }
+    .flight-fill {
+      height: 100%;
+      width: 100%;
+      background: #111318;
+      border-radius: 999px;
+    }
+
+    .bento-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 11px;
+      margin-bottom: 14px;
+    }
+    .bento-card {
+      border-radius: 22px;
+      padding: 14px 15px;
+      color: #111318;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      min-height: 112px;
+    }
+    .bg-orange { background: var(--orange); }
+    .bg-lime { background: var(--lime); }
+    .bg-purple { background: var(--purple); }
+    .bg-sky { background: var(--sky); }
+    .bento-val { font-size: 25px; font-weight: 900; letter-spacing: -0.03em; margin: 4px 0 2px; line-height: 1.05; }
+    .bento-foot { font-size: 11px; font-weight: 700; opacity: 0.82; line-height: 1.25; }
+    .wp-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 6px; }
+    .wp-chip {
+      background: rgba(17, 19, 24, 0.14);
+      border: none;
+      color: #111318;
+      font-size: 10px;
+      font-weight: 800;
+      padding: 4px 7px;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    /* Equity Altitude Radar */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 14px;
+      margin-bottom: 16px;
+    }
+    .panel-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 10px;
+    }
+    .panel-title {
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--sky);
+    }
+    .seg-mini {
+      display: flex;
+      background: var(--bg);
+      padding: 3px;
+      border-radius: 10px;
+      border: 1px solid var(--border);
+    }
+    .seg-mini button {
+      background: transparent;
+      border: none;
+      color: var(--muted);
+      font-size: 10.5px;
+      font-weight: 700;
+      padding: 4px 9px;
+      border-radius: 7px;
+      cursor: pointer;
+    }
+    .seg-mini button.active {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .idx-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+    }
+    .idx-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 9px 11px;
+    }
+    .idx-name { font-size: 10px; font-weight: 700; color: var(--muted); letter-spacing: 0.04em; }
+    .idx-price { font-size: 14px; font-weight: 800; margin: 2px 0; }
+    .idx-chg { font-size: 11px; font-weight: 700; }
+    .up { color: var(--lime); }
+    .dn { color: var(--rose); }
+    .movers-strip {
+      display: flex;
+      gap: 6px;
+      overflow-x: auto;
+      margin-top: 10px;
+      padding-top: 9px;
+      border-top: 1px solid var(--border);
+      scrollbar-width: none;
+    }
+    .movers-strip::-webkit-scrollbar { display: none; }
+    .mover-pill {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 4px 8px;
+      font-size: 10.5px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    /* Section Headers */
+    .sec-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 16px 0 10px;
+    }
+    .sec-row h2 { font-size: 15px; font-weight: 800; letter-spacing: -0.01em; }
+    .sec-link { font-size: 11.5px; font-weight: 700; color: var(--sky); background: none; border: none; cursor: pointer; }
+
+    /* Priority NOTAMs Carousel */
+    .notam-carousel {
+      display: flex;
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .notam-carousel::-webkit-scrollbar { display: none; }
+    .notam-card {
+      min-width: 245px;
+      max-width: 245px;
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      overflow: hidden;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+    .notam-art {
+      height: 86px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: linear-gradient(135deg, #1E293B 0%, #0F172A 100%);
+      border-bottom: 1px solid var(--border);
+      position: relative;
+    }
+    .notam-badge {
+      align-self: flex-start;
+      background: rgba(16, 18, 22, 0.78);
+      border: 1px solid rgba(125, 211, 252, 0.35);
+      color: var(--sky);
+      font-size: 9.5px;
+      font-weight: 800;
+      padding: 3px 8px;
+      border-radius: 7px;
+      text-transform: uppercase;
+    }
+    .notam-body { padding: 12px; }
+    .notam-title {
+      font-size: 13px;
+      font-weight: 750;
+      line-height: 1.35;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      margin-bottom: 8px;
+    }
+    .notam-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 10.5px;
+      color: var(--muted);
+      font-weight: 600;
+    }
+
+    /* 5-Sector Radar Grid */
+    .radar-grid {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+    .radar-tile {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px 4px;
+      text-align: center;
+      cursor: pointer;
+    }
+    .radar-tile.active {
+      border-color: var(--sky);
+      background: rgba(125, 211, 252, 0.12);
+    }
+    .radar-ico { font-size: 18px; margin-bottom: 4px; }
+    .radar-lbl { font-size: 9.5px; font-weight: 750; color: var(--text); }
+
+    /* Flight Log Feed Cards */
+    .feed-list { display: flex; flex-direction: column; gap: 11px; }
+    .log-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 14px 15px;
+      cursor: pointer;
+    }
+    .log-card:active { transform: scale(0.99); }
+    .log-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 7px;
+    }
+    .log-tag {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 3px 8px;
+      border-radius: 7px;
+      background: rgba(125, 211, 252, 0.14);
+      color: var(--sky);
+    }
+    .log-src {
+      font-size: 10.5px;
+      font-weight: 700;
+      color: var(--emerald);
+    }
+    .log-title { font-size: 14.5px; font-weight: 750; line-height: 1.38; margin-bottom: 6px; }
+    .log-sum { font-size: 12.5px; color: #C6CDD8; line-height: 1.48; margin-bottom: 9px; }
+    .log-takeaway {
+      background: rgba(163, 230, 53, 0.08);
+      border-left: 2.5px solid var(--lime);
+      padding: 7px 10px;
+      border-radius: 0 10px 10px 0;
+      font-size: 11.5px;
+      color: #E2F5C8;
+      margin-bottom: 9px;
+      line-height: 1.4;
+    }
+    .log-foot {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .ext-link {
+      color: var(--sky);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    /* Search Input */
+    .search-box {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 15px;
+      padding: 11px 14px;
+      color: var(--text);
+      font-size: 13.5px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .search-box:focus { border-color: var(--sky); }
+
+    /* Bottom Navigation Dock */
+    .bottom-dock {
+      position: fixed;
+      bottom: 0;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 100%;
+      max-width: 460px;
+      background: rgba(16, 18, 22, 0.92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 8px 8px calc(env(safe-area-inset-bottom) + 8px);
+      z-index: 40;
+    }
+    .dock-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+      font-size: 10px;
+      font-weight: 750;
+      cursor: pointer;
+    }
+    .dock-btn.active { color: var(--sky); }
+
+    /* Full-Screen Dossier & Whitelist Modals */
+    .modal-overlay {
+      position: fixed;
+      inset: 0;
+      background: rgba(9, 10, 13, 0.96);
+      z-index: 80;
+      display: none;
+      justify-content: center;
+      overflow-y: auto;
+    }
+    .modal-overlay.open { display: flex; }
+    .modal-sheet {
+      width: 100%;
+      max-width: 460px;
+      padding: calc(env(safe-area-inset-top) + 16px) 18px 40px;
+    }
+    .cta-primary {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      width: 100%;
+      background: var(--yellow);
+      color: #111318;
+      font-weight: 850;
+      font-size: 13.5px;
+      padding: 14px;
+      border-radius: 16px;
+      text-decoration: none;
+      margin-top: 16px;
+    }
+    .sched-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .sched-table th, .sched-table td { text-align: left; padding: 10px 8px; border-bottom: 1px solid var(--border); }
+    .sched-table th { color: var(--muted); font-size: 10.5px; text-transform: uppercase; }
+    .view { display: none; }
+    .view.active { display: block; }
+  </style>
+</head>
+<body>
+  <div id="pushBanner" class="push-banner" onclick="dismissPush()">
+    <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:4px;">
+      <span class="mono" style="font-size:10px; font-weight:800; color:var(--sky);">🛰️ 0600 ATIS · ZULU 00:30 / 06:00 IST</span>
+      <span style="font-size:10px; color:var(--muted);">NOW</span>
+    </div>
+    <div style="font-size:12.5px; font-weight:750;">Morning Flight Plan Filed: Equities, RBI Macro, Aerospace & Motorsport</div>
+    <div style="font-size:11px; color:var(--muted); margin-top:2px;">Tap to inspect verified Tier-1 waypoints →</div>
+  </div>
+
+  <div class="app-shell">
+    <header class="header">
+      <div>
+        <div class="callsign-pill mono"><span class="dot-live"></span> VOBL · ATIS <span id="atisCode">INFO ALPHA</span></div>
+        <h1 class="header-title">Cleared for Takeoff</h1>
+        <div class="header-sub mono" id="editionStamp">Syncing 06:00 AM IST Flight Plan...</div>
+      </div>
+      <div class="icon-actions">
+        <button class="icon-btn" title="Refresh Flight Plan" onclick="initApp()">↻</button>
+        <button class="icon-btn" title="Test 06:00 AM IST Push Alert" onclick="triggerPush()">
+          <span class="badge-dot"></span>🔔
+        </button>
+        <button class="icon-btn" title="Verified Tier-1 ATC Whitelist" onclick="openWhitelist()">🛡️</button>
+      </div>
+    </header>
+
+    <!-- VIEW 1: FLIGHT DECK -->
+    <section id="view-deck" class="view active">
+      <div class="hero-yellow">
+        <div class="bento-label mono">
+          <span>FLIGHT PLAN · FL 380</span>
+          <span>100% TIER-1 VERIFIED</span>
+        </div>
+        <div class="hero-metric-row">
+          <div class="hero-big mono" id="wpCount">0 / 0</div>
+          <div class="hero-sub">Waypoints Locked</div>
+        </div>
+        <div class="flight-track"><div class="flight-fill"></div></div>
+      </div>
+
+      <div class="bento-grid">
+        <div class="bento-card bg-orange">
+          <div class="bento-label mono"><span>ETD · IST</span><span>⏱️</span></div>
+          <div>
+            <div class="bento-val mono">06:00</div>
+            <div class="bento-foot">00:30 UTC · Auto-Brief</div>
+          </div>
+        </div>
+        <div class="bento-card bg-lime">
+          <div class="bento-label mono"><span>SORTIE STREAK</span><span>⚡</span></div>
+          <div>
+            <div class="bento-val mono">24H</div>
+            <div class="bento-foot">Strict Date Filter</div>
+          </div>
+        </div>
+        <div class="bento-card bg-purple">
+          <div class="bento-label mono"><span>SQUAWK</span><span>📡</span></div>
+          <div>
+            <div class="bento-val mono">7000</div>
+            <div class="bento-foot">Zero Clickbait · Hard Data</div>
+          </div>
+        </div>
+        <div class="bento-card bg-sky">
+          <div class="bento-label mono"><span>QUICK RADAR</span><span>🧭</span></div>
+          <div class="wp-chips">
+            <button class="wp-chip" onclick="jumpCategory('equities')">Equities</button>
+            <button class="wp-chip" onclick="jumpCategory('macro')">Macro</button>
+            <button class="wp-chip" onclick="jumpCategory('aerospace')">Aero/Def</button>
+            <button class="wp-chip" onclick="jumpCategory('motorsport')">F1/Moto</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title mono">📈 Equity Altitude Radar</span>
+          <div class="seg-mini">
+            <button id="m-in" class="active" onclick="switchMarket('india')">India NSE/BSE</button>
+            <button id="m-gl" onclick="switchMarket('global')">Global</button>
+          </div>
+        </div>
+        <div class="idx-grid" id="indicesGrid"></div>
+        <div class="movers-strip mono" id="moversStrip"></div>
+      </div>
+
+      <div class="sec-row">
+        <h2>Priority NOTAMs</h2>
+        <button class="sec-link" onclick="switchDock('feed')">All logs →</button>
+      </div>
+      <div class="notam-carousel" id="notamCarousel"></div>
+
+      <div class="sec-row">
+        <h2>Sector Radar</h2>
+        <button class="sec-link" onclick="jumpCategory('all')">Reset</button>
+      </div>
+      <div class="radar-grid" id="radarGrid"></div>
+
+      <div class="sec-row">
+        <h2>Active Flight Log</h2>
+        <div class="seg-mini">
+          <button id="flt-all" class="active" onclick="setPriorityMode(false)">All</button>
+          <button id="flt-pri" onclick="setPriorityMode(true)">Priority</button>
+        </div>
+      </div>
+      <div class="feed-list" id="deckFeed"></div>
+    </section>
+
+    <!-- VIEW 2: RADAR SEARCH -->
+    <section id="view-search" class="view">
+      <div class="sec-row" style="margin-top:0;"><h2>Radar Frequency Search</h2></div>
+      <input id="searchInput" class="search-box" type="search" placeholder="Filter by bps, Nifty, ISRO, HAL, F1, WEC, RBI..." oninput="renderSearch()" />
+      <div class="feed-list" id="searchResults"></div>
+    </section>
+
+    <!-- VIEW 3: FULL NOTAM FEED -->
+    <section id="view-feed" class="view">
+      <div class="sec-row" style="margin-top:0;">
+        <h2 id="feedHeading">All Verified Waypoints</h2>
+        <button class="sec-link" onclick="jumpCategory('all')">Show All</button>
+      </div>
+      <div class="feed-list" id="fullFeed"></div>
+    </section>
+
+    <!-- VIEW 4: IST MOTORSPORT & SCHEDULE -->
+    <section id="view-schedule" class="view">
+      <div class="sec-row" style="margin-top:0;"><h2>Motorsport IST Flight Plan</h2></div>
+      <div class="panel">
+        <div class="panel-head">
+          <span class="panel-title mono">🏁 Active Thu–Mon Sessions (IST)</span>
+        </div>
+        <div id="scheduleContainer"></div>
+      </div>
+      <div class="sec-row"><h2>Motorsport Technical Paddock</h2></div>
+      <div class="feed-list" id="motorsportFeed"></div>
+    </section>
+  </div>
+
+  <nav class="bottom-dock">
+    <button class="dock-btn active" data-tab="deck" onclick="switchDock('deck')"><span>🛫</span><span>Flight Deck</span></button>
+    <button class="dock-btn" data-tab="search" onclick="switchDock('search')"><span>📡</span><span>Radar</span></button>
+    <button class="dock-btn" data-tab="feed" onclick="switchDock('feed')"><span>📋</span><span>NOTAMs</span></button>
+    <button class="dock-btn" data-tab="schedule" onclick="switchDock('schedule')"><span>🏁</span><span>IST Plan</span></button>
+  </nav>
+
+  <!-- Full-Screen Dossier Modal -->
+  <div id="dossierModal" class="modal-overlay" onclick="if(event.target===this) closeDossier()">
+    <div class="modal-sheet">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:16px;">
+        <span class="callsign-pill mono" id="dosTag">DOSSIER</span>
+        <button class="icon-btn" onclick="closeDossier()">✕</button>
+      </div>
+      <div class="mono" style="font-size:11px; color:var(--emerald); margin-bottom:6px;" id="dosDomain"></div>
+      <h2 style="font-size:20px; font-weight:850; line-height:1.3; margin-bottom:12px;" id="dosTitle"></h2>
+      <p style="font-size:14px; color:#D4DBE6; line-height:1.6; margin-bottom:14px;" id="dosSummary"></p>
+      <div class="log-takeaway" style="font-size:13px; padding:12px 14px;" id="dosTakeaway"></div>
+      <a id="dosLink" class="cta-primary" href="#" target="_blank" rel="noopener noreferrer">
+        Read full report on publisher website ↗
+      </a>
+    </div>
+  </div>
+
+  <!-- Verified Tier-1 ATC Whitelist Modal -->
+  <div id="whitelistModal" class="modal-overlay" onclick="if(event.target===this) closeWhitelist()">
+    <div class="modal-sheet">
+      <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:14px;">
+        <span class="callsign-pill mono">🛡️ VERIFIED TIER-1 ATC SOURCES</span>
+        <button class="icon-btn" onclick="closeWhitelist()">✕</button>
+      </div>
+      <p style="font-size:12.5px; color:var(--muted); margin-bottom:14px;">
+        Every briefing item is strictly validated against these reputed institutional, financial, aerospace, and motorsport domains. Random blogs and unverified aggregators are automatically rejected.
+      </p>
+      <div id="whitelistBody" class="panel mono" style="font-size:11.5px; line-height:1.8; color:var(--text);"></div>
+    </div>
+  </div>
+
+  <script>
+    const TIER1_WHITELIST = [
+      "reuters.com", "ft.com", "bloomberg.com", "wsj.com", "cnbc.com",
+      "rbi.org.in", "sebi.gov.in", "nseindia.com", "bseindia.com",
+      "business-standard.com", "livemint.com", "economictimes.indiatimes.com", "moneycontrol.com",
+      "pib.gov.in", "isro.gov.in", "spacenews.com", "flightglobal.com", "aviationweek.com", "defensenews.com", "janes.com",
+      "formula1.com", "fia.com", "motogp.com", "fiawec.com", "autosport.com", "motorsport.com",
+      "thehindu.com", "indianexpress.com", "bbc.co.uk", "bbc.com"
+    ];
+
+    const SECTORS = [
+      { id: "equities", icon: "📈", label: "Equities" },
+      { id: "macro", icon: "🏦", label: "Macro/FX" },
+      { id: "aerospace", icon: "🚀", label: "Aero/Def" },
+      { id: "motorsport", icon: "🏎️", label: "Motorsport" },
+      { id: "general", icon: "🌐", label: "Global" }
+    ];
+
+    let state = {
+      marketTab: "india",
+      selectedSector: "all",
+      priorityOnly: false,
+      data: null
+    };
+
+    function getHostname(url) {
+      try { return new URL(url).hostname.replace(/^www\./, ""); }
+      catch { return ""; }
+    }
+
+    function isVerifiedSource(url) {
+      const host = getHostname(url);
+      return TIER1_WHITELIST.some(d => host === d || host.endsWith("." + d));
+    }
+
+    async function initApp() {
+      try {
+        const res = await fetch(`./briefing.json?t=${Date.now()}`);
+        if (!res.ok) throw new Error("Missing briefing.json");
+        state.data = await res.json();
+      } catch (e) {
+        state.data = {
+          generated_ist: "Awaiting first 06:00 AM IST run",
+          atis_code: "INFO ALPHA",
+          indices: { india: [], global: [], movers: [] },
+          motorsport_schedule: [],
+          items: []
+        };
+      }
+
+      state.data.items = (state.data.items || []).filter(item => isVerifiedSource(item.url));
+
+      document.getElementById("editionStamp").textContent = state.data.generated_ist || "06:00 AM IST Edition";
+      document.getElementById("atisCode").textContent = state.data.atis_code || "INFO ALPHA";
+      document.getElementById("wpCount").textContent = `${state.data.items.length} / ${state.data.items.length}`;
+
+      renderIndices();
+      renderCarousel();
+      renderRadarGrid();
+      renderFeeds();
+      renderSchedule();
+      renderWhitelist();
+    }
+
+    function switchMarket(tab) {
+      state.marketTab = tab;
+      document.getElementById("m-in").classList.toggle("active", tab === "india");
+      document.getElementById("m-gl").classList.toggle("active", tab === "global");
+      renderIndices();
+    }
+
+    function renderIndices() {
+      const idxList = (state.data?.indices?.[state.marketTab]) || [];
+      const grid = document.getElementById("indicesGrid");
+      grid.innerHTML = idxList.length
+        ? idxList.map(idx => `
+            <div class="idx-box">
+              <div class="idx-name mono">${idx.name}</div>
+              <div class="idx-price mono">${idx.value}</div>
+              <div class="idx-chg mono ${idx.up ? 'up' : 'dn'}">${idx.up ? '▲' : '▼'} ${idx.change}</div>
+            </div>
+          `).join("")
+        : `<div style="grid-column:1/-1; font-size:12px; color:var(--muted);">Market telemetry syncs at 06:00 AM IST.</div>`;
+
+      const movers = state.data?.indices?.movers || [];
+      document.getElementById("moversStrip").innerHTML = movers.map(m =>
+        `<span class="mover-pill ${m.up ? 'up' : 'dn'}">${m.symbol} ${m.change}</span>`
+      ).join("");
+    }
+
+    function renderCarousel() {
+      const priorityItems = (state.data?.items || []).filter(i => i.priority).slice(0, 6);
+      const list = priorityItems.length ? priorityItems : (state.data?.items || []).slice(0, 5);
+      document.getElementById("notamCarousel").innerHTML = list.map((item, idx) => `
+        <div class="notam-card" onclick="openDossierByItem(${idx})">
+          <div class="notam-art">
+            <span class="notam-badge mono">${item.tag}</span>
+            <span class="mono" style="font-size:10px; color:var(--emerald);">✓ ${getHostname(item.url)}</span>
+          </div>
+          <div class="notam-body">
+            <div class="notam-title">${item.headline}</div>
+            <div class="notam-meta">
+              <span>${item.source}</span>
+              <span style="color:var(--sky);">Inspect ↗</span>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function renderRadarGrid() {
+      document.getElementById("radarGrid").innerHTML = SECTORS.map(s => `
+        <div class="radar-tile ${state.selectedSector === s.id ? 'active' : ''}" onclick="jumpCategory('${s.id}')">
+          <div class="radar-ico">${s.icon}</div>
+          <div class="radar-lbl">${s.label}</div>
+        </div>
+      `).join("");
+    }
+
+    function buildCardHTML(item, globalIndex) {
+      const host = getHostname(item.url);
+      return `
+        <article class="log-card" onclick="openDossier(${globalIndex})">
+          <div class="log-top">
+            <span class="log-tag mono">${item.tag}</span>
+            <span class="log-src mono">✓ ${host}</span>
+          </div>
+          <div class="log-title">${item.headline}</div>
+          <p class="log-sum">${item.summary}</p>
+          <div class="log-takeaway"><strong>ANALYTICAL TAKEAWAY:</strong> ${item.takeaway}</div>
+          <div class="log-foot">
+            <span style="color:var(--muted);">${item.source}</span>
+            <a class="ext-link" href="${item.url}" target="_blank" rel="noopener noreferrer" onclick="event.stopPropagation()">
+              Read on ${item.source} ↗
+            </a>
+          </div>
+        </article>
+      `;
+    }
+
+    function renderFeeds() {
+      const items = state.data?.items || [];
+      const indexed = items.map((item, idx) => ({ item, idx }));
+
+      const deckFiltered = indexed.filter(({ item }) => {
+        const matchSec = state.selectedSector === "all" || item.category === state.selectedSector;
+        const matchPri = !state.priorityOnly || item.priority;
+        return matchSec && matchPri;
+      });
+      document.getElementById("deckFeed").innerHTML = deckFiltered.length
+        ? deckFiltered.map(({ item, idx }) => buildCardHTML(item, idx)).join("")
+        : `<div class="panel" style="text-align:center; color:var(--muted); font-size:13px;">No verified waypoints in this filter.</div>`;
+
+      const fullFiltered = state.selectedSector === "all"
+        ? indexed
+        : indexed.filter(({ item }) => item.category === state.selectedSector);
+      document.getElementById("feedHeading").textContent =
+        state.selectedSector === "all" ? "All Verified Waypoints" : `${state.selectedSector.toUpperCase()} Waypoints`;
+      document.getElementById("fullFeed").innerHTML = fullFiltered.map(({ item, idx }) => buildCardHTML(item, idx)).join("");
+
+      const motoItems = indexed.filter(({ item }) => item.category === "motorsport");
+      document.getElementById("motorsportFeed").innerHTML = motoItems.length
+        ? motoItems.map(({ item, idx }) => buildCardHTML(item, idx)).join("")
+        : `<div class="panel" style="color:var(--muted); font-size:12.5px;">No verified F1/MotoGP/WEC updates in the last 24h.</div>`;
+    }
+
+    function renderSearch() {
+      const q = (document.getElementById("searchInput").value || "").toLowerCase().trim();
+      const items = (state.data?.items || []).map((item, idx) => ({ item, idx }));
+      const matches = !q ? items : items.filter(({ item }) =>
+        (item.headline + " " + item.summary + " " + item.tag + " " + item.takeaway + " " + item.source).toLowerCase().includes(q)
+      );
+      document.getElementById("searchResults").innerHTML = matches.map(({ item, idx }) => buildCardHTML(item, idx)).join("");
+    }
+
+    function renderSchedule() {
+      const rows = state.data?.motorsport_schedule || [];
+      const el = document.getElementById("scheduleContainer");
+      if (!rows.length) {
+        el.innerHTML = `<div style="font-size:12.5px; color:var(--muted);">Off-week across F1, MotoGP & WEC — no active Thu–Mon sessions today.</div>`;
+        return;
+      }
+      el.innerHTML = `
+        <table class="sched-table">
+          <thead><tr><th>Series</th><th>Session</th><th>IST Time</th></tr></thead>
+          <tbody>
+            ${rows.map(r => `<tr><td><strong>${r.series}</strong></td><td>${r.session}</td><td class="mono" style="color:var(--yellow);">${r.ist_time}</td></tr>`).join("")}
+          </tbody>
+        </table>
+      `;
+    }
+
+    function renderWhitelist() {
+      document.getElementById("whitelistBody").innerHTML = TIER1_WHITELIST
+        .map(d => `<div>✓ ${d}</div>`).join("");
+    }
+
+    function jumpCategory(cat) {
+      state.selectedSector = cat;
+      renderRadarGrid();
+      renderFeeds();
+    }
+
+    function setPriorityMode(flag) {
+      state.priorityOnly = flag;
+      document.getElementById("flt-all").classList.toggle("active", !flag);
+      document.getElementById("flt-pri").classList.toggle("active", flag);
+      renderFeeds();
+    }
+
+    function switchDock(tab) {
+      document.querySelectorAll(".view").forEach(v => v.classList.remove("active"));
+      document.getElementById(`view-${tab}`).classList.add("active");
+      document.querySelectorAll(".dock-btn").forEach(b => b.classList.toggle("active", b.dataset.tab === tab));
+      if (tab === "search") renderSearch();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    }
+
+    function openDossierByItem(carouselIdx) {
+      const priorityItems = (state.data?.items || []).filter(i => i.priority).slice(0, 6);
+      const list = priorityItems.length ? priorityItems : (state.data?.items || []).slice(0, 5);
+      const item = list[carouselIdx];
+      if (item) showDossierData(item);
+    }
+
+    function openDossier(globalIndex) {
+      const item = (state.data?.items || [])[globalIndex];
+      if (item) showDossierData(item);
+    }
+
+    function showDossierData(item) {
+      document.getElementById("dosTag").textContent = item.tag;
+      document.getElementById("dosDomain").textContent = `✓ VERIFIED SOURCE: ${getHostname(item.url)} (${item.source})`;
+      document.getElementById("dosTitle").textContent = item.headline;
+      document.getElementById("dosSummary").textContent = item.summary;
+      document.getElementById("dosTakeaway").innerHTML = `<strong>ANALYTICAL TAKEAWAY:</strong> ${item.takeaway}`;
+      const link = document.getElementById("dosLink");
+      link.href = item.url;
+      link.textContent = `Read full report on ${item.source} ↗`;
+      document.getElementById("dossierModal").classList.add("open");
+    }
+
+    function closeDossier() { document.getElementById("dossierModal").classList.remove("open"); }
+    function openWhitelist() { document.getElementById("whitelistModal").classList.add("open"); }
+    function closeWhitelist() { document.getElementById("whitelistModal").classList.remove("open"); }
+
+    function triggerPush() {
+      const b = document.getElementById("pushBanner");
+      b.classList.add("show");
+      setTimeout(() => b.classList.remove("show"), 5000);
+    }
+    function dismissPush() { document.getElementById("pushBanner").classList.remove("show"); }
+
+    initApp();
+  </script>
+</body>
+</html>

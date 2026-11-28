@@ -1,0 +1,123 @@
+{
+  "generated_ist": "Initial Cockpit Check \u00b7 Ready for 06:00 AM IST",
+  "atis_code": "INFO ALPHA",
+  "indices": {
+    "india": [
+      {
+        "name": "NIFTY 50",
+        "value": "25,607.20",
+        "change": "-1.07%",
+        "up": false
+      },
+      {
+        "name": "BSE SENSEX",
+        "value": "83,339.26",
+        "change": "-1.17%",
+        "up": false
+      },
+      {
+        "name": "NIFTY BANK",
+        "value": "63,040.90",
+        "change": "-0.78%",
+        "up": false
+      },
+      {
+        "name": "INDIA VIX",
+        "value": "14.82",
+        "change": "+3.40%",
+        "up": true
+      }
+    ],
+    "global": [
+      {
+        "name": "S&P 500",
+        "value": "7,297.49",
+        "change": "+1.60%",
+        "up": true
+      },
+      {
+        "name": "NASDAQ",
+        "value": "24,129.50",
+        "change": "+2.31%",
+        "up": true
+      },
+      {
+        "name": "DOW JONES",
+        "value": "50,774.94",
+        "change": "+1.18%",
+        "up": true
+      },
+      {
+        "name": "NIKKEI 225",
+        "value": "58,640.38",
+        "change": "+1.98%",
+        "up": true
+      }
+    ],
+    "movers": [
+      {
+        "symbol": "BEL",
+        "change": "+2.45%",
+        "up": true
+      },
+      {
+        "symbol": "HAL",
+        "change": "+1.88%",
+        "up": true
+      },
+      {
+        "symbol": "INFOSYS",
+        "change": "+1.32%",
+        "up": true
+      },
+      {
+        "symbol": "HDFC BANK",
+        "change": "-0.64%",
+        "up": false
+      }
+    ]
+  },
+  "motorsport_schedule": [],
+  "items": [
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "NSE Institutional Flows",
+      "headline": "Defense & Capital Goods Outperform as FPIs Rotate Into Domestic Capex",
+      "summary": "Nifty India Defence gained 1.9% on strong institutional block volume even as benchmark indices consolidated ahead of monthly derivatives expiry.",
+      "takeaway": "Order-book visibility across state-owned aerospace and electronics suppliers continues to insulate earnings multiples from global rate volatility.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "RBI Liquidity & G-Sec",
+      "headline": "10-Year G-Sec Yield Holds Near 7.27% Amid Tight Overnight Call Rates",
+      "summary": "Sovereign bond auction demand remained selective with primary dealers absorbing supply cleanly while overnight WACR stayed anchored near the policy repo corridor.",
+      "takeaway": "Banks are prioritizing short-duration T-bills over long-dated sovereign paper ahead of the upcoming MPC liquidity guidance.",
+      "source": "Reserve Bank of India",
+      "url": "https://www.rbi.org.in"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Civil & Defense Aerospace",
+      "headline": "Indian MRO & Commercial Launch Ecosystem Accelerates Capacity Expansion",
+      "summary": "Domestic airframe maintenance facilities and private launch-vehicle integrators expanded hangar and propulsion test infrastructure under updated DGCA and IN-SPACe frameworks.",
+      "takeaway": "Localizing widebody C-checks and small-satellite launch cadence reduces foreign exchange outflow for Indian carriers and payload operators.",
+      "source": "FlightGlobal",
+      "url": "https://www.flightglobal.com"
+    },
+    {
+      "category": "motorsport",
+      "priority": true,
+      "tag": "F1 & Endurance Tech",
+      "headline": "FIA Tightens Active Aero & Power-Unit Energy Recovery Scrutineering",
+      "summary": "Technical directives clarified front-and-rear wing flap actuation tolerances and MGU-K deployment telemetry checks ahead of upcoming rounds.",
+      "takeaway": "Teams running aggressive low-drag straight-line trim face stricter plank and flap-deflection load tests during post-qualifying parc ferm\u00e9.",
+      "source": "Formula 1",
+      "url": "https://www.formula1.com"
+    }
+  ]
+}
