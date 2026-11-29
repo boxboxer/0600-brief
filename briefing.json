@@ -1,158 +1,128 @@
 {
-  "generated_ist": "28 Nov 2026 · 11:15 PM IST",
-  "atis_code": "INFO FOXTROT",
+  "generated_ist": "29 Nov 2026 · 09:10 AM IST",
+  "atis_code": "INFO GOLF",
   "motorsport_schedule": [
     {
       "series": "F1",
-      "session": "Qualifying",
-      "ist_time": "Saturday, 10:30 PM IST"
+      "session": "Race",
+      "ist_time": "Sunday, 8:00 PM IST"
     },
     {
       "series": "MotoGP",
       "session": "Race",
-      "ist_time": "Sunday, 6:30 PM IST"
+      "ist_time": "Sunday, 6:60 PM IST"
     }
   ],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "IPO Platform",
-      "headline": "SEBI Weighs Dedicated Trading Platform for Pre-IPO Shares",
-      "summary": "SEBI is examining the creation of a specialized trading platform exclusively limited to shares of companies preparing for an initial public offering. Chairman Tuhin Kanta Pandey noted that a formal consultation paper will be released soon to address the rapid growth of India's primary market.",
-      "takeaway": "This framework could vastly improve pre-listing liquidity and valuation discovery for institutional investors tracking upcoming mega-IPOs.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-of-companies-eyeing-ipos-126112800679_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "FPI Flows",
-      "headline": "HSBC Reports Broad-Based Rebound for Indian Markets in November",
-      "summary": "Indian financial markets staged a strong recovery in November, reversing months of underperformance against emerging market peers. Falling crude oil prices, a correction in global AI investments, and renewed foreign portfolio inflows significantly improved overall investor sentiment.",
-      "takeaway": "Large-cap heavyweights and financial sector leaders are positioned to absorb returning FII liquidity as global asset allocators rebalance portfolios.",
+      "tag": "NSE Flows",
+      "headline": "Indian markets rebound in November, reversing months of underperformance: HSBC",
+      "summary": "Indian financial markets staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers. HSBC Global Investment Research noted this rebound was driven by falling crude oil prices, a correction in global AI-related investments, and renewed foreign fund inflows.",
+      "takeaway": "FII sentiment is pivoting back toward large-cap domestic equities as macro headwinds ease and global liquidity shifts.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html"
     },
     {
       "category": "equities",
       "priority": false,
+      "tag": "IPO Platform",
+      "headline": "SEBI considers separate trading platform specifically for pre-IPO shares",
+      "summary": "SEBI is weighing the establishment of a dedicated trading platform limited exclusively to shares of companies preparing for an initial public offering. SEBI Chairman Tuhin Kanta Pandey stated that this initiative addresses the rapid growth of India's IPO market over the past three to four years.",
+      "takeaway": "A formalized pre-IPO secondary market could significantly alter liquidity dynamics for late-stage private equity and institutional pre-listing allocations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-companies-eyeing-ipos-126112800679_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
       "tag": "Nifty Resistance",
-      "headline": "Dalal Street Week Ahead: Nifty Eyes Consolidation Near 26,000–26,300 Hurdle",
-      "summary": "The Nifty declined 0.75% over the past week, facing firm overhead resistance near the 26,000 mark. Analysts recommend a selective, stock-specific approach while IT, banking, and financial services continue to lead sectoral performance.",
-      "takeaway": "Traders should prepare for extended range-bound consolidation before any definitive breakout towards the 26,300 ceiling.",
+      "headline": "Dalal Street Week Ahead: Nifty faces crucial 26,000-26,300 resistance hurdle",
+      "summary": "The Nifty declined 0.75% last week, facing stiff resistance near the 26,000 threshold as analysts eye extended consolidation. IT, banking, and financial services continue to act as sector leaders, while metals, energy, and midcaps lag broader market indices.",
+      "takeaway": "Traders should maintain a cautiously positive, stock-specific approach while monitoring whether large-caps can breach the 26,300 ceiling.",
       "source": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Exchange Rankings",
-      "headline": "NSE Overtakes LSE and Deutsche Boerse to Become 3rd Largest Listed Exchange",
-      "summary": "The National Stock Exchange has vaulted past major European counterparts in valuation metrics, backed by high operating margins. Market experts emphasize its long-term appeal tied directly to India's expanding retail and institutional participation.",
-      "takeaway": "Secular volume growth cements NSE's premier standing as a core infrastructure asset class within domestic portfolios.",
+      "tag": "Exchange Ranking",
+      "headline": "NSE overtakes LSE and Deutsche Boerse to become 3rd largest listed exchange",
+      "summary": "The National Stock Exchange has surpassed the London Stock Exchange and Deutsche Boerse in valuation metrics, securing its status as the world's 3rd largest listed exchange. Market experts attribute this long-term investment proposition to high operating margins and structural exposure to India's deepening capital markets.",
+      "takeaway": "The valuation milestone reinforces institutional confidence in India's financial market infrastructure and persistent retail participation.",
       "source": "Mint",
       "url": "https://www.livemint.com/market/stock-market-news/nse-overtakes-lse-and-deutsche-boerse-to-become-3rd-largest-listed-exchange-should-you-buy-nse-shares-for-longterm-11795859823253.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Fiscal Efficiency",
-      "headline": "NITI Aayog to Audit 49 National Missions for Spending Efficiency",
-      "summary": "NITI Aayog has initiated a comprehensive review to evaluate the fiscal impact and execution efficacy of 49 major national government programs. The assessment will determine whether specific schemes should be sustained, restructured, consolidated, or terminated.",
-      "takeaway": "Rigorous expenditure rationalization will directly influence central budgetary allocations and medium-term fiscal deficit targets.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/niti-aayog-to-assess-49-national-missions-for-impact-spending-efficiency-126112800545_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Inflation Risks",
-      "headline": "Finance Ministry Flags Weather and Seasonal Pressures on Q3FY27 Inflation",
-      "summary": "The Monthly Economic Review for November 2026 highlights that while Q3FY27 growth momentum remains resilient, retail inflation faces upward risks. Policymakers point to food and non-food demand surges driven by festive periods and the ongoing wedding season.",
-      "takeaway": "Persistent inflationary pressures complicate the Reserve Bank of England/India trajectory, keeping real interest rate calculations sensitive to supply shocks.",
+      "tag": "Global Macro",
+      "headline": "Growth to remain resilient in Q3FY27, inflation faces upside risks: FinMin",
+      "summary": "The Ministry of Finance's Monthly Economic Review expects economic momentum to sustain through the December quarter (Q3FY27). However, the report flags weather uncertainties, an unfavourable base effect, and seasonal wedding demand as core upside risks to retail inflation.",
+      "takeaway": "Persistent food and non-food demand pressures during the festival and wedding season may keep RBI rate-cut expectations constrained.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Geopolitics & Energy",
-      "headline": "Iran Implements 'Double Tapping' Strategy to Deter Tanker Traffic in Strait of Hormuz",
-      "summary": "At least six commercial vessels have been subjected to repeat missile strikes over the past two months in the strategic Strait of Hormuz. The targeted military tactic is designed to severely disrupt maritime shipping lanes and escalate regional insurance premiums.",
-      "takeaway": "Persistent Persian Gulf choke-point volatility directly threatens global energy supplies, stoking refined product costs and seasonal holiday transport inflation.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/f9c4da80-cc2c-4b0b-b083-b7acd0337790"
+      "tag": "Trade Policy",
+      "headline": "Commerce secretary urges exporters to leverage FTAs and build foreign supply chains",
+      "summary": "Commerce Secretary Rajesh Agrawal called on exporters, particularly MSMEs, to identify sector-specific opportunities within countries tied to India's Free Trade Agreements. The strategy emphasizes building resilient overseas supply chains to drive structural export growth.",
+      "takeaway": "Targeted utilization of FTAs is designed to cushion Indian manufacturing against volatile global trade barriers and freight fluctuations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html"
     },
     {
-      "category": "aerospace",
+      "category": "motorsport",
       "priority": true,
-      "tag": "F1 Aero & Regulations",
-      "headline": "FIA Explores DRS Return Alongside Push-to-Pass for 2026 V8 Regulations",
-      "summary": "As the FIA finalizes the 2.1-litre turbocharged V8 power unit framework featuring reduced electrical components for 2026, overtaking mechanisms remain under intense review. Engineers are actively testing a combination of DRS retreads and push-to-pass protocols to maintain competitive racing deltas.",
-      "takeaway": "Power unit architecture shifts will force aerodynamic departments to radically alter drag packages and energy recovery harvesting strategies.",
+      "tag": "F1 Aero",
+      "headline": "George Russell beats Kimi Antonelli to pole as Mercedes dominates Qatar GP qualifying",
+      "summary": "George Russell secured an emphatic pole position for the Formula 1 Qatar Grand Prix at the Lusail International Circuit, defeating Mercedes team-mate Kimi Antonelli by 0.128s. Mercedes capitalized on its superior high-downforce cornering advantage, locking out the front row while Max Verstappen qualified in sixth.",
+      "takeaway": "The Silver Arrows' extreme pace delta around Lusail highlights an unexpected performance swing late in the 2026 development cycle.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Regulations",
+      "headline": "FIA explores DRS return alongside push-to-pass system for F1's upcoming V8 engines",
+      "summary": "The FIA is evaluating the retention of DRS alongside a push-to-pass mechanism to facilitate overtaking under Formula 1's newly framed 2026 power unit regulations. The upcoming architecture centers on a 2.1-litre turbocharged V8 engine with a significantly reduced electrical component.",
+      "takeaway": "Championship organizers are actively recalibrating aerodynamic and power-unit assist parameters to ensure competitive racing under the new V8 formula.",
       "source": "Autosport",
       "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "category": "aerospace",
+      "category": "motorsport",
       "priority": false,
       "tag": "F1 Cost Cap",
-      "headline": "Williams F1 Confirms Minor 2025 Cost Cap Breach Totaling £627,000",
-      "summary": "The Grove-based Formula 1 constructor was found to have committed a minor overspend breach of £627,000 for the 2025 season. The discrepancy stemmed directly from a legal interpretation gap between team accountants and FIA adjudicators regarding corporate restructuring and asset migration into a new limited liability partnership.",
-      "takeaway": "Strict financial regulations continue to trip up legacy outfits undergoing corporate reorganization, highlighting compliance vulnerabilities in modern motorsport engineering.",
+      "headline": "Williams clarifies technical interpretation behind its £627,000 2025 cost cap breach",
+      "summary": "Williams confirmed that its minor overspend breach of £627,000 under the 2025 F1 cost cap stemmed from differing accounting interpretations with FIA adjudicators. The discrepancy related to corporate restructuring expenses as assets were transferred into a new limited liability partnership.",
+      "takeaway": "Strict FIA financial audits continue to expose legal and structural complexities in asset-reorganization accounting across constructor teams.",
       "source": "Autosport",
       "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Civil Aviation Safety",
-      "headline": "FAA Investigates Wing-Clipping Incident Between Two American Airlines Jets at Reagan Airport",
-      "summary": "Two American Airlines commercial aircraft clipped wings while actively taxiing for takeoff at Reagan National Airport. The Federal Aviation Administration confirmed zero injuries resulted from the ground incident, though an immediate operational safety probe has commenced.",
-      "takeaway": "Ground control bottlenecks and tarmac congestion continue to plague high-density U.S. hubs, keeping aviation insurers and carrier safety boards on high alert.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkgr4g5nrnlo"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Technical",
-      "headline": "Pirelli Confronts Extreme 100% Tyre Wear in 15 Laps at Lusail Circuit",
-      "summary": "Pirelli's pre-event simulations faced severe strain as free practice sessions in Qatar revealed extreme tread degradation reaching 100% wear within just 15 laps. Consequently, race control enforced a strict maximum stint limit of 27 laps per compound set for safety compliance.",
-      "takeaway": "Thermal degradation extremes at abrasive circuits force strict multi-stop strategic iterations, heavily penalizing high-downforce setups that overdrive front axle loads.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/100-wear-in-15-laps-f1s-tyre-challenges-in-qatar-far-more-extreme-than-pirelli-expected/10878519/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "MotoGP Governance",
-      "headline": "Liberty Media and Series Bosses Schedule High-Level Strategy Summit with MotoGP Teams",
-      "summary": "Liberty Media President Derek Chang alongside F1 and MotoGP CEOs Stefano Domenicali and Carmelo Ezpeleta are convening a major stakeholder summit near Valencia. Executives will present the long-term commercial roadmap and entertainment architecture for MotoGP's future direction.",
-      "takeaway": "Commercial integration under Liberty Media ownership signals an aggressive push toward broadcast monetization and global audience expansion for two-wheeled premier racing.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
-    },
-    {
       "category": "general",
-      "priority": false,
-      "tag": "Corporate Litigations",
-      "headline": "OpenAI Counter-Sues Apple Over Alleged Systematic Trade Secret Theft",
-      "summary": "The ChatGPT developer has filed a formal counter-suit against tech titan Apple, alleging the unlawful acquisition of proprietary trade secrets through a former employee. The legal escalation deepens corporate friction within the generative artificial intelligence sector.",
-      "takeaway": "Heightened IP litigation between mega-cap technology firms underscores the ruthless race for foundational AI talent and proprietary model architectures.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo"
-    },
-    {
-      "category": "general",
-      "priority": false,
-      "tag": "Judicial & Ecclesiastical",
-      "headline": "Knanaya Community Members Petition Supreme Court Challenging Kerala High Court Endogamy Verdict",
-      "summary": "Litigants from the Knanaya community have formally approached the Supreme Court of India against a prior Kerala High Court ruling on endogamous marriage rules. Petitioners argue that the judicial precedent infringes upon foundational ecclesiastical autonomy and internal community traditions.",
-      "takeaway": "The apex court's eventual review will set crucial constitutional boundaries regarding the interplay between civil judiciary oversight and religious community personal laws.",
+      "priority": true,
+      "tag": "Domestic Policy",
+      "headline": "Delimitation Bill sparks intense opposition debate in special parliament session",
+      "summary": "The proposed Delimitation Bill drew fierce resistance from opposition leaders, with Rahul Gandhi criticizing the 850-seat framework as an assault on democratic representation. Meanwhile, regional factions such as the Shiv Sena (UBT) and DMK convened emergency legislative meetings in New Delhi.",
+      "takeaway": "Constitutional realignment of parliamentary constituencies is hardening political fault lines ahead of upcoming national legislative battles.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/kerala/knanaya-community-members-move-supreme-court-against-kerala-hc-verdict-on-endogamy/article71755391.ece"
+      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Demographics",
+      "headline": "OBC associations stage mass protest at Ramlila Maidan, threaten Census 2027 boycott",
+      "summary": "Thousands of demonstrators gathered at New Delhi's Ramlila Maidan to protest current enumeration formats, demanding an overhaul of the caste-counting methodology for Census 2027. Organizing associations have threatened a total community boycott if the government fails to modify its parameters.",
+      "takeaway": "Growing civil friction over socio-economic data collection poses administrative hurdles for the upcoming national census rollout.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece"
     }
   ],
   "indices": {
