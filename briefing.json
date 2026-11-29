@@ -1,128 +1,158 @@
 {
-  "generated_ist": "29 Nov 2026 · 09:10 AM IST",
+  "generated_ist": "29 Nov 2026 · 06:00 AM IST",
   "atis_code": "INFO GOLF",
   "motorsport_schedule": [
     {
       "series": "F1",
       "session": "Race",
-      "ist_time": "Sunday, 8:00 PM IST"
+      "ist_time": "Sunday, 09:30 PM IST"
     },
     {
       "series": "MotoGP",
       "session": "Race",
-      "ist_time": "Sunday, 6:60 PM IST"
+      "ist_time": "Sunday, 06:00 PM IST"
     }
   ],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "Indian markets rebound in November, reversing months of underperformance: HSBC",
-      "summary": "Indian financial markets staged a broad-based recovery in November, reversing months of underperformance against emerging-market peers. HSBC Global Investment Research noted this rebound was driven by falling crude oil prices, a correction in global AI-related investments, and renewed foreign fund inflows.",
-      "takeaway": "FII sentiment is pivoting back toward large-cap domestic equities as macro headwinds ease and global liquidity shifts.",
+      "tag": "FPI Flows",
+      "headline": "FPIs make record ₹1.54 trillion investment in Indian equities in Nov",
+      "summary": "Foreign investors have made a strong comeback to Indian equities, pumping in a record Rs 1.54 lakh crore in November, marking the highest-ever monthly inflow. This surge was driven by a global sell-off in AI-linked stocks and robust earnings growth of domestic companies following previous consecutive pullouts.",
+      "takeaway": "This record liquidity injection reinforces market breadth and insulates large-cap indices from global volatility, validating structural bullish momentum.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/indian-markets-rebound-in-november-after-months-of-underperformance-hsbc-126112800271_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "IPO Platform",
-      "headline": "SEBI considers separate trading platform specifically for pre-IPO shares",
-      "summary": "SEBI is weighing the establishment of a dedicated trading platform limited exclusively to shares of companies preparing for an initial public offering. SEBI Chairman Tuhin Kanta Pandey stated that this initiative addresses the rapid growth of India's IPO market over the past three to four years.",
-      "takeaway": "A formalized pre-IPO secondary market could significantly alter liquidity dynamics for late-stage private equity and institutional pre-listing allocations.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-weighs-separate-trading-platform-for-shares-companies-eyeing-ipos-126112800679_1.html"
+      "url": "https://www.business-standard.com/markets/news/fpis-make-record-1-54-trillion-investment-in-indian-equities-in-nov-126112900155_1.html"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "Nifty Resistance",
-      "headline": "Dalal Street Week Ahead: Nifty faces crucial 26,000-26,300 resistance hurdle",
-      "summary": "The Nifty declined 0.75% last week, facing stiff resistance near the 26,000 threshold as analysts eye extended consolidation. IT, banking, and financial services continue to act as sector leaders, while metals, energy, and midcaps lag broader market indices.",
-      "takeaway": "Traders should maintain a cautiously positive, stock-specific approach while monitoring whether large-caps can breach the 26,300 ceiling.",
+      "tag": "MSCI Rejig",
+      "headline": "MSCI Rejig Alert: Adani Green, Coforge, Groww, NTPC, LIC among stocks to see action",
+      "summary": "MSCI's index changes effective November 30 are expected to drive significant passive fund flows as India's Emerging Markets weight rises from 11.5% to 11.7%. Global Standard additions include LIC, Adani Green Energy, and Meesho, which could bring roughly $2 billion in inflows.",
+      "takeaway": "Passive rebalancing will create immediate volume spikes and intraday price volatility across included counters at market open.",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/msci-rejig-alert-adani-green-coforge-groww-ntpc-lic-among-stocks-to-see-action-on-monday-november-30-check-list-11795928001522.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Market Consolidation",
+      "headline": "Dalal Street Week Ahead: Nifty faces crucial 26,000–26,300 hurdle; eyes further consolidation",
+      "summary": "The Nifty declined 0.75% last week, facing immediate resistance near the 26,000 threshold. Analysts expect continued consolidation with the 26,000–26,300 range acting as a formidable hurdle requiring selective stock picking.",
+      "takeaway": "Traders should favor large-cap IT and banking leaders while maintaining strict risk controls given options market caution.",
       "source": "The Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/dalal-street-week-ahead-nifty-faces-crucial-2600026300-hurdle-eyes-further-consolidation/articleshow/136244642.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Exchange Ranking",
-      "headline": "NSE overtakes LSE and Deutsche Boerse to become 3rd largest listed exchange",
-      "summary": "The National Stock Exchange has surpassed the London Stock Exchange and Deutsche Boerse in valuation metrics, securing its status as the world's 3rd largest listed exchange. Market experts attribute this long-term investment proposition to high operating margins and structural exposure to India's deepening capital markets.",
-      "takeaway": "The valuation milestone reinforces institutional confidence in India's financial market infrastructure and persistent retail participation.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-overtakes-lse-and-deutsche-boerse-to-become-3rd-largest-listed-exchange-should-you-buy-nse-shares-for-longterm-11795859823253.html"
+      "tag": "IPO Pipeline",
+      "headline": "Upcoming IPOs: Sterlite, Svatantra among 8 firms cleared by SEBI; fundraise plans top ₹4,870 crore",
+      "summary": "SEBI has cleared eight companies, including Sterlite Electric and Svatantra Microfin, to proceed with their public issue plans targeting over Rs 4,870 crore. Meanwhile, two smaller firms withdrew their proposed public issues amid valuation scrutiny.",
+      "takeaway": "Primary market activity remains robust, though institutional investors are increasingly selective regarding initial valuations and equity dilution.",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/ipo/upcoming-ipos-sterlite-svatantra-among-8-firms-cleared-by-sebi-2-withdraw-fundraise-plans-top-rs-4-870-crore-11795925300986.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Macro",
+      "tag": "Crude Sourcing",
+      "headline": "India cuts Russian oil imports as refiners diversify crude oil sourcing",
+      "summary": "India's imports of Russian crude oil declined sharply in November from mid-year peaks due to improving Middle Eastern supplies, narrower discounts, and elevated freight costs. Despite the diversification, refiners are unlikely to completely abandon Russian barrels as a core sourcing component.",
+      "takeaway": "Shifting import baskets will impact domestic refining margins and help cushion the current account against volatile maritime freight rates.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-cuts-russian-oil-imports-as-refiners-diversify-crude-oil-sourcing-126112900130_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Inflation Risks",
       "headline": "Growth to remain resilient in Q3FY27, inflation faces upside risks: FinMin",
-      "summary": "The Ministry of Finance's Monthly Economic Review expects economic momentum to sustain through the December quarter (Q3FY27). However, the report flags weather uncertainties, an unfavourable base effect, and seasonal wedding demand as core upside risks to retail inflation.",
-      "takeaway": "Persistent food and non-food demand pressures during the festival and wedding season may keep RBI rate-cut expectations constrained.",
+      "summary": "The Finance Ministry's Monthly Economic Review expects economic momentum to sustain through the December quarter, though it flags weather uncertainties and wedding demand as key upside risks to retail inflation. Robust domestic consumption continues to offset external headwinds.",
+      "takeaway": "Persistent food and non-food demand pressures during festive periods may complicate upcoming central bank rate trajectories.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/finance-ministry-monthly-economic-review-november-2026-q3-growth-inflation-risks-126112800506_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Trade Policy",
-      "headline": "Commerce secretary urges exporters to leverage FTAs and build foreign supply chains",
-      "summary": "Commerce Secretary Rajesh Agrawal called on exporters, particularly MSMEs, to identify sector-specific opportunities within countries tied to India's Free Trade Agreements. The strategy emphasizes building resilient overseas supply chains to drive structural export growth.",
-      "takeaway": "Targeted utilization of FTAs is designed to cushion Indian manufacturing against volatile global trade barriers and freight fluctuations.",
+      "tag": "Fiscal Efficiency",
+      "headline": "NITI Aayog to assess 49 national missions for impact, spending efficiency",
+      "summary": "NITI Aayog has initiated an exhaustive review of 49 national missions to examine spending efficiency and programmatic relevance. The exercise will recommend whether specific government schemes should continue, be restructured, or merged.",
+      "takeaway": "Streamlining capital expenditure will improve fiscal deficit metrics and redirect resources toward high-growth infrastructural bottlenecks.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/commerce-secretary-asks-exporters-to-leverage-ftas-build-supply-chains-126112800376_1.html"
+      "url": "https://www.business-standard.com/economy/news/niti-aayog-to-assess-49-national-missions-for-impact-spending-efficiency-126112800545_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense Sector",
+      "headline": "India’s defence boom enters its next phase: Why BEL and Solar Industries are in focus",
+      "summary": "India's defense sector is experiencing accelerated execution, rising indigenisation, and an expanding order pipeline spanning missile electronics and counter-drone systems. Brokerages have highlighted robust upside targets, pricing BEL at Rs 540 and Solar Industries at Rs 24,000.",
+      "takeaway": "Continued capital outlays for domestic defense manufacturing provide strong earnings visibility for PSU and private defense contractors.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indias-defence-boom-enters-its-next-phase-why-bel-and-solar-industries-are-in-focus/articleshow/136261182.cms"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Technical Equity Outlook",
+      "headline": "HAL, Glenmark, Navin Fluorine shares: Top 3 stocks to buy on 30 Nov",
+      "summary": "Amid broader market volatility, analysts have highlighted Hindustan Aeronautics Limited (HAL) for favorable technical chart patterns and potential near-term upside. Strong operational order books continue to support its bullish institutional outlook.",
+      "takeaway": "Aerospace manufacturing leaders retain relative strength on technical charts due to multi-year production backlogs.",
+      "source": "LiveMint",
+      "url": "https://www.livemint.com/market/stock-market-news/hal-glenmark-navin-fluorine-shares-top-3-stocks-to-buy-on-30-cn-check-expected-returns-stop-loss-target-price-11795923196432.html"
     },
     {
       "category": "motorsport",
       "priority": true,
       "tag": "F1 Aero",
-      "headline": "George Russell beats Kimi Antonelli to pole as Mercedes dominates Qatar GP qualifying",
-      "summary": "George Russell secured an emphatic pole position for the Formula 1 Qatar Grand Prix at the Lusail International Circuit, defeating Mercedes team-mate Kimi Antonelli by 0.128s. Mercedes capitalized on its superior high-downforce cornering advantage, locking out the front row while Max Verstappen qualified in sixth.",
-      "takeaway": "The Silver Arrows' extreme pace delta around Lusail highlights an unexpected performance swing late in the 2026 development cycle.",
+      "headline": "F1 Qatar GP: Russell beats Antonelli to pole as Mercedes dominates Lusail",
+      "summary": "George Russell secured pole position for the Formula 1 Qatar Grand Prix with a lap time ahead of teammate Kimi Antonelli, locking out the front row for Mercedes. The Silver Arrows capitalized on superior cornering agility and high downforce on the Lusail circuit.",
+      "takeaway": "Mercedes' setup advantage on demanding high-downforce tracks challenges Red Bull's mid-season developmental trajectory.",
       "source": "Autosport",
       "url": "https://www.autosport.com/f1/news/f1-qatar-gp-russell-beats-antonelli-to-pole/10878742/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Regulations",
-      "headline": "FIA explores DRS return alongside push-to-pass system for F1's upcoming V8 engines",
-      "summary": "The FIA is evaluating the retention of DRS alongside a push-to-pass mechanism to facilitate overtaking under Formula 1's newly framed 2026 power unit regulations. The upcoming architecture centers on a 2.1-litre turbocharged V8 engine with a significantly reduced electrical component.",
-      "takeaway": "Championship organizers are actively recalibrating aerodynamic and power-unit assist parameters to ensure competitive racing under the new V8 formula.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/fia-explores-drs-return-alongside-push-to-pass-system-for-f1s-v8-engines/10878582/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Cost Cap",
-      "headline": "Williams clarifies technical interpretation behind its £627,000 2025 cost cap breach",
-      "summary": "Williams confirmed that its minor overspend breach of £627,000 under the 2025 F1 cost cap stemmed from differing accounting interpretations with FIA adjudicators. The discrepancy related to corporate restructuring expenses as assets were transferred into a new limited liability partnership.",
-      "takeaway": "Strict FIA financial audits continue to expose legal and structural complexities in asset-reorganization accounting across constructor teams.",
+      "tag": "Cost Cap Regulation",
+      "headline": "Why Williams breached the 2025 F1 cost cap",
+      "summary": "Williams was found to have committed a minor cost cap overspend breach of £627,000 for the 2025 season. The discrepancy stemmed from an interpretive difference with FIA adjudicators regarding corporate restructuring and asset transfers into a new limited liability partnership.",
+      "takeaway": "Financial regulation complexities highlight the compliance challenges teams face when executing corporate restructuring within strict budget caps.",
       "source": "Autosport",
       "url": "https://www.autosport.com/f1/news/why-williams-breached-the-2025-f1-cost-cap/10878549/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
-      "category": "general",
-      "priority": true,
-      "tag": "Domestic Policy",
-      "headline": "Delimitation Bill sparks intense opposition debate in special parliament session",
-      "summary": "The proposed Delimitation Bill drew fierce resistance from opposition leaders, with Rahul Gandhi criticizing the 850-seat framework as an assault on democratic representation. Meanwhile, regional factions such as the Shiv Sena (UBT) and DMK convened emergency legislative meetings in New Delhi.",
-      "takeaway": "Constitutional realignment of parliamentary constituencies is hardening political fault lines ahead of upcoming national legislative battles.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/delimitation-bill-special-parliament-session-india-bloc-meeting-opposition-bjp-live-updates-november-28-2026/article71753535.ece"
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Governance",
+      "headline": "MotoGP and Liberty bosses to hold summit with teams to explain series' future",
+      "summary": "Liberty Media president Derek Chang alongside F1 and MotoGP CEOs Stefano Domenicali and Carmelo Ezpeleta will lead a high-level summit near Valencia. Team representatives will be briefed on commercial expansion strategies and the future regulatory framework.",
+      "takeaway": "Corporate integration under Liberty Media points toward aggressive commercialization and standardized broadcasting schedules for two-wheel racing.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/motogp-and-liberty-bosses-to-hold-summit-with-teams-to-explain-series-future/10878515/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Demographics",
-      "headline": "OBC associations stage mass protest at Ramlila Maidan, threaten Census 2027 boycott",
-      "summary": "Thousands of demonstrators gathered at New Delhi's Ramlila Maidan to protest current enumeration formats, demanding an overhaul of the caste-counting methodology for Census 2027. Organizing associations have threatened a total community boycott if the government fails to modify its parameters.",
-      "takeaway": "Growing civil friction over socio-economic data collection poses administrative hurdles for the upcoming national census rollout.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/obc-associations-stage-protest-to-boycott-census-2027-until-government-changes-caste-count-method/article71754596.ece"
+      "tag": "Geopolitics",
+      "headline": "Israeli leadership rivals to hold critical talks to break election deadlock",
+      "summary": "Caretaker Prime Minister Benjamin Netanyahu is set to meet Gadi Eisenkot, who holds a one-week mandate to form a stable administration. The political stalemate comes amid severe regional security tensions and international diplomatic pressure.",
+      "takeaway": "Political resolution in Israel remains vital for stabilizing domestic markets and mitigating ongoing geopolitical risks across the Levant.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Technology & Legal",
+      "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+      "summary": "ChatGPT-maker OpenAI has filed a counter-lawsuit against Apple, alleging that the tech titan misappropriated proprietary trade secrets via a former employee. The legal escalation intensifies the corporate battleground over artificial intelligence talent and architecture.",
+      "takeaway": "Heightened legal scrutiny over AI talent acquisition may force big tech firms to overhaul compliance frameworks regarding proprietary models.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss"
     }
   ],
   "indices": {
