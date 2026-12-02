@@ -1,55 +1,55 @@
 {
-  "generated_ist": "01 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO BRAVO",
+  "generated_ist": "02 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO CHARLIE",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "FPIs remain net buyers on every trading day in November, invest ₹1.62 trn",
-      "summary": "Foreign portfolio investors stayed net buyers on every single trading day in November, achieving only the seventh such month since 1999 with cumulative inflows reaching a record ₹1.62 trillion. This historic liquidity surge supported major index constituents and bolstered overall market sentiment despite localized sectoral corrections.",
-      "takeaway": "Unprecedented institutional buying cushions domestic equities against macroeconomic headwinds and solidifies India's weight in global portfolios.",
+      "tag": "FPI Flows",
+      "headline": "FPIs net buyers on every single trading day in November with record ₹1.62 trillion inflows",
+      "summary": "Foreign portfolio investors remained net buyers on every trading day in November, marking only the seventh such occurrence since 1999 with cumulative inflows hitting ₹1.62 trillion. Indian equities experienced massive institutional accumulation despite localized profit-taking and corrections at the start of December.",
+      "takeaway": "Unprecedented foreign buying creates a robust liquidity floor for Indian markets, though near-term valuations remain susceptible to global crude spikes and bond yield movements.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/fpis-remain-net-buyers-on-every-trading-day-in-november-invest-1-62-trn-126120101070_1.html"
     },
     {
       "category": "equities",
-      "priority": false,
-      "tag": "Market Liquidity",
-      "headline": "Rupee gives up 8-month high as RBI asks oil PSUs to split dollar purchases between market and banks",
-      "summary": "The Indian rupee retreated 0.2% to 92.50 per dollar after the Reserve Bank of India directed state-run oil companies to split their dollar purchases evenly between the open market and banks. This policy intervention effectively restored domestic dollar demand and cooled off the currency's recent multi-month rally.",
-      "takeaway": "The tactical central bank directive successfully curtails excessive currency appreciation while preparing markets for upcoming monetary policy decisions.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/rupee-gives-up-8-month-high-as-rbi-asks-oil-psus-to-split-dollar-purchases-between-market-and-banks-11796126353631.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Defense PSU",
-      "headline": "Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high",
-      "summary": "Shares of Hindustan Aeronautics Limited (HAL) rallied sharply, touching an over two-year high of ₹5,423.10 and rebounding 56% from its 52-week low of ₹3,479.20. Strong buying interest reflects robust institutional confidence in domestic defense manufacturing order books.",
-      "takeaway": "Sustained outperformance in defense PSUs highlights strong order execution visibility and government backing for indigenous military hardware.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html"
-    },
-    {
-      "category": "equities",
       "priority": true,
-      "tag": "Block Deals",
-      "headline": "Lenskart, Paytm, Meesho set for $593 million block deals as investors cash in",
-      "summary": "SoftBank affiliates initiated plans to offload stakes worth $352 million in Meesho and Lenskart, alongside a $241 million secondary share sale in Paytm parent One 97 Communications by a Vijay Shekhar Sharma-linked entity. These substantial block transactions reflect significant private equity capital recycling.",
-      "takeaway": "Large-scale secondary transactions test near-term secondary market liquidity for new-age tech stocks while offering early-stage backers lucrative exits.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/lenskart-paytm-meesho-set-to-see-block-deals-worth-593-mn-as-investors-cashin-11796133273453.html"
+      "tag": "Tata Sons IPO",
+      "headline": "Tata group stocks rally as Tata Sons board gives formal nod to public listing plan",
+      "summary": "Tata Sons board has granted its official approval for a public listing plan to meet regulatory requirements. Several Tata group companies holding cross-holdings and minor stakes in the holding firm surged following the announcement in annual returns.",
+      "takeaway": "The impending mega-listing of Tata Sons will unlock substantial embedded value across group holding companies and reshape institutional asset allocation weights.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/tata-group-stocks-rally-as-tata-sons-board-gives-nod-to-listing-plan-126120200023_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "SEBI Tech Gov",
+      "headline": "SEBI extends technology governance and cybersecurity framework to MII subsidiaries",
+      "summary": "The Securities and Exchange Board of India has introduced mandatory technology governance regulations for subsidiaries of market infrastructure institutions, effective April 1, 2027. SEBI Chairman Tuhin Kanta Pandey emphasized that transparent margin models and resilient tech risk management are vital to prevent cross-market contagion.",
+      "takeaway": "Financial institutions and their tech vendors face higher compliance costs and infrastructure overhaul timelines ahead of the April 2027 deadline.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-extends-technology-governance-cybersecurity-framework-to-mii-subsidiaries-from-april-2027/articleshow/136334523.cms"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "FX Recovery",
+      "headline": "Indian Rupee strengthens past 92 against USD following best monthly gain in eight years",
+      "summary": "The Indian rupee strengthened past the 92 mark against the US dollar, building on a stellar 3% monthly rally in November after plummeting to a record low of 96.9650 in May. The currency comeback reflects sustained capital inflows and easing domestic current account pressures.",
+      "takeaway": "A firmer rupee lowers imported inflation risks and supports foreign portfolio returns, providing relief to RBI's monetary management framework.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/currency-comeback-rupee-strengthens-past-92-against-usd-after-best-monthly-gain-in-eight-years/articleshow/136320570.cms"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Macro",
-      "headline": "Crisil raises FY27 GDP growth forecast to 7.3% despite cost pressures",
-      "summary": "Crisil revised India's fiscal GDP growth estimate upward to 7.3% from 7% previously, citing resilient first-half performance despite weather disruptions and cost pressures. The economy previously expanded at 7.9% in the first half of the current fiscal year.",
-      "takeaway": "Upgraded domestic growth projections cement India's position as a primary growth engine among major global economies.",
+      "tag": "Crisil GDP",
+      "headline": "Crisil raises India FY27 GDP growth forecast to 7.3% despite lingering cost pressures",
+      "summary": "Crisil upgraded India's current fiscal GDP growth estimate to 7.3 per cent from 7 per cent previously, backed by strong first-half growth momentum of 7.9 per cent. However, the agency cautioned that weather disruptions and cost pressures could moderate output expansion in the second half.",
+      "takeaway": "Upgraded growth projections validate corporate earnings resilience, though monetary authorities remain watchful of sticky food inflation vectors.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/crisil-raises-fy27-gdp-growth-forecast-to-7-3-despite-cost-pressures-126120100599_1.html"
     },
@@ -57,101 +57,61 @@
       "category": "macro",
       "priority": false,
       "tag": "Manufacturing PMI",
-      "headline": "Manufacturing PMI rises to 9-mth high as output grows, cost pressures ease",
-      "summary": "The HSBC India Manufacturing Purchasing Managers' Index, compiled by S&P Global, climbed to 55.7 in November from 54.7 in October. This acceleration was driven by surging new orders, faster output expansion, and stronger employment generation across factories.",
-      "takeaway": "Accelerating factory activity indicates robust domestic manufacturing momentum heading into the final quarter of the fiscal year.",
+      "headline": "HSBC India Manufacturing PMI hits 9-month high at 55.7 on surging new orders",
+      "summary": "India's manufacturing Purchasing Managers' Index rose to 55.7 in November from 54.7 in October, driven by accelerated output growth, robust new orders, and increased hiring. Input cost pressures showed signs of easing during the period, supporting manufacturing margins.",
+      "takeaway": "Strong factory output reinforces industrial capacity utilization and keeps capital expenditure cycles humming across core manufacturing sectors.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/manufacturing-pmi-rises-to-9-mth-high-as-output-grows-cost-pressures-ease-126120100375_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Energy & Trade",
-      "headline": "Govt cuts windfall tax on diesel, ATF exports effective from December 1",
-      "summary": "The central government lowered the special additional excise duty (windfall tax) on diesel exports from ₹14 to ₹8 per litre, and on aviation turbine fuel from ₹12.5 to ₹7.5 per litre for the upcoming fortnight. The downward revision aims to align domestic tax structures with prevailing global refining margins.",
-      "takeaway": "Reduced export taxes provide a much-needed operational cushion for domestic refiners navigating volatile international energy markets.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/govt-cuts-windfall-tax-on-diesel-atf-exports-effective-from-december-1-126113001476_1.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense PSU",
-      "headline": "Hindustan Aeronautics share price surges 10% in 2 days; hits over 2-yr high",
-      "summary": "HAL stock breached ₹5,423.10, marking a 56% recovery from its 52-week low supported by extensive order inflows for aerospace platforms. The rally underscores strong investor confidence in indigenous military aviation production capabilities.",
-      "takeaway": "Continued valuation expansion in prime defense aerospace contractors highlights long-term visibility in military procurement pipelines.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/hindustan-aeronautics-share-price-surges-10-in-2-days-hits-over-2-year-high-126120100318_1.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Clean Tech & EV",
-      "headline": "HEG Advanced Materials shares hit 20% upper circuit, gains 49% in 2026: What's brewing behind the rally?",
-      "summary": "HEG Advanced Materials hit a 20% upper circuit after its subsidiary Replus Engitech signed an MoU with EKA Mobility to supply up to 3 GWh of batteries in FY28. The proposed partnership is projected to support roughly 9,000 commercial electric buses and vehicles.",
-      "takeaway": "Diversification into heavy-duty commercial EV battery supply chains opens high-margin growth avenues for traditional industrial materials firms.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/heg-advanced-materials-shares-hit-20-upper-circuit-gains-49-in-2026-whats-brewing-behind-the-rally-whats-next-11796114494000.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Global Tech",
-      "headline": "Nvidia stock jumps 4% today after 22% crash in a month | What's driving the IT stock?",
-      "summary": "Nvidia shares rebounded on NASDAQ, opening at $157.04 and touching an intraday high of $159.98 following a steep 22% correction over the preceding month. The bounce reflects technical buying interest amid ongoing discussions around global semiconductor supply chains.",
-      "takeaway": "High-beta technology bellwethers continue to exhibit extreme volatility as markets re-evaluate artificial intelligence capital expenditure cycles.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "Global Auto",
-      "headline": "Ford to end German car production after 100-year history",
-      "summary": "Ford Motor Company announced plans to completely cease automobile manufacturing operations at its Cologne facility from mid-2028, impacting 2,300 jobs. This historic restructuring marks the end of a century-long manufacturing footprint in Germany amid shifting regional EV strategies.",
-      "takeaway": "Legacy automakers are aggressively cutting European manufacturing overhead to adapt to sluggish EV adoption and soaring structural costs.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/0501d9c4-5182-4808-adec-1938ec5d5586"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "Automotive Sector",
-      "headline": "M&M shares tank 4%, turn top Sensex loser after Nov auto sales disappoint",
-      "summary": "Mahindra & Mahindra shares hit an intraday low of ₹3,352 on the BSE, declining 4.20% following below-expectations November volume data. The dip made it the top loser on the Sensex benchmark index.",
-      "takeaway": "Disappointing monthly delivery prints can trigger sharp profit-booking in premier auto counters following sustained multi-month rallies.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/m-m-shares-tank-4-turn-top-sensex-loser-after-nov-auto-sales-disappoint-126120100652_1.html"
-    },
-    {
-      "category": "general",
-      "priority": true,
       "tag": "Bilateral Trade",
-      "headline": "India, US at advanced stage of finalising bilateral trade agreement: MEA",
-      "summary": "The Ministry of External Affairs announced that India and the United States are in advanced negotiations to finalize a mutually beneficial, balanced, and commercially meaningful bilateral trade agreement. US chief negotiator Brendan Lynch and Indian counterparts are actively holding fresh discussions.",
-      "takeaway": "A formal trade pact between Washington and New Delhi could significantly lower tariff barriers and deepen long-term strategic supply chain integration.",
+      "headline": "India and US at advanced stage of finalising mutually beneficial trade agreement",
+      "summary": "The Ministry of External Affairs confirmed that India and the US are finalizing a comprehensive, commercially meaningful bilateral trade agreement. US chief negotiator Brendan Lynch and Indian counterparts are actively advancing negotiations.",
+      "takeaway": "A finalized trade framework could lower tariff barriers and deepen supply chain integration between Washington and New Delhi.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/economy/news/india-us-trade-deal-at-advanced-stage-as-negotiators-hold-fresh-talks-mea-126120100762_1.html"
     },
     {
-      "category": "general",
+      "category": "aerospace",
+      "priority": true,
+      "tag": "SpaceX Chip Debt",
+      "headline": "Goldman Sachs recommends buying SpaceX-related chip bonds over data center debt",
+      "summary": "Goldman Sachs analysts have advised investors to acquire SpaceX-related chip debt underwritten last month, citing superior risk-adjusted income profiles compared to traditional data center obligations. The trade reflects shifting credit allocation preferences toward high-grade aerospace infrastructure.",
+      "takeaway": "Commercial space infrastructure and proprietary semiconductor financing are drawing institutional debt away from saturated terrestrial data center builds.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/goldmans-new-ai-trade-buy-spacex-chip-debt-sell-data-centers-11796163580526.html"
+    },
+    {
+      "category": "aerospace",
       "priority": false,
-      "tag": "Market Regulation",
-      "headline": "Sebi chief flags risks of financial firms relying on common tech providers",
-      "summary": "SEBI Chairman Tuhin Kanta Pandey warned that operational disruption at a single shared technology provider could simultaneously paralyze multiple financial institutions across jurisdictions. The comments highlight growing systemic risks tied to third-party tech consolidation in capital markets.",
-      "takeaway": "Stricter regulatory compliance and mandatory technology risk frameworks will increasingly target market infrastructure subsidiaries.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-chief-flags-risks-of-financial-firms-relying-on-common-tech-providers-126120101024_1.html"
+      "tag": "Defense Equities",
+      "headline": "Jay Thakkar recommends buying Data Patterns and JSW Steel futures amid volatility",
+      "summary": "Market analysts have highlighted defense electronics player Data Patterns as a top technical buy alongside JSW Steel futures as the Nifty navigates the 25,500–26,000 range. Domestic defense manufacturing continues to attract strong technical momentum.",
+      "takeaway": "Defense electronics maintain structural outperformance potential backed by long-term order books and localization mandates.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/data-patterns-axis-bank-jsw-steel-shares-top-3-stocks-to-buy-check-ratings-target-price-stop-loss-by-jay-thakkar-11796173726609.html"
+    },
+    {
+      "category": "general",
+      "priority": true,
+      "tag": "Global Macro",
+      "headline": "Warren Buffett, legendary investor and Berkshire Hathaway leader, dies at 96",
+      "summary": "Warren Buffett passed away at the age of 96, closing an extraordinary era for Berkshire Hathaway and global financial markets. Global leaders and titans from Jamie Dimon to Bill Gates paid tribute to his enduring value-investing philosophy.",
+      "takeaway": "The loss of the 'Oracle of Omaha' prompts a global reassessment of classic long-term value investing principles among institutional allocators.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/5463b4f8-8a7b-4c5f-88b4-59954944b0a9?syn-25a6b1a6=1"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Labor & Employment",
-      "headline": "Job openings rose in October to highest level in more than two years",
-      "summary": "Available job openings in the United States increased by 214,000 in October to reach 7.74 million, marking the highest level recorded since May 2024. The stronger-than-expected labor demand points to persistent economic resilience.",
-      "takeaway": "Unyielding labor market tightness complicates central bank easing timelines as wage-driven inflationary pressures linger.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/01/job-openings-report-october-2026.html"
+      "tag": "Global Semis",
+      "headline": "Nvidia CEO Jensen Huang testifies on US tech policy and semiconductor oversight",
+      "summary": "Nvidia shares rebounded 4% on NASDAQ to $157.04 after a 22% monthly correction, while CEO Jensen Huang addressed US congressional inquiries regarding trade compliance and supply networks. Semiconductor equities continue to dictate broader tech index sentiment.",
+      "takeaway": "Heightened regulatory scrutiny on semiconductor supply chains introduces intermittent volatility for AI hardware bellwethers.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/nvidia-stock-jumps-4-today-after-22-crash-in-a-month-whats-driving-the-it-stock-check-returns-11796137237385.html"
     }
   ],
   "indices": {
@@ -184,26 +144,26 @@
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,393.88",
-        "change": "+1.32%",
+        "value": "7,404.20",
+        "change": "+1.46%",
         "up": true
       },
       {
         "name": "NASDAQ",
-        "value": "24,698.78",
-        "change": "+2.36%",
+        "value": "24,800.05",
+        "change": "+2.78%",
         "up": true
       },
       {
         "name": "DOW JONES",
-        "value": "50,971.32",
-        "change": "+0.39%",
+        "value": "50,935.33",
+        "change": "+0.32%",
         "up": true
       },
       {
         "name": "NIKKEI 225",
-        "value": "60,355.85",
-        "change": "+0.47%",
+        "value": "61,357.52",
+        "change": "+1.66%",
         "up": true
       }
     ],
