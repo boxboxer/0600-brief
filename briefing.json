@@ -1,236 +1,222 @@
 {
-  "generated_ist": "04 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO ECHO",
-  "motorsport_schedule": [],
+  "generated_ist": "05 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO FOXTROT",
+  "motorsport_schedule": [
+    {
+      "series": "F1",
+      "session": "Qualifying / Race",
+      "ist_time": "Sat-Sun, Abu Dhabi GP Weekend IST"
+    }
+  ],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Target Price",
-      "headline": "Morgan Stanley raises NSE target price by 20% to Rs 2,785; raises FY27-FY29 EPS estimates",
-      "summary": "Morgan Stanley has raised its FY27-FY29 earnings per share (EPS) estimates for the National Stock Exchange (NSE) by 7-10 per cent and increased its price target by 20 per cent to Rs 2,785. The upgrade cites a faster-than-expected recovery in trading activity following the second-quarter slowdown and an improvement in the exchange's index options market share.",
-      "takeaway": "This valuation upgrade reflects robust structural cash flows in domestic market infrastructure despite intermittent regulatory headwinds.",
+      "tag": "NSE Flows",
+      "headline": "Goldman Sachs Projects Nifty 50 at 28,500 by 2027 Amid Accelerated Earnings Growth",
+      "summary": "Goldman Sachs Research anticipates a robust rebound for Indian equities, predicting the Nifty 50 benchmark to reach 28,500 by 2027. Corporate earnings growth is projected to hit 15 percent across 2027 and 2028, bolstered by India's underlying economic strength.",
+      "takeaway": "Institutional investors should position for structural earnings upgrades, though risks like global tariffs require selective sectoral hedging.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/morgan-stanley-raises-nse-target-price-by-20-to-rs-2785-raises-fy27-fy29-eps-estimates/articleshow/136421834.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Mineral Exchange",
-      "headline": "IEX incorporates wholly-owned subsidiary for mineral trading",
-      "summary": "Indian Energy Exchange (IEX) has incorporated a wholly-owned subsidiary belonging to the financial services industry under 'activities auxiliary to financial service activities'. The new entity will operate as a specialized mineral exchange, as informed by IEX to the BSE.",
-      "takeaway": "Diversifying into commodity and mineral derivatives creates a fresh institutional growth vector outside core power markets.",
+      "tag": "SEBI Regulations",
+      "headline": "SEBI Implements New CAS and F&O Expiry Settlement Rules Starting December 7",
+      "summary": "Effective December 7, expiring stock and index F&O contracts will be settled using volume-weighted average prices (VWAP) calculated strictly during the 3 pm to 3:30 pm window. Additionally, Closing Auction Sessions (CAS) will be shortened to 10 minutes.",
+      "takeaway": "Derivatives traders must adjust intraday execution models and risk controls to account for the newly mandated VWAP expiry pricing framework.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/iex-incorporates-wholly-owned-subsidiary-for-mineral-trading/articleshow/136421938.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "SEBI InvITs",
-      "headline": "SEBI eases approval norms for conversion of privately listed InvITs into public InvITs",
-      "summary": "The Securities and Exchange Board of India (SEBI) on Thursday eased unitholder approval norms for converting privately listed Infrastructure Investment Trusts (InvITs) into public InvITs. The change makes the mandatory 75 per cent approval requirement applicable to the total votes cast rather than the value of all outstanding units.",
-      "takeaway": "This regulatory relaxation will streamline liquidity events and capital recycling for infrastructure developers and institutional sponsors.",
+      "tag": "PSU Capital Raises",
+      "headline": "IREDA Board Approves Rs 2,994 Crore Fundraise via Qualified Institutions Placement",
+      "summary": "The board of the Indian Renewable Energy Development Agency approved raising up to Rs 2,994 crore through a QIP on December 4, 2026. The transaction caps post-issue dilution of the President of India's shareholding at 3.76%.",
+      "takeaway": "The capital injection will strengthen balance sheet capacity for aggressive green energy financing, though near-term equity dilution must be factored in.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-eases-approval-norms-for-conversion-of-privately-listed-invits-into-public-invits/articleshow/136421771.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "IPO Irregularities",
-      "headline": "V-Marc India, 10 others pay Rs 7-cr to settle Sebi case over alleged IPO irregularities",
-      "summary": "V-Marc India and 10 other entities have paid Rs 7 crore to settle a SEBI case concerning alleged initial public offering (IPO) irregularities. The settlement resolves allegations that the firm and its management devised a scheme to manipulate IPO subscriptions and post-listing share prices by routing funds through multiple entities.",
-      "takeaway": "The swift enforcement and monetary settlement underscore SEBI's aggressive stance against post-listing manipulation and promoter-led artificial volume creation.",
+      "tag": "FPI Tax Compliance",
+      "headline": "Income Tax Department Issues Uniform Procedures for Foreign Investors Claiming Treaty Benefits",
+      "summary": "The Income Tax Department notified Income Tax Rule 75, establishing clear documentation procedures for non-residents seeking tax treaty benefits. Pre-April 1, 2017 investments continue to retain statutory grandfathering protections.",
+      "takeaway": "Streamlined compliance lowers administrative friction for foreign institutional capital entering Indian capital markets.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/v-marc-india-10-others-pay-rs-7-cr-to-settle-sebi-case-over-alleged-ipo-irregularities/articleshow/136420691.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "RBI MPC Policy",
-      "headline": "RBI MPC Meeting LIVE: Hike decision today at 10 AM; Watch Governor's speech",
-      "summary": "Governor Sanjay Malhotra is scheduled to announce the Reserve Bank of India's monetary policy decision today, December 4, at 10 am IST. The announcement covers benchmark repo rate adjustments, the overarching monetary policy stance, and the central bank's updated assessment of domestic inflation and economic growth.",
-      "takeaway": "Markets remain highly sensitive to policy signaling regarding domestic liquidity tightening versus growth support.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/rbi-mpc-meeting-live-hike-decision-today-at-10-am-watch-governors-speech-amid-expectations-all-eyes-on-impact-11796317742044.html"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "US Nonfarm Payrolls",
-      "headline": "The big November jobs report will be released Friday. Here's what to expect",
-      "summary": "Economists estimate that U.S. nonfarm payrolls likely expanded by 86,000 during November, cooling from the sharp October surge of 165,000. This data point will dictate near-term Federal Reserve rate expectations and drive global currency and Treasury volatility.",
-      "takeaway": "A softer-than-expected labor print will reinforce Fed easing expectations, impacting global bond yields and emerging market capital flows.",
+      "tag": "Global Liquidity",
+      "headline": "OECD Warns Global Buffers Wear Thin as AI Sell-Off and Debt Pressures Mount",
+      "summary": "The OECD raised its global growth forecast but cautioned that high sovereign debt, stubborn inflation, and equity market shocks could strain economic cushions. This follows broad market pullbacks across major technology equities.",
+      "takeaway": "Macro strategists should monitor cross-border capital flight risks as valuations in high-multiple sectors undergo severe readjustment.",
       "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/03/jobs-report-november-2026-expectation.html"
+      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "French Bonds",
-      "headline": "French government bonds rally on Lisnard polling surge",
-      "summary": "French government bonds rallied sharply as the emergence of right-wing presidential hopeful David Lisnard sparked investor optimism. Markets priced in a higher probability of avoiding a politically destabilizing Le Pen-Mélenchon run-off.",
-      "takeaway": "European sovereign debt spreads are reacting dynamically to shifting domestic political alignments and fiscal risk perceptions.",
+      "tag": "US Labor Market",
+      "headline": "US Nonfarm Payrolls Record Shocking 6,000 Drop in November as Labor Momentum Stalls",
+      "summary": "November payroll figures contracted by 6,000 jobs, sharply reversing prior expectations of labor market resilience despite the unemployment rate ticking lower. The unexpected drop complicates upcoming monetary policy decisions for the Federal Reserve.",
+      "takeaway": "Bond markets and Fed funds futures are pricing in heightened probabilities of aggressive rate cuts to stave off further macroeconomic deceleration.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense & Airspace",
+      "headline": "US F-16 Fighter Jet Downed Near Iran as Pilot Rescued via Drone Boat",
+      "summary": "A United States Air Force F-16 fighter jet went down near the contested Strait of Hormuz during a regional mission. The pilot was successfully rescued in good condition by an uncrewed surface drone vessel.",
+      "takeaway": "Heightened geopolitical friction in the Middle East escalates operational risks for tactical aviation assets operating near critical maritime chokepoints.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Civil & Defense MRO",
+      "headline": "Germany Receives Fifth Boeing P-8A Poseidon Maritime Patrol Aircraft",
+      "summary": "Berlin accepted delivery of its fifth Boeing P-8A Poseidon submarine-hunter aircraft, successfully concluding its initial batch acquisition. A total of eight aircraft were ordered across two procurement tranches.",
+      "takeaway": "Strengthens NATO anti-submarine warfare capabilities along the European eastern and northern flanks amid rising regional defense outlays.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "UAV & Counter-UAV",
+      "headline": "NATO Prepares Operational Capability for Eastern Flank Counter-Drone Initiative in 2027",
+      "summary": "The alliance is advancing its Eastern Flank Deterrence Initiative, targeting an initial operational capability for integrated counter-drone systems by 2027. The pivot follows hard lessons learned from tactical engagements in Ukraine.",
+      "takeaway": "Defense electronics and C-UAS suppliers stand to capture substantial procurement volume as European militaries harden border security grids.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Aero",
+      "headline": "Red Bull Surprised by McLaren's Long-Run Pace in Abu Dhabi Grand Prix Practice Sessions",
+      "summary": "Lando Norris topped FP2 ahead of Max Verstappen by nearly a tenth and a half at the Yas Marina Circuit. McLaren and Red Bull are locked in a fierce battle for third place in the constructors' championship, worth over $10 million in prize differential.",
+      "takeaway": "The constructors' runner-up battle directly dictates vital aerodynamic testing allocation via CFD and wind-tunnel time for the 2027 regulations.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Tech",
+      "headline": "Jorge Martin Undergoes Corrective Surgery Post-2026 MotoGP Season",
+      "summary": "Newly crowned and former championship contenders utilized the off-season window to address physical ailments, with Jorge Martin undergoing surgery for persistent right shoulder and hand injuries. Mid-season procedures remain restricted due to intense race calendar demands.",
+      "takeaway": "Rider physical rehabilitation schedules dictate pre-season winter testing efficacy for factory MotoGP development squads.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880365/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "general",
+      "priority": true,
+      "tag": "Global Intelligence",
+      "headline": "Nvidia CEO Jensen Huang Faces Intense Scrutiny and Filing Delays Amid Corporate Governance Probe",
+      "summary": "Nvidia disclosed material weaknesses in its financial reporting internal controls and delayed its quarterly filing following congressional testimony. CEO Jensen Huang addressed lawmakers regarding corporate compliance and device security access.",
+      "takeaway": "Governance overhang and audit delays introduce considerable valuation volatility for premier artificial intelligence bellwether equities.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/049e215d-8e78-48dd-80e4-b99c46525a50?syn-25a6b1a6=1"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Space Middleware",
-      "headline": "Cimarron Selects AdaCore’s SPARK Pro for AURORA Resilient Space Middleware",
-      "summary": "Cimarron has adopted AdaCore's SPARK Pro—a formally verifiable subset of the Ada language—for the control-critical core of its Advanced Unified Runtime for On-orbit Resilient Applications (AURORA). This middleware is designed to secure high-reliability, fault-tolerant execution environments for on-orbit spacecraft processing.",
-      "takeaway": "Formal verification tools are becoming mandatory for next-generation defense and commercial space architectures to eliminate runtime software vulnerabilities.",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/cimarron-selects-adacores-spark-pro-for-aurora-resilient-space-middleware/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Ground Station Network",
-      "headline": "Terran Orbital Expands Ground Network with New S- and X-Band Antenna in Italy",
-      "summary": "Terran Orbital announced that its Italian subsidiary, Tyvak International, has supported MapSat with the installation of a new S-band and X-band antenna system. This expansion significantly boosts the data downlink capacity and coverage of Terran Orbital's European ground infrastructure.",
-      "takeaway": "Increased ground-station footprint enhances real-time telemetry throughput for LEO commercial constellation operators.",
-      "source": "SpaceNews",
-      "url": "https://spacenews.com/terran-orbital-expands-ground-network-with-new-s-and-x-band-antenna-in-italy/"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Cybersecurity & Defense",
-      "headline": "US Air Force cloud breach underscores risks ahead of 2027 zero trust deadline",
-      "summary": "A reported data breach of Cloud One, the U.S. Air Force enterprise cloud-computing platform, highlights that zero trust cybersecurity remains a moving operational target. Defense officials are scrambling to secure legacy hardware and operational technology ahead of strict 2027 mandates.",
-      "takeaway": "Vulnerabilities in critical military cloud infrastructure will accelerate defense prime contract spending on advanced end-to-end encryption and zero-trust architectures.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/03/us-air-force-cloud-breach-underscores-risks-ahead-of-2027-zero-trust-deadline/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Tactical Sensor Integration",
-      "headline": "EU project to link battlefield sensors advances after 8-nation live test",
-      "summary": "A Thales-led European Union defense project successfully completed an eight-nation live test aimed at linking disparate battlefield sensors. The initiative is part of broader efforts to share tactical data between allied forces alongside NATO's Eastern Flank Deterrence Initiative.",
-      "takeaway": "Interoperability between multi-domain sensors is critical for European defense integration and drives long-term procurement budgets for prime contractors like Thales.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/03/eu-project-to-link-battlefield-sensors-advances-after-8-nation-live-test/"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Power Unit Regulation",
-      "headline": "Why Norris doesn't even need the simulator to know F1 2027 will be better",
-      "summary": "Formula 1 drivers are eagerly awaiting the 2027 regulatory overhaul, which introduces a 60/40 power split between the internal combustion engine and electrical generation in two steps. Following minor aerodynamic 'refinements' by the FIA, drivers anticipate more natural racing dynamics under the upcoming power units.",
-      "takeaway": "The heavy reliance on electrical propulsion in 2027 power units will fundamentally shift powertrain engineering and race strategy across all constructor teams.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/why-norris-doesnt-even-need-the-simulator-to-know-f1-2027-will-be-better/10880218/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "Aero Development",
-      "headline": "Mercedes to run split specification F1 cars in Abu Dhabi GP to evaluate Sepang upgrade",
-      "summary": "With both world titles secured, Mercedes will run split aerodynamic configurations on Kimi Antonelli and Russell's cars at the Abu Dhabi Grand Prix. The test aims to evaluate the upgrade package first introduced at the Malaysian Grand Prix to secure clear development data for the 2027 chassis.",
-      "takeaway": "Utilizing dead-rubber end-of-season grands prix for correlation testing provides a crucial R&D advantage for winter factory development.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/mercedes-to-run-split-specification-f1-cars-in-abu-dhabi-gp-to-evaluate-sepang-upgrade/10880036/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
     },
     {
       "category": "general",
-      "priority": false,
-      "tag": "Cyber Security Encryption",
-      "headline": "Tech companies issue urgent call for advanced security over AI threat",
-      "summary": "Major technology firms have issued an urgent joint call for advanced encryption upgrades following a direct warning from the U.S. National Security Agency (NSA). Discoveries indicate that rapid breakthroughs in artificial intelligence are threatening traditional encryption codes much sooner than previously anticipated.",
-      "takeaway": "Financial institutions and global tech enterprises face massive capital expenditure outlays to transition legacy security protocols to quantum-resistant encryption.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no"
-    },
-    {
-      "category": "general",
-      "priority": false,
-      "tag": "Geopolitics & Sanctions",
-      "headline": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
-      "summary": "Nvidia CEO Jensen Huang faced intense questioning from U.S. lawmakers during a bruising Senate hearing regarding the illicit smuggling of advanced AI chips into China. The hearing also addressed national security concerns and scrutiny over his relationship with a suspected intelligence operative.",
-      "takeaway": "Heightened congressional oversight over semiconductor export controls threatens to tighten compliance friction and impact profit margins for US chipmakers.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss"
+      "priority": true,
+      "tag": "Cybersecurity",
+      "headline": "Leading AI Labs Anthropic and OpenAI Identified as Vulnerable to Advanced State-Sponsored Cyberattacks",
+      "summary": "Independent security reviews revealed that primary artificial intelligence research laboratories lack adequate safeguards against sophisticated state hackers attempting to extract proprietary model weights. The findings underscore critical vulnerabilities in foundational model security.",
+      "takeaway": "Governments are likely to introduce mandatory federal cybersecurity baselines for generative AI developers, inflating compliance overhead.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,648.50",
-        "change": "-0.08%",
-        "up": false
+        "value": "25,698.90",
+        "change": "+0.20%",
+        "up": true
       },
       {
         "name": "BSE SENSEX",
-        "value": "83,367.37",
-        "change": "-0.31%",
-        "up": false
+        "value": "83,796.94",
+        "change": "+0.52%",
+        "up": true
       },
       {
         "name": "NIFTY BANK",
-        "value": "63,275.70",
-        "change": "-0.80%",
-        "up": false
+        "value": "64,118.80",
+        "change": "+1.33%",
+        "up": true
       },
       {
         "name": "INDIA VIX",
-        "value": "15.31",
-        "change": "-4.89%",
+        "value": "15.06",
+        "change": "-1.63%",
         "up": false
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,405.98",
-        "change": "+0.02%",
-        "up": true
+        "value": "7,297.07",
+        "change": "-1.41%",
+        "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "24,773.02",
-        "change": "-0.11%",
+        "value": "24,186.78",
+        "change": "-2.03%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "51,156.87",
-        "change": "+0.43%",
-        "up": true
+        "value": "50,760.80",
+        "change": "-0.97%",
+        "up": false
       },
       {
         "name": "NIKKEI 225",
-        "value": "62,084.17",
-        "change": "+0.77%",
-        "up": true
+        "value": "59,944.73",
+        "change": "-2.70%",
+        "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+1.60%",
-        "up": true
+        "change": "-0.86%",
+        "up": false
       },
       {
         "symbol": "HAL",
-        "change": "+0.18%",
-        "up": true
+        "change": "-0.33%",
+        "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "-0.36%",
-        "up": false
+        "change": "+1.69%",
+        "up": true
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.99%",
-        "up": false
+        "change": "+0.44%",
+        "up": true
       },
       {
         "symbol": "HDFC BANK",
-        "change": "+0.45%",
+        "change": "+0.01%",
         "up": true
       }
     ]
