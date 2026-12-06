@@ -1,143 +1,133 @@
 {
-  "generated_ist": "05 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO FOXTROT",
+  "generated_ist": "06 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO GOLF",
   "motorsport_schedule": [
     {
       "series": "F1",
-      "session": "Qualifying / Race",
-      "ist_time": "Sat-Sun, Abu Dhabi GP Weekend IST"
+      "session": "Qualifying",
+      "ist_time": "Saturday, 06 Dec 2026"
     }
   ],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "Goldman Sachs Projects Nifty 50 at 28,500 by 2027 Amid Accelerated Earnings Growth",
-      "summary": "Goldman Sachs Research anticipates a robust rebound for Indian equities, predicting the Nifty 50 benchmark to reach 28,500 by 2027. Corporate earnings growth is projected to hit 15 percent across 2027 and 2028, bolstered by India's underlying economic strength.",
-      "takeaway": "Institutional investors should position for structural earnings upgrades, though risks like global tariffs require selective sectoral hedging.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/indian-equities-may-rebound-in-2027-nifty-50-seen-at-28500-as-earnings-growth-accelerates-goldman-sachs/articleshow/136470176.cms"
+      "tag": "Crypto & AI Risk",
+      "headline": "Bitcoin Prices Plunge Below $42,000 Amid AI-Driven Threats and Standard Chartered Forecast Cuts",
+      "summary": "Bitcoin prices fell as much as 22% to $41,985 on Friday, hitting their lowest level since January 2024 due to AI-driven threats. Standard Chartered subsequently cut its forecast for cryptocurrency valuations heading into 2027.",
+      "takeaway": "The dramatic drawdown highlights emerging technological contagion risks across digital assets, prompting institutional reallocations toward defensive macro safe havens.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-sorted-standard-chartered-cuts-forecast-for-2027-11796538439922.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "Commodities & Gold",
+      "headline": "MCX Gold Trades at ₹1,30,159 Per 10gm as Safe-Haven Demand Surges Past $3,793 an Ounce",
+      "summary": "The MCX gold rate in India stands at ₹1,30,159 per 10 gm, hovering approximately ₹11,000 above its recent 15-month low of ₹1,19,110. Globally, spot gold reached $3,793 an ounce, driving banks to seek sudden margin payments as gold loan LTV limits faced intense pressure.",
+      "takeaway": "Sharp precious metal rallies compound credit monitoring strains for retail lenders managing loan-to-value thresholds against sudden volatility spikes.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "SEBI Regulations",
-      "headline": "SEBI Implements New CAS and F&O Expiry Settlement Rules Starting December 7",
-      "summary": "Effective December 7, expiring stock and index F&O contracts will be settled using volume-weighted average prices (VWAP) calculated strictly during the 3 pm to 3:30 pm window. Additionally, Closing Auction Sessions (CAS) will be shortened to 10 minutes.",
-      "takeaway": "Derivatives traders must adjust intraday execution models and risk controls to account for the newly mandated VWAP expiry pricing framework.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebis-new-cas-rules-kick-in-december-7-heres-what-fampo-traders-should-know/slideshow/136471127.cms"
+      "tag": "Telecom Valuations",
+      "headline": "Jio Platforms Targets Initiated by Jefferies and Morgan Stanley Following Strong IPO Performance",
+      "summary": "Mukesh Ambani-backed Jio Platforms shares are trading about 25% above their initial public offering price as Morgan Stanley and Jefferies initiate positive coverage. Analysts highlight structural cash-flow improvements and capital efficiency while noting risks from potential tariff delays.",
+      "takeaway": "Initiation by top-tier brokerages underscores institutional confidence in digital infrastructure cash generation despite competitive telecom headwinds.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "PSU Capital Raises",
-      "headline": "IREDA Board Approves Rs 2,994 Crore Fundraise via Qualified Institutions Placement",
-      "summary": "The board of the Indian Renewable Energy Development Agency approved raising up to Rs 2,994 crore through a QIP on December 4, 2026. The transaction caps post-issue dilution of the President of India's shareholding at 3.76%.",
-      "takeaway": "The capital injection will strengthen balance sheet capacity for aggressive green energy financing, though near-term equity dilution must be factored in.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/ireda-board-approves-rs-2994-cr-fundraise-via-qip/articleshow/136457526.cms"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "FPI Tax Compliance",
-      "headline": "Income Tax Department Issues Uniform Procedures for Foreign Investors Claiming Treaty Benefits",
-      "summary": "The Income Tax Department notified Income Tax Rule 75, establishing clear documentation procedures for non-residents seeking tax treaty benefits. Pre-April 1, 2017 investments continue to retain statutory grandfathering protections.",
-      "takeaway": "Streamlined compliance lowers administrative friction for foreign institutional capital entering Indian capital markets.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tax-dept-issues-uniform-clear-procedures-for-foreign-investors-to-claim-tax-treaty-benefits/articleshow/136457286.cms"
+      "tag": "Dividend Yields",
+      "headline": "Religare Broking Lists ONGC and Coal India Among Top December 2026 High-Yield Dividend Stocks",
+      "summary": "Religare Broking has released its fundamental basket of top ten high-dividend-paying shares for December 2026, featuring state-backed cash cows like ONGC and Coal India. Selection metrics prioritize robust balance-sheet fundamentals and consistent payout history.",
+      "takeaway": "Income-focused institutional portfolios continue rotating into high-yield state equities to hedge against broader market consolidation phases.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Liquidity",
-      "headline": "OECD Warns Global Buffers Wear Thin as AI Sell-Off and Debt Pressures Mount",
-      "summary": "The OECD raised its global growth forecast but cautioned that high sovereign debt, stubborn inflation, and equity market shocks could strain economic cushions. This follows broad market pullbacks across major technology equities.",
-      "takeaway": "Macro strategists should monitor cross-border capital flight risks as valuations in high-multiple sectors undergo severe readjustment.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html"
+      "tag": "Global FX & Yields",
+      "headline": "US Dollar Index Surges Nearly 10% to Reach Strongest Level Since March 2025 on Yield Supremacy",
+      "summary": "The greenback has rallied aggressively against a basket of peers, achieving its strongest valuation since March 2025 following a near-10% surge driven by persistent yield supremacy. This strength persists ahead of the upcoming US Federal Reserve policy decision.",
+      "takeaway": "G-10 currency divergence driven by US yield resilience continues to pressure emerging market capital flows and imported commodity pricing.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Cybersecurity & Cryptography",
+      "headline": "OpenAI and Anthropic Accelerate Post-Quantum Cryptography Overhaul Schedules to First Half of 2027",
+      "summary": "Leading artificial intelligence developers OpenAI and Anthropic are fast-tracking plans to overhaul core encryption systems by the first half of 2027. The move comes in response to internal warnings regarding structural weaknesses in legacy cryptographic architectures against advanced threats.",
+      "takeaway": "Enterprise technology spend will increasingly pivot toward quantum-resistant security layers, imposing substantial infrastructure costs on financial and cloud service providers.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "US Labor Market",
-      "headline": "US Nonfarm Payrolls Record Shocking 6,000 Drop in November as Labor Momentum Stalls",
-      "summary": "November payroll figures contracted by 6,000 jobs, sharply reversing prior expectations of labor market resilience despite the unemployment rate ticking lower. The unexpected drop complicates upcoming monetary policy decisions for the Federal Reserve.",
-      "takeaway": "Bond markets and Fed funds futures are pricing in heightened probabilities of aggressive rate cuts to stave off further macroeconomic deceleration.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html"
+      "tag": "Exchange Operations",
+      "headline": "NYSE and Nasdaq Prepare for Extended Hours Trading Amid Institutional Global Demand",
+      "summary": "Wall Street infrastructure operators are adapting to structural shifts as the NYSE and Nasdaq extend opening hours to cater to round-the-clock global investors. The transition triggers ongoing debates regarding liquidity fragmentation and execution risks during off-peak hours.",
+      "takeaway": "Extended operating windows redefine market-making economics and force execution desks to upgrade risk-management systems for 23-hour trading cycles.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense & Airspace",
-      "headline": "US F-16 Fighter Jet Downed Near Iran as Pilot Rescued via Drone Boat",
-      "summary": "A United States Air Force F-16 fighter jet went down near the contested Strait of Hormuz during a regional mission. The pilot was successfully rescued in good condition by an uncrewed surface drone vessel.",
-      "takeaway": "Heightened geopolitical friction in the Middle East escalates operational risks for tactical aviation assets operating near critical maritime chokepoints.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/mideast-africa/2026/12/04/us-f-16-goes-down-near-iran-pilot-rescued-by-drone-boat-report/"
+      "tag": "Gray Zone Defense",
+      "headline": "Air Chief Marshal Ashutosh Dixit Emphasizes Human Capital and R&D in Modern Gray-Zone Conflicts",
+      "summary": "Addressing the centenary carnival of IIT-ISM Dhanbad, Air Chief Marshal Ashutosh Dixit noted that modern military strength heavily relies on researchers, engineers, and scientists operating in gray-zone domains beyond open warfare. He stressed that technological innovation is as critical as traditional hardware platforms.",
+      "takeaway": "Indian defense procurement policy continues to pivot heavily toward indigenous R&D talent pipelines and academic-military industrial partnerships.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Civil & Defense MRO",
-      "headline": "Germany Receives Fifth Boeing P-8A Poseidon Maritime Patrol Aircraft",
-      "summary": "Berlin accepted delivery of its fifth Boeing P-8A Poseidon submarine-hunter aircraft, successfully concluding its initial batch acquisition. A total of eight aircraft were ordered across two procurement tranches.",
-      "takeaway": "Strengthens NATO anti-submarine warfare capabilities along the European eastern and northern flanks amid rising regional defense outlays.",
+      "tag": "Military Execution",
+      "headline": "US Military Executes Former Army Major Nidal Hasan by Firing Squad at Fort Hood",
+      "summary": "In the first execution carried out by the US military since 1961, former Army Major Nidal Hasan was executed by a firing squad of 14 soldiers at 1:17 p.m. CST on December 5. The action followed a lengthy legal battle spanning more than a decade since the 2009 mass shooting incident.",
+      "takeaway": "The rare enforcement of military capital punishment marks a historic legal milestone for United States court-martial protocols.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/04/fifth-poseidon-submarine-hunter-lands-in-germany-completing-berlins-first-batch/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "UAV & Counter-UAV",
-      "headline": "NATO Prepares Operational Capability for Eastern Flank Counter-Drone Initiative in 2027",
-      "summary": "The alliance is advancing its Eastern Flank Deterrence Initiative, targeting an initial operational capability for integrated counter-drone systems by 2027. The pivot follows hard lessons learned from tactical engagements in Ukraine.",
-      "takeaway": "Defense electronics and C-UAS suppliers stand to capture substantial procurement volume as European militaries harden border security grids.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/04/nato-to-launch-counter-drone-eastern-flank-deterrence-initiative-next-year/"
+      "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Aero",
-      "headline": "Red Bull Surprised by McLaren's Long-Run Pace in Abu Dhabi Grand Prix Practice Sessions",
-      "summary": "Lando Norris topped FP2 ahead of Max Verstappen by nearly a tenth and a half at the Yas Marina Circuit. McLaren and Red Bull are locked in a fierce battle for third place in the constructors' championship, worth over $10 million in prize differential.",
-      "takeaway": "The constructors' runner-up battle directly dictates vital aerodynamic testing allocation via CFD and wind-tunnel time for the 2027 regulations.",
+      "tag": "F1 Technical Rules",
+      "headline": "Pirelli Expands Dry Compound Range to Include Soft C6 Tyre for 2027 Formula 1 Season",
+      "summary": "Formula 1 tyre supplier Pirelli has announced its complete compound allocation for 2027, introducing an ultra-soft C6 dry compound to expand the range from C1. The regulatory and technical update aims to increase pit-stop variety and enhance strategic racing action.",
+      "takeaway": "The addition of a sixth dry compound will force teams to fundamentally redesign race strategy simulations and tyre degradation models for next-generation cars.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/we-need-to-find-something-extra-red-bull-surprised-by-mclarens-pace-in-abu-dhabi/10880504/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "MotoGP Tech",
-      "headline": "Jorge Martin Undergoes Corrective Surgery Post-2026 MotoGP Season",
-      "summary": "Newly crowned and former championship contenders utilized the off-season window to address physical ailments, with Jorge Martin undergoing surgery for persistent right shoulder and hand injuries. Mid-season procedures remain restricted due to intense race calendar demands.",
-      "takeaway": "Rider physical rehabilitation schedules dictate pre-season winter testing efficacy for factory MotoGP development squads.",
+      "tag": "F1 Aero & Qualifying",
+      "headline": "Isack Hadjar Claims Maiden F1 Pole Position at Abu Dhabi GP Season Finale for Red Bull",
+      "summary": "Red Bull's Isack Hadjar secured a stunning maiden Formula 1 pole position at the Abu Dhabi Grand Prix season finale, outpacing Kimi Antonelli by one tenth in the Q3 shootout. Meanwhile, McLaren's Lando Norris noted unexpected pace swings after leading practice sessions.",
+      "takeaway": "Hadjar's pole performance highlights shifting driver dynamics within Red Bull's stable as the team fights to secure third in the constructors' championship.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/jorge-martin-undergoes-surgery-after-2026-motogp-season/10880365/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
-      "priority": true,
-      "tag": "Global Intelligence",
-      "headline": "Nvidia CEO Jensen Huang Faces Intense Scrutiny and Filing Delays Amid Corporate Governance Probe",
-      "summary": "Nvidia disclosed material weaknesses in its financial reporting internal controls and delayed its quarterly filing following congressional testimony. CEO Jensen Huang addressed lawmakers regarding corporate compliance and device security access.",
-      "takeaway": "Governance overhang and audit delays introduce considerable valuation volatility for premier artificial intelligence bellwether equities.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1"
-    },
-    {
-      "category": "general",
-      "priority": true,
-      "tag": "Cybersecurity",
-      "headline": "Leading AI Labs Anthropic and OpenAI Identified as Vulnerable to Advanced State-Sponsored Cyberattacks",
-      "summary": "Independent security reviews revealed that primary artificial intelligence research laboratories lack adequate safeguards against sophisticated state hackers attempting to extract proprietary model weights. The findings underscore critical vulnerabilities in foundational model security.",
-      "takeaway": "Governments are likely to introduce mandatory federal cybersecurity baselines for generative AI developers, inflating compliance overhead.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1"
+      "priority": false,
+      "tag": "Geopolitics & Security",
+      "headline": "Three Foreign Nationals Among Eight Killed in Militant Attack on Reko Diq Mining Project in Pakistan",
+      "summary": "A militant attack on the Reko Diq mining project in Pakistan's Balochistan region resulted in the deaths of three foreign nationals and five local personnel, with dozens temporarily held hostage. Regional authorities have launched intensive security sweeps following the assault.",
+      "takeaway": "Security vulnerabilities in remote resource-extraction corridors continue to pose severe operational and geopolitical risks for foreign direct investments in South Asia.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
     }
   ],
   "indices": {
@@ -156,7 +146,7 @@
       },
       {
         "name": "NIFTY BANK",
-        "value": "64,118.80",
+        "value": "64,118.75",
         "change": "+1.33%",
         "up": true
       },
@@ -182,7 +172,7 @@
       },
       {
         "name": "DOW JONES",
-        "value": "50,760.80",
+        "value": "50,760.79",
         "change": "-0.97%",
         "up": false
       },
