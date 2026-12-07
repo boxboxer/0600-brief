@@ -1,159 +1,159 @@
 {
-  "generated_ist": "06 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO GOLF",
+  "generated_ist": "07 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO ALPHA",
   "motorsport_schedule": [
     {
       "series": "F1",
-      "session": "Qualifying",
-      "ist_time": "Saturday, 06 Dec 2026"
+      "session": "Race",
+      "ist_time": "Sunday, 05:30 PM IST"
     }
   ],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "Crypto & AI Risk",
-      "headline": "Bitcoin Prices Plunge Below $42,000 Amid AI-Driven Threats and Standard Chartered Forecast Cuts",
-      "summary": "Bitcoin prices fell as much as 22% to $41,985 on Friday, hitting their lowest level since January 2024 due to AI-driven threats. Standard Chartered subsequently cut its forecast for cryptocurrency valuations heading into 2027.",
-      "takeaway": "The dramatic drawdown highlights emerging technological contagion risks across digital assets, prompting institutional reallocations toward defensive macro safe havens.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/cryptocurrency/bitcoin-prices-plunge-below-42-000-for-first-time-in-3-years-sorted-standard-chartered-cuts-forecast-for-2027-11796538439922.html"
+      "tag": "NSE Flows",
+      "headline": "Sensex gains over 100 points as Nifty holds above 25,700 and IT stocks surge",
+      "summary": "Benchmark indices demonstrated resilience on December 7, 2026, with the Sensex rising over 100 points and the Nifty staying firm above 25,700. Sectoral momentum was led by a strong rally in the Nifty IT index, which climbed nearly 3% to 34,033 supported by broad-based buying.",
+      "takeaway": "Renewed institutional interest in technology counters is cushioning domestic indices against broader midcap volatility.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "Commodities & Gold",
-      "headline": "MCX Gold Trades at ₹1,30,159 Per 10gm as Safe-Haven Demand Surges Past $3,793 an Ounce",
-      "summary": "The MCX gold rate in India stands at ₹1,30,159 per 10 gm, hovering approximately ₹11,000 above its recent 15-month low of ₹1,19,110. Globally, spot gold reached $3,793 an ounce, driving banks to seek sudden margin payments as gold loan LTV limits faced intense pressure.",
-      "takeaway": "Sharp precious metal rallies compound credit monitoring strains for retail lenders managing loan-to-value thresholds against sudden volatility spikes.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/commodities/gold-silver-rates-today-6-december-will-mcx-price-rally-in-india-continue-after-us-fed-meeting-experts-views-target-11796491462827.html"
+      "tag": "Midcap Outperformance",
+      "headline": "Multibagger defence share Raymond hits 52-week high following 6% intraday rally",
+      "summary": "A prominent defence sector stock opened at INR 1,303.80 and surged to an intraday high of INR 1,384.70 on December 7, extending its annual gains to 220% in 2026. Strong buying interest reflects ongoing domestic capital allocation toward localized manufacturing and sovereign defense frameworks.",
+      "takeaway": "Continued rerating of defense equities underscores strong retail and institutional participation in structural indigenization themes.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-220-in-2026-defence-share-raymond-hits-52-week-high-on-6-intraday-rally-buy-or-sell-11796628313711.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Telecom Valuations",
-      "headline": "Jio Platforms Targets Initiated by Jefferies and Morgan Stanley Following Strong IPO Performance",
-      "summary": "Mukesh Ambani-backed Jio Platforms shares are trading about 25% above their initial public offering price as Morgan Stanley and Jefferies initiate positive coverage. Analysts highlight structural cash-flow improvements and capital efficiency while noting risks from potential tariff delays.",
-      "takeaway": "Initiation by top-tier brokerages underscores institutional confidence in digital infrastructure cash generation despite competitive telecom headwinds.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/jio-platforms-share-price-target-jefferies-morgan-stanley-mukesh-ambani-stock-gets-buy-calls-up-25-from-ipo-price-11796466012512.html"
+      "tag": "FPI Flows",
+      "headline": "Foreign investors pull $40 million from Indian textile stocks as FPI outflows persist",
+      "summary": "Foreign portfolio investors withdrew $40 million from Indian textile counters in November, adding to a cumulative outbound flow of $269 million over the past year. Analysts note that upcoming Free Trade Agreements (FTAs) will be critical to reviving export growth sentiment.",
+      "takeaway": "Persistent foreign capital flight from traditional labor-intensive sectors highlights selective sector rotation toward high-growth technology and financial assets.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/mark-to-market/indian-textile-stocks-fpi-outflows-fta-export-growth-outlook-11796626308602.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Dividend Yields",
-      "headline": "Religare Broking Lists ONGC and Coal India Among Top December 2026 High-Yield Dividend Stocks",
-      "summary": "Religare Broking has released its fundamental basket of top ten high-dividend-paying shares for December 2026, featuring state-backed cash cows like ONGC and Coal India. Selection metrics prioritize robust balance-sheet fundamentals and consistent payout history.",
-      "takeaway": "Income-focused institutional portfolios continue rotating into high-yield state equities to hedge against broader market consolidation phases.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/top-dividend-yield-stocks-to-buy-in-december-2026-ongc-coal-india-among-10-shares-paying-highest-dividend-full-list-11796534952896.html"
+      "tag": "IPO Markets",
+      "headline": "Oyo parent Oravel slashes proposed IPO valuation target to $2.5 billion",
+      "summary": "Hospitality major Oyo has downscaled its proposed IPO size to INR 3,350 crore, marking a steep cut from the INR 6,650 crore target outlined in its updated draft red herring prospectus issued in June. The adjustment aligns primary market offerings with more conservative valuation multiples.",
+      "takeaway": "Issuers are adopting pragmatic pricing strategies to secure successful institutional subscriptions amidst fluctuating secondary market liquidity.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global FX & Yields",
-      "headline": "US Dollar Index Surges Nearly 10% to Reach Strongest Level Since March 2025 on Yield Supremacy",
-      "summary": "The greenback has rallied aggressively against a basket of peers, achieving its strongest valuation since March 2025 following a near-10% surge driven by persistent yield supremacy. This strength persists ahead of the upcoming US Federal Reserve policy decision.",
-      "takeaway": "G-10 currency divergence driven by US yield resilience continues to pressure emerging market capital flows and imported commodity pricing.",
+      "tag": "Global Central Banks",
+      "headline": "Economists expect back-to-back rate hikes from Federal Reserve amid sticky inflation",
+      "summary": "Global rate-setters meeting this week are widely anticipated by economists to implement a 25 bps rate hike while looking past short-term stock market volatility. Persistent domestic inflation pressures in advanced economies continue to dictate aggressive monetary tightening cycles.",
+      "takeaway": "Hawkish central bank trajectories risk tightening global liquidity conditions and elevating borrowing costs across emerging market debt portfolios.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/207ea02a-e716-417e-b04a-4e5a3d66e094"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Cybersecurity & Cryptography",
-      "headline": "OpenAI and Anthropic Accelerate Post-Quantum Cryptography Overhaul Schedules to First Half of 2027",
-      "summary": "Leading artificial intelligence developers OpenAI and Anthropic are fast-tracking plans to overhaul core encryption systems by the first half of 2027. The move comes in response to internal warnings regarding structural weaknesses in legacy cryptographic architectures against advanced threats.",
-      "takeaway": "Enterprise technology spend will increasingly pivot toward quantum-resistant security layers, imposing substantial infrastructure costs on financial and cloud service providers.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/f98a5a08-f757-44ad-935b-27ea0b0a43ac?syn-25a6b1a6=1"
+      "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Exchange Operations",
-      "headline": "NYSE and Nasdaq Prepare for Extended Hours Trading Amid Institutional Global Demand",
-      "summary": "Wall Street infrastructure operators are adapting to structural shifts as the NYSE and Nasdaq extend opening hours to cater to round-the-clock global investors. The transition triggers ongoing debates regarding liquidity fragmentation and execution risks during off-peak hours.",
-      "takeaway": "Extended operating windows redefine market-making economics and force execution desks to upgrade risk-management systems for 23-hour trading cycles.",
+      "tag": "Market Infrastructure",
+      "headline": "Wall Street transitions to 23-hour trading schedules starting in Asian morning sessions",
+      "summary": "U.S. stock exchanges have officially initiated 23-hour trading windows, enabling investors across key Asian financial hubs to execute trades during local working hours. The operational shift is designed to capture continuous liquidity across global time zones.",
+      "takeaway": "Extended trading hours will fundamentally alter Asian institutional workflows and increase overnight volatility transmission into domestic sessions.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/bc842478-fa8b-45c4-b277-7ae26898cf2f"
+      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Gray Zone Defense",
-      "headline": "Air Chief Marshal Ashutosh Dixit Emphasizes Human Capital and R&D in Modern Gray-Zone Conflicts",
-      "summary": "Addressing the centenary carnival of IIT-ISM Dhanbad, Air Chief Marshal Ashutosh Dixit noted that modern military strength heavily relies on researchers, engineers, and scientists operating in gray-zone domains beyond open warfare. He stressed that technological innovation is as critical as traditional hardware platforms.",
-      "takeaway": "Indian defense procurement policy continues to pivot heavily toward indigenous R&D talent pipelines and academic-military industrial partnerships.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/air-chief-marshal-ashutosh-dixit-centenary-carnival-of-iit-ism-dhanbad/article71783273.ece"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Military Execution",
-      "headline": "US Military Executes Former Army Major Nidal Hasan by Firing Squad at Fort Hood",
-      "summary": "In the first execution carried out by the US military since 1961, former Army Major Nidal Hasan was executed by a firing squad of 14 soldiers at 1:17 p.m. CST on December 5. The action followed a lengthy legal battle spanning more than a decade since the 2009 mass shooting incident.",
-      "takeaway": "The rare enforcement of military capital punishment marks a historic legal milestone for United States court-martial protocols.",
+      "tag": "Defense Revenue",
+      "headline": "Global arms industry revenue climbs 7.7% to a record $766 billion in 2025",
+      "summary": "According to SIPRI data, combined revenues for the world’s 100 largest defense manufacturers expanded to $766 billion in 2025, marking the industry's most lucrative year on record. Escalating geopolitical tensions have accelerated sovereign procurement budgets and long-term order-book fulfillment.",
+      "takeaway": "Sustained upward revenue trajectories for major defense contractors reinforce structural tailwinds for domestic defense manufacturing indigenization.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/video/2026/12/05/nidal-hasan-executed-by-firing-squad-at-fort-hood-2/"
+      "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Civil Aviation",
+      "headline": "Search operations for missing Malaysia Airlines flight MH370 formally resume",
+      "summary": "Authorities have resumed the search operation for the Malaysia Airlines Boeing jet that vanished in 2014, marking one of the most prolonged investigative efforts in civil aviation history. Families and aviation experts continue to pursue definitive answers regarding the disappearance.",
+      "takeaway": "Renewed search efforts highlight ongoing commitments to aviation safety accountability and deep-sea search technological capabilities.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
+    },
+    {
+      "category": "motorsport",
+      "priority": true,
+      "tag": "F1 Aero & Regulation",
+      "headline": "McLaren considers right of review following Lando Norris penalty in Abu Dhabi finale",
+      "summary": "Max Verstappen secured his fifth win of 2026 at the Abu Dhabi Grand Prix following a tense 58-lap battle, while a post-race 5-second penalty applied to Lando Norris stripped McLaren of third place in the constructors' championship in favor of Red Bull. McLaren management is actively evaluating a formal right of review request regarding the stewards' decision.",
+      "takeaway": "Post-season regulatory disputes highlight the high-stakes engineering and financial implications of final championship standings.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Technical Rules",
-      "headline": "Pirelli Expands Dry Compound Range to Include Soft C6 Tyre for 2027 Formula 1 Season",
-      "summary": "Formula 1 tyre supplier Pirelli has announced its complete compound allocation for 2027, introducing an ultra-soft C6 dry compound to expand the range from C1. The regulatory and technical update aims to increase pit-stop variety and enhance strategic racing action.",
-      "takeaway": "The addition of a sixth dry compound will force teams to fundamentally redesign race strategy simulations and tyre degradation models for next-generation cars.",
+      "tag": "F1 Commercial",
+      "headline": "Abu Dhabi Grand Prix secures 10-year contract extension with Formula 1 until 2040",
+      "summary": "Formula 1 management and Yas Marina Circuit promoters have finalized a decade-long contract extension, ensuring the venue will host the sport's traditional season finale through 2040. The twilight race has served as the championship climax annually since 2014.",
+      "takeaway": "Long-term calendar locking provides Middle Eastern promoters and F1 commercial entities with sustained multi-year revenue visibility.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/pirelli-to-boost-f1-strategy-with-softest-c6-compound-for-2027/10880586/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/"
     },
     {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Aero & Qualifying",
-      "headline": "Isack Hadjar Claims Maiden F1 Pole Position at Abu Dhabi GP Season Finale for Red Bull",
-      "summary": "Red Bull's Isack Hadjar secured a stunning maiden Formula 1 pole position at the Abu Dhabi Grand Prix season finale, outpacing Kimi Antonelli by one tenth in the Q3 shootout. Meanwhile, McLaren's Lando Norris noted unexpected pace swings after leading practice sessions.",
-      "takeaway": "Hadjar's pole performance highlights shifting driver dynamics within Red Bull's stable as the team fights to secure third in the constructors' championship.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/f1-abu-dhabi-gp-qualifying-report/10880692/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "category": "general",
+      "priority": true,
+      "tag": "State Policy",
+      "headline": "Telangana Chief Minister Revanth Reddy unveils 13 new industrial policies at Global Summit",
+      "summary": "During the Invest Telangana Global Summit in Hyderabad, Chief Minister Revanth Reddy rolled out 13 strategic policies alongside Union Defence Minister Rajnath Singh. The initiative aims to accelerate regional infrastructure development and attract cross-border capital inflows.",
+      "takeaway": "Proactive state-level economic reforms are crucial for decentralized industrial growth and regional manufacturing competitiveness in southern corridors.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Geopolitics & Security",
-      "headline": "Three Foreign Nationals Among Eight Killed in Militant Attack on Reko Diq Mining Project in Pakistan",
-      "summary": "A militant attack on the Reko Diq mining project in Pakistan's Balochistan region resulted in the deaths of three foreign nationals and five local personnel, with dozens temporarily held hostage. Regional authorities have launched intensive security sweeps following the assault.",
-      "takeaway": "Security vulnerabilities in remote resource-extraction corridors continue to pose severe operational and geopolitical risks for foreign direct investments in South Asia.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o"
+      "tag": "Judicial Precedent",
+      "headline": "Supreme Court allows Bilkis Bano to be impleaded in convicts' bail appeal hearings",
+      "summary": "The Supreme Court ruled that Bilkis Bano must be formally impleaded to contest appeals filed by two gangrape convicts who previously omitted her from case records. The bench emphasized that victims possess an unequivocal right to be heard in judicial proceedings.",
+      "takeaway": "The ruling reinforces constitutional protections for victims' rights within criminal jurisprudence and appellate processes.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,698.90",
-        "change": "+0.20%",
+        "value": "25,751.95",
+        "change": "+0.21%",
         "up": true
       },
       {
         "name": "BSE SENSEX",
-        "value": "83,796.94",
-        "change": "+0.52%",
+        "value": "83,950.69",
+        "change": "+0.18%",
         "up": true
       },
       {
         "name": "NIFTY BANK",
-        "value": "64,118.75",
-        "change": "+1.33%",
-        "up": true
+        "value": "63,916.35",
+        "change": "-0.32%",
+        "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "15.06",
-        "change": "-1.63%",
+        "value": "15.03",
+        "change": "-0.21%",
         "up": false
       }
     ],
@@ -178,35 +178,35 @@
       },
       {
         "name": "NIKKEI 225",
-        "value": "59,944.73",
-        "change": "-2.70%",
+        "value": "59,623.36",
+        "change": "-0.54%",
         "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "-0.86%",
+        "change": "-0.49%",
         "up": false
       },
       {
         "symbol": "HAL",
-        "change": "-0.33%",
+        "change": "-0.15%",
         "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "+1.69%",
+        "change": "+4.26%",
         "up": true
       },
       {
         "symbol": "RELIANCE",
-        "change": "+0.44%",
-        "up": true
+        "change": "-0.81%",
+        "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "+0.01%",
+        "change": "+0.09%",
         "up": true
       }
     ]
