@@ -1,213 +1,227 @@
 {
-  "generated_ist": "07 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO ALPHA",
-  "motorsport_schedule": [
-    {
-      "series": "F1",
-      "session": "Race",
-      "ist_time": "Sunday, 05:30 PM IST"
-    }
-  ],
+  "generated_ist": "09 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO CHARLIE",
+  "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
+      "tag": "Defense PSU",
+      "headline": "Nomura Picks HAL, BEL and GE Vernova T&D; Sees up to 43% Gains",
+      "summary": "Nomura expects heightened government capital expenditure to support major defense and infrastructure equities, issuing Buy ratings with targets pointing to up to 43% upside. The brokerage revised Hindustan Aeronautics Limited's target price upwards while highlighting robust earnings visibility across BEL and GE Vernova T&D India.",
+      "takeaway": "Strong institutional endorsement cements domestic defense PSUs as core portfolio holdings amid rising geopolitical risk premiums.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
       "tag": "NSE Flows",
-      "headline": "Sensex gains over 100 points as Nifty holds above 25,700 and IT stocks surge",
-      "summary": "Benchmark indices demonstrated resilience on December 7, 2026, with the Sensex rising over 100 points and the Nifty staying firm above 25,700. Sectoral momentum was led by a strong rally in the Nifty IT index, which climbed nearly 3% to 34,033 supported by broad-based buying.",
-      "takeaway": "Renewed institutional interest in technology counters is cushioning domestic indices against broader midcap volatility.",
+      "headline": "NIIT Learning Systems Shares Hit 20% Upper Circuit on First-Ever Buyback Announcement",
+      "summary": "NIIT Learning Systems shares surged to the 20% upper circuit limit following the board's announcement of its inaugural share buyback proposal. The corporate action comes alongside Q2 FY27 financials that showed an 11.1% year-on-year rise in revenue contrasted against a 20.5% drop in profit after tax.",
+      "takeaway": "Capital return signals management confidence, providing a strong near-term technical catalyst despite margin pressures.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/niit-learning-systems-shares-hit-20-upper-circuit-on-first-ever-buyback-announcement-up-30-in-2-week-whats-ahead-11796802910799.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Order Book",
+      "headline": "Aurionpro Solutions Shares Rise After Rs 150 Cr Order Win for Nagpur Metro Phase 2",
+      "summary": "Aurionpro Solutions secured a Rs 150 crore contract to deploy and maintain an automated fare collection system spanning the four-year Nagpur Metro Phase 2 project lifecycle. The installation incorporates open-loop EMV, National Common Mobility Card (NCMC), and QR-based ticketing architectures.",
+      "takeaway": "Consistent transit technology contract wins reinforce multi-year revenue visibility and solidify the company's urban mobility footprint.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/aurionpro-solutions-shares-rise-after-rs-150-cr-order-win-shares-soar-24-in-a-week-can-the-rally-continue-key-levels-11796797168074.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "SEBI Compliance",
+      "headline": "SAT Orders SEBI to Share Additional Documents with Jane Street",
+      "summary": "The Securities Appellate Tribunal mandated SEBI to provide crucial documents to Jane Street to support its defense against market manipulation allegations that triggered a temporary ban in July last year. The regulatory disclosure directive marks a procedural twist in the high-profile compliance case.",
+      "takeaway": "Enhanced document access may alter regulatory enforcement dynamics and shape defense strategies in institutional algorithmic trading disputes.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-adani-enterprises-iocl-share-price-07-december-2026/liveblog/136512124.cms"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Midcap Outperformance",
-      "headline": "Multibagger defence share Raymond hits 52-week high following 6% intraday rally",
-      "summary": "A prominent defence sector stock opened at INR 1,303.80 and surged to an intraday high of INR 1,384.70 on December 7, extending its annual gains to 220% in 2026. Strong buying interest reflects ongoing domestic capital allocation toward localized manufacturing and sovereign defense frameworks.",
-      "takeaway": "Continued rerating of defense equities underscores strong retail and institutional participation in structural indigenization themes.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/multibagger-stock-to-buy-up-220-in-2026-defence-share-raymond-hits-52-week-high-on-6-intraday-rally-buy-or-sell-11796628313711.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "FPI Flows",
-      "headline": "Foreign investors pull $40 million from Indian textile stocks as FPI outflows persist",
-      "summary": "Foreign portfolio investors withdrew $40 million from Indian textile counters in November, adding to a cumulative outbound flow of $269 million over the past year. Analysts note that upcoming Free Trade Agreements (FTAs) will be critical to reviving export growth sentiment.",
-      "takeaway": "Persistent foreign capital flight from traditional labor-intensive sectors highlights selective sector rotation toward high-growth technology and financial assets.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/mark-to-market/indian-textile-stocks-fpi-outflows-fta-export-growth-outlook-11796626308602.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "IPO Markets",
-      "headline": "Oyo parent Oravel slashes proposed IPO valuation target to $2.5 billion",
-      "summary": "Hospitality major Oyo has downscaled its proposed IPO size to INR 3,350 crore, marking a steep cut from the INR 6,650 crore target outlined in its updated draft red herring prospectus issued in June. The adjustment aligns primary market offerings with more conservative valuation multiples.",
-      "takeaway": "Issuers are adopting pragmatic pricing strategies to secure successful institutional subscriptions amidst fluctuating secondary market liquidity.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/ipo/oyo-parent-oravel-ipo-price-band-oyo-valuation-11796618239121.html"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Central Banks",
-      "headline": "Economists expect back-to-back rate hikes from Federal Reserve amid sticky inflation",
-      "summary": "Global rate-setters meeting this week are widely anticipated by economists to implement a 25 bps rate hike while looking past short-term stock market volatility. Persistent domestic inflation pressures in advanced economies continue to dictate aggressive monetary tightening cycles.",
-      "takeaway": "Hawkish central bank trajectories risk tightening global liquidity conditions and elevating borrowing costs across emerging market debt portfolios.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/26ce9b75-1a84-4039-9ec7-9eea51f7d7b6"
+      "tag": "Global Macro",
+      "headline": "US Fed Meeting December 2026: Rate Hike Expectations and Policy Outlook",
+      "summary": "The U.S. Federal Reserve is widely anticipated to implement a 25 basis point interest rate hike, lifting the federal funds target range to 4%–4.25% to combat persistent above-target inflation. Markets remain hyper-sensitive to incoming policy signals from incoming leadership regarding central bank independence.",
+      "takeaway": "A hawkish Fed pivot pressures global risk assets and tightens dollar liquidity conditions across emerging market debt channels.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Market Infrastructure",
-      "headline": "Wall Street transitions to 23-hour trading schedules starting in Asian morning sessions",
-      "summary": "U.S. stock exchanges have officially initiated 23-hour trading windows, enabling investors across key Asian financial hubs to execute trades during local working hours. The operational shift is designed to capture continuous liquidity across global time zones.",
-      "takeaway": "Extended trading hours will fundamentally alter Asian institutional workflows and increase overnight volatility transmission into domestic sessions.",
+      "tag": "Crypto Liquidity",
+      "headline": "Trump Media Group’s $2.5bn Bitcoin Bet Unravels as Crypto Prices Plummets",
+      "summary": "A severe downturn in cryptocurrency markets has squeezed corporate balance sheets, triggering multiple margin calls on leveraged digital asset holdings. The rapid valuation decline highlights structural vulnerability in balance sheets heavily exposed to volatile token prices.",
+      "takeaway": "Aggressive corporate crypto treasuries amplify equity downside risk when digital asset liquidity dries up rapidly.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/091cb611-555f-4ff0-b295-cfec7b645651"
+      "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Geopolitical Energy",
+      "headline": "Iran Holds Public Holiday to Conserve Fuel Amid Severe Gas Shortages",
+      "summary": "Iranian authorities implemented emergency public closures and holidays to conserve domestic gas and power supplies amid crippling cold weather. Sustained foreign blockades and infrastructure strikes have severely exacerbated domestic shortages of heating gas and medical supplies.",
+      "takeaway": "Severe domestic energy bottlenecks in producer nations risk triggering regional supply dislocations and elevated spot LNG volatility.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense Revenue",
-      "headline": "Global arms industry revenue climbs 7.7% to a record $766 billion in 2025",
-      "summary": "According to SIPRI data, combined revenues for the world’s 100 largest defense manufacturers expanded to $766 billion in 2025, marking the industry's most lucrative year on record. Escalating geopolitical tensions have accelerated sovereign procurement budgets and long-term order-book fulfillment.",
-      "takeaway": "Sustained upward revenue trajectories for major defense contractors reinforce structural tailwinds for domestic defense manufacturing indigenization.",
+      "tag": "Defense & UAVs",
+      "headline": "Autonomous Black Hawk Navigates and Lands Without Pilot Assistance",
+      "summary": "The U.S. Army successfully executed a landmark flight demonstration where a UH-60L Black Hawk helicopter navigated and landed entirely autonomously. This milestone advances military efforts to retrofit legacy rotary-wing fleets with optionally piloted avionics suites.",
+      "takeaway": "Scalable autonomy packages will drastically reduce aircrew exposure in contested environments and lower long-term flight hour maintenance overhead.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/2026/12/06/global-arms-industry-revenue-climbs-to-record-in-2025-sipri-reports/"
+      "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "ISRO & Space",
+      "headline": "US Air Force Confirms Space Weapons Testing Amid China’s Acceleration",
+      "summary": "Air Force Secretary Troy Meink confirmed that the United States has initiated testing of military weapons in orbital space to protect critical economic zones. The move mirrors parallel accelerations in Chinese counter-space capabilities and orbital infrastructure deployment.",
+      "takeaway": "The militarization of low Earth orbit accelerates commercial demand for encrypted, autonomous satellite architectures and space situational awareness.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Civil Aviation",
-      "headline": "Search operations for missing Malaysia Airlines flight MH370 formally resume",
-      "summary": "Authorities have resumed the search operation for the Malaysia Airlines Boeing jet that vanished in 2014, marking one of the most prolonged investigative efforts in civil aviation history. Families and aviation experts continue to pursue definitive answers regarding the disappearance.",
-      "takeaway": "Renewed search efforts highlight ongoing commitments to aviation safety accountability and deep-sea search technological capabilities.",
+      "tag": "Carrier Aviation",
+      "headline": "China Unveils New Submarine Hunting Capabilities to Protect Aircraft Carriers",
+      "summary": "China showcased a long-awaited shipborne anti-submarine warfare helicopter at the Zhuhai air show to safeguard its growing aircraft carrier fleet. Analysts note the platform is designed to replicate the robust, layered airborne anti-submarine defense systems utilized by U.S. carrier strike groups.",
+      "takeaway": "Closing critical anti-submarine gaps enhances Beijing's blue-water power projection capabilities in the Indo-Pacific theater.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Aero",
+      "headline": "Ferrari Paid the Price for Prioritizing Chassis Development in F1 2026",
+      "summary": "Ferrari team principal Fred Vasseur admitted that the Scuderia compromised its 2026 power unit competitiveness by over-allocating engineering resources to chassis development early in the project cycle. The admission contextualizes the power unit deficit Ferrari battled throughout the 57-race calendar.",
+      "takeaway": "With aggressive 2027 technical regulations looming, power unit architecture must match chassis aero efficiency from day one to avoid mid-season catch-up penalties.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Tech",
+      "headline": "Aprilia Tests Different Aero Solutions on 2027 MotoGP Prototype",
+      "summary": "Following a successful Valencia test session, Aprilia's technical team under Fabiano Sterlacchini is aggressively evaluating varied aerodynamic packages for its 2027 premier class contender. The reigning constructors' champion aims to leverage early aerodynamic concepts to maintain its technical momentum.",
+      "takeaway": "Advanced ground-effect and winglet configurations will dictate premier-class dominance under the upcoming 2027 MotoGP rule overhaul.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Global Geopolitics",
+      "headline": "Houthi Projectile Hits Riyadh Skyscraper, Injuring at Least 13",
+      "summary": "A projectile strike attributed to Iran-backed Houthi rebels impacted the Kingdom Tower in Riyadh, injuring at least 13 individuals. The attack marks a serious escalation targeting high-profile commercial and financial infrastructure in the heart of the Saudi capital.",
+      "takeaway": "Renewed ballistic and drone strikes on Gulf urban centers heighten regional security risks and insurance premiums for Middle Eastern infrastructure investments.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cmz9d05ypvzqo"
-    },
-    {
-      "category": "motorsport",
-      "priority": true,
-      "tag": "F1 Aero & Regulation",
-      "headline": "McLaren considers right of review following Lando Norris penalty in Abu Dhabi finale",
-      "summary": "Max Verstappen secured his fifth win of 2026 at the Abu Dhabi Grand Prix following a tense 58-lap battle, while a post-race 5-second penalty applied to Lando Norris stripped McLaren of third place in the constructors' championship in favor of Red Bull. McLaren management is actively evaluating a formal right of review request regarding the stewards' decision.",
-      "takeaway": "Post-season regulatory disputes highlight the high-stakes engineering and financial implications of final championship standings.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/mclaren-considering-right-of-review-request-after-disappointing-lando-norris-penalty/10881140/"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Commercial",
-      "headline": "Abu Dhabi Grand Prix secures 10-year contract extension with Formula 1 until 2040",
-      "summary": "Formula 1 management and Yas Marina Circuit promoters have finalized a decade-long contract extension, ensuring the venue will host the sport's traditional season finale through 2040. The twilight race has served as the championship climax annually since 2014.",
-      "takeaway": "Long-term calendar locking provides Middle Eastern promoters and F1 commercial entities with sustained multi-year revenue visibility.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/abu-dhabi-gp-lands-10-year-contract-extension-with-f1-until-2040/10880913/"
-    },
-    {
-      "category": "general",
-      "priority": true,
-      "tag": "State Policy",
-      "headline": "Telangana Chief Minister Revanth Reddy unveils 13 new industrial policies at Global Summit",
-      "summary": "During the Invest Telangana Global Summit in Hyderabad, Chief Minister Revanth Reddy rolled out 13 strategic policies alongside Union Defence Minister Rajnath Singh. The initiative aims to accelerate regional infrastructure development and attract cross-border capital inflows.",
-      "takeaway": "Proactive state-level economic reforms are crucial for decentralized industrial growth and regional manufacturing competitiveness in southern corridors.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/telangana/invest-telangana-global-summit-hyderabad-live-updates-december-7-2026/article71785729.ece"
+      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Judicial Precedent",
-      "headline": "Supreme Court allows Bilkis Bano to be impleaded in convicts' bail appeal hearings",
-      "summary": "The Supreme Court ruled that Bilkis Bano must be formally impleaded to contest appeals filed by two gangrape convicts who previously omitted her from case records. The bench emphasized that victims possess an unequivocal right to be heard in judicial proceedings.",
-      "takeaway": "The ruling reinforces constitutional protections for victims' rights within criminal jurisprudence and appellate processes.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/supreme-court-allows-bilkis-bano-to-intervene-in-appeals-by-two-gangrape-convicts/article71785983.ece"
+      "tag": "Tech Infrastructure",
+      "headline": "Flights Cancelled Across Japan After Outage Hits Travel Software Firm Amadeus",
+      "summary": "A major technical software failure originating at aviation IT provider Amadeus disrupted operations across Japanese airports, affecting approximately 14,000 travelers. The sudden system outage forced widespread flight cancellations and manual check-in workarounds.",
+      "takeaway": "Heavy reliance on centralized enterprise software vendors creates systemic operational fragility across global civil aviation networks.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,751.95",
-        "change": "+0.21%",
+        "value": "25,963.35",
+        "change": "+0.11%",
         "up": true
       },
       {
         "name": "BSE SENSEX",
-        "value": "83,950.69",
-        "change": "+0.18%",
+        "value": "84,492.79",
+        "change": "+0.10%",
         "up": true
       },
       {
         "name": "NIFTY BANK",
-        "value": "63,916.35",
-        "change": "-0.32%",
-        "up": false
+        "value": "64,295.95",
+        "change": "+0.22%",
+        "up": true
       },
       {
         "name": "INDIA VIX",
-        "value": "15.03",
-        "change": "-0.21%",
-        "up": false
+        "value": "14.43",
+        "change": "+0.01%",
+        "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,297.07",
-        "change": "-1.41%",
+        "value": "7,257.08",
+        "change": "-0.55%",
         "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "24,186.78",
-        "change": "-2.03%",
+        "value": "24,026.10",
+        "change": "-0.66%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "50,760.79",
-        "change": "-0.97%",
+        "value": "50,738.80",
+        "change": "-0.04%",
         "up": false
       },
       {
         "name": "NIKKEI 225",
-        "value": "59,623.36",
-        "change": "-0.54%",
+        "value": "59,354.99",
+        "change": "-1.10%",
         "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "-0.49%",
-        "up": false
+        "change": "+0.60%",
+        "up": true
       },
       {
         "symbol": "HAL",
-        "change": "-0.15%",
+        "change": "-1.22%",
         "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "+4.26%",
+        "change": "+1.94%",
         "up": true
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.81%",
+        "change": "-0.17%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "+0.09%",
-        "up": true
+        "change": "-0.51%",
+        "up": false
       }
     ]
   }
