@@ -1,227 +1,197 @@
 {
-  "generated_ist": "09 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO CHARLIE",
+  "generated_ist": "11 Dec 2026 · 12:50 PM IST",
+  "atis_code": "INFO ECHO",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "Defense PSU",
-      "headline": "Nomura Picks HAL, BEL and GE Vernova T&D; Sees up to 43% Gains",
-      "summary": "Nomura expects heightened government capital expenditure to support major defense and infrastructure equities, issuing Buy ratings with targets pointing to up to 43% upside. The brokerage revised Hindustan Aeronautics Limited's target price upwards while highlighting robust earnings visibility across BEL and GE Vernova T&D India.",
-      "takeaway": "Strong institutional endorsement cements domestic defense PSUs as core portfolio holdings amid rising geopolitical risk premiums.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-nomura-picks-hal-bel-and-ge-vernova-t-d-sees-up-to-43-potengains-check-targets-rational-11796804607411.html"
+      "tag": "AU Small Finance QIP",
+      "headline": "AU Small Finance Bank shares jump 3% after record ₹6,000-crore QIP",
+      "summary": "AU Small Finance Bank successfully raised ₹6,000 crore via a qualified institutional placement (QIP) priced at ₹960 per share, oversubscribed nearly five times with bids crossing ₹19,000 crore. The capital raise significantly expands the bank's capital adequacy base to support aggressive loan book expansion.",
+      "takeaway": "Strong institutional demand underscores investor confidence in mid-tier retail banking franchises despite broader macroeconomic headwinds and interest rate volatility.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/au-small-finance-bank-shares-jump-3-after-record-6-000-crore-qip-126121100257_1.html"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "NIIT Learning Systems Shares Hit 20% Upper Circuit on First-Ever Buyback Announcement",
-      "summary": "NIIT Learning Systems shares surged to the 20% upper circuit limit following the board's announcement of its inaugural share buyback proposal. The corporate action comes alongside Q2 FY27 financials that showed an 11.1% year-on-year rise in revenue contrasted against a 20.5% drop in profit after tax.",
-      "takeaway": "Capital return signals management confidence, providing a strong near-term technical catalyst despite margin pressures.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/niit-learning-systems-shares-hit-20-upper-circuit-on-first-ever-buyback-announcement-up-30-in-2-week-whats-ahead-11796802910799.html"
+      "tag": "Semiconductor JV",
+      "headline": "Carborundum Universal shares soar 15% on ₹1,200-cr Infineon deal, high volume",
+      "summary": "Murugappa Group's Carborundum Universal rallied 15% on heavy volume following its partnership with Infineon Technologies to establish a ₹1,200 crore ($141 million) silicon carbide wafer facility in India. The plant is engineered to cater to surging domestic and global demand from electric vehicles, renewable energy infrastructure, and data centres.",
+      "takeaway": "This marks a major milestone for India's domestic advanced semiconductor ecosystem, bridging critical supply chain gaps in compound power electronics.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/carborundum-universal-shares-soar-15-on-rs-1-200-cr-infineon-deal-high-volume-should-you-buy-murugappa-group-stock-11796966949346.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Order Book",
-      "headline": "Aurionpro Solutions Shares Rise After Rs 150 Cr Order Win for Nagpur Metro Phase 2",
-      "summary": "Aurionpro Solutions secured a Rs 150 crore contract to deploy and maintain an automated fare collection system spanning the four-year Nagpur Metro Phase 2 project lifecycle. The installation incorporates open-loop EMV, National Common Mobility Card (NCMC), and QR-based ticketing architectures.",
-      "takeaway": "Consistent transit technology contract wins reinforce multi-year revenue visibility and solidify the company's urban mobility footprint.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/aurionpro-solutions-shares-rise-after-rs-150-cr-order-win-shares-soar-24-in-a-week-can-the-rally-continue-key-levels-11796797168074.html"
+      "tag": "Swiggy Technical Rally",
+      "headline": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
+      "summary": "Swiggy shares surged 12% and featured strongly in technical momentum scans with an RSI reading comfortably above 50, supported by ICICI Securities' endorsement of Instamart's tier-II and tier-III recalibration. The food delivery and quick-commerce major has rallied 24% over a three-day span amid heavy trading volume.",
+      "takeaway": "Internal restructuring and operational expansion into smaller urban clusters are rapidly pivoting market sentiment toward near-term profitability.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "SEBI Compliance",
-      "headline": "SAT Orders SEBI to Share Additional Documents with Jane Street",
-      "summary": "The Securities Appellate Tribunal mandated SEBI to provide crucial documents to Jane Street to support its defense against market manipulation allegations that triggered a temporary ban in July last year. The regulatory disclosure directive marks a procedural twist in the high-profile compliance case.",
-      "takeaway": "Enhanced document access may alter regulatory enforcement dynamics and shape defense strategies in institutional algorithmic trading disputes.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sat-orders-sebi-to-share-additional-documents-with-jane-street/articleshow/136582332.cms"
+      "tag": "Shadowfax Logistics",
+      "headline": "Shadowfax Technologies surges 5% on heavy volume; zooms 231% since Feb",
+      "summary": "Shadowfax Technologies hit a fresh record high of ₹325.80 on the NSE during Friday's session, registering a massive 163% gain over its IPO issue price of ₹124 per share. Heavy institutional buying has propelled the logistics player up by 231% since February.",
+      "takeaway": "Rapid e-commerce penetration and robust third-party logistics demand continue to command premium valuations for scalable last-mile delivery networks.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231%E2%80%9D-since-feb-126121100409_1.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Macro",
-      "headline": "US Fed Meeting December 2026: Rate Hike Expectations and Policy Outlook",
-      "summary": "The U.S. Federal Reserve is widely anticipated to implement a 25 basis point interest rate hike, lifting the federal funds target range to 4%–4.25% to combat persistent above-target inflation. Markets remain hyper-sensitive to incoming policy signals from incoming leadership regarding central bank independence.",
-      "takeaway": "A hawkish Fed pivot pressures global risk assets and tightens dollar liquidity conditions across emerging market debt channels.",
-      "source": "Livemint",
-      "url": "https://www.livemint.com/market/stock-market-news/us-fed-meeting-december-2026-heres-date-time-expectations-where-to-watch-upcoming-kevin-warshs-policy-announcement-11796741960475.html"
+      "tag": "US CPI & Fed Rates",
+      "headline": "Gold, silver slide sharply on fears of further US interest rate hikes",
+      "summary": "Domestic MCX gold futures tumbled toward ₹1,25,650 per 10 grams and silver dropped toward ₹1,50,900 per kg as November US CPI inflation held at an annual rate of 3.7%. The sticky inflation print triggered broad Asian equity selloffs and fueled aggressive market bets on further Federal Reserve rate increases.",
+      "takeaway": "A resilient US consumer price index strengthens the US dollar index, creating short-term capital outflow pressures across emerging market equities and commodities.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Fiscal Deficit & Pay Panel",
+      "headline": "8th pay panel hikes may raise fiscal burden by 0.6% of GDP in FY28: Icra",
+      "summary": "ICRA estimates that upcoming 8th Pay Commission recommendations could elevate the Centre's fiscal burden by up to 0.6% of GDP in FY28. However, moderating subsidy bills and stringent discretionary spending controls are projected to help contain the fiscal deficit within the 4.4% to 4.5% of GDP band.",
+      "takeaway": "While consumption demand will receive a structural boost from civil servant salary revisions, government bond yields may face supply-side pricing pressures.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Crypto Liquidity",
-      "headline": "Trump Media Group’s $2.5bn Bitcoin Bet Unravels as Crypto Prices Plummets",
-      "summary": "A severe downturn in cryptocurrency markets has squeezed corporate balance sheets, triggering multiple margin calls on leveraged digital asset holdings. The rapid valuation decline highlights structural vulnerability in balance sheets heavily exposed to volatile token prices.",
-      "takeaway": "Aggressive corporate crypto treasuries amplify equity downside risk when digital asset liquidity dries up rapidly.",
+      "tag": "India-US Energy & Minerals",
+      "headline": "Critical minerals in focus as India, US launch energy security alliance",
+      "summary": "Oil Minister Hardeep Singh Puri and US Energy Secretary Chris Wright formally inaugurated the India-US Energy Security Partnership in Washington. The bilateral pact focuses on diversifying critical mineral supply chains, expanding clean energy trade, and deepening advanced technological cooperation.",
+      "takeaway": "This strategic framework bolsters India's green transition while insulating high-tech manufacturing ecosystems from geopolitical supply bottlenecks.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Civil Aviation Expansion",
+      "headline": "IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind this rally?",
+      "summary": "IndiGo shares advanced roughly 1% to near 52-week highs, trading around key technical resistance at ₹5,765 as competitors extended flight cancellations through December 17. The low-cost carrier's massive Airbus order backlog underpins long-term fleet expansion and positions it to capture displaced market share.",
+      "takeaway": "Domestic aviation consolidation consolidates market pricing power for dominant carriers capable of taking immediate delivery of narrowbody aircraft.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/indigo-shares-close-to-52-week-high-despite-spicejet-crisis-is-airbus-expansion-behind-this-rally-target-stoploss-11796968442457.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Global Defense Radar",
+      "headline": "Germany to install anti-ballistic radars on Nato’s eastern flank",
+      "summary": "Berlin is engaged in advanced discussions with Polish and Romanian authorities to deploy cutting-edge anti-ballistic radar equipment along NATO's eastern flank. The military hardware is specifically designed to detect incoming medium and long-range Russian ballistic missile threats in real time.",
+      "takeaway": "Accelerated militarization of European border corridors drives long-term procurement budgets for continental defense prime contractors and sensor manufacturers.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/16d2bb74-57a5-4391-8149-ed98c8385c58?syn-25a6b1a6=1"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Geopolitical Energy",
-      "headline": "Iran Holds Public Holiday to Conserve Fuel Amid Severe Gas Shortages",
-      "summary": "Iranian authorities implemented emergency public closures and holidays to conserve domestic gas and power supplies amid crippling cold weather. Sustained foreign blockades and infrastructure strikes have severely exacerbated domestic shortages of heating gas and medical supplies.",
-      "takeaway": "Severe domestic energy bottlenecks in producer nations risk triggering regional supply dislocations and elevated spot LNG volatility.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/6c151e05-38f5-4273-9c49-e893ac92254e"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense & UAVs",
-      "headline": "Autonomous Black Hawk Navigates and Lands Without Pilot Assistance",
-      "summary": "The U.S. Army successfully executed a landmark flight demonstration where a UH-60L Black Hawk helicopter navigated and landed entirely autonomously. This milestone advances military efforts to retrofit legacy rotary-wing fleets with optionally piloted avionics suites.",
-      "takeaway": "Scalable autonomy packages will drastically reduce aircrew exposure in contested environments and lower long-term flight hour maintenance overhead.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/2026/12/08/autonomous-black-hawk-navigates-lands-without-assistance/"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "ISRO & Space",
-      "headline": "US Air Force Confirms Space Weapons Testing Amid China’s Acceleration",
-      "summary": "Air Force Secretary Troy Meink confirmed that the United States has initiated testing of military weapons in orbital space to protect critical economic zones. The move mirrors parallel accelerations in Chinese counter-space capabilities and orbital infrastructure deployment.",
-      "takeaway": "The militarization of low Earth orbit accelerates commercial demand for encrypted, autonomous satellite architectures and space situational awareness.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/us-air-force-confirms-space-weapons-testing-amid-chinas-own-acceleration/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Carrier Aviation",
-      "headline": "China Unveils New Submarine Hunting Capabilities to Protect Aircraft Carriers",
-      "summary": "China showcased a long-awaited shipborne anti-submarine warfare helicopter at the Zhuhai air show to safeguard its growing aircraft carrier fleet. Analysts note the platform is designed to replicate the robust, layered airborne anti-submarine defense systems utilized by U.S. carrier strike groups.",
-      "takeaway": "Closing critical anti-submarine gaps enhances Beijing's blue-water power projection capabilities in the Indo-Pacific theater.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/08/china-unveils-new-submarine-hunting-capabilities-as-it-seeks-to-protect-aircraft-carriers/"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Aero",
-      "headline": "Ferrari Paid the Price for Prioritizing Chassis Development in F1 2026",
-      "summary": "Ferrari team principal Fred Vasseur admitted that the Scuderia compromised its 2026 power unit competitiveness by over-allocating engineering resources to chassis development early in the project cycle. The admission contextualizes the power unit deficit Ferrari battled throughout the 57-race calendar.",
-      "takeaway": "With aggressive 2027 technical regulations looming, power unit architecture must match chassis aero efficiency from day one to avoid mid-season catch-up penalties.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/what-ferrari-paid-the-price-for-in-f1-2026/10881516/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "MotoGP Tech",
-      "headline": "Aprilia Tests Different Aero Solutions on 2027 MotoGP Prototype",
-      "summary": "Following a successful Valencia test session, Aprilia's technical team under Fabiano Sterlacchini is aggressively evaluating varied aerodynamic packages for its 2027 premier class contender. The reigning constructors' champion aims to leverage early aerodynamic concepts to maintain its technical momentum.",
-      "takeaway": "Advanced ground-effect and winglet configurations will dictate premier-class dominance under the upcoming 2027 MotoGP rule overhaul.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/aprilia-tests-different-aero-solutions-on-2027-motogp-bike/10881604/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Global Geopolitics",
-      "headline": "Houthi Projectile Hits Riyadh Skyscraper, Injuring at Least 13",
-      "summary": "A projectile strike attributed to Iran-backed Houthi rebels impacted the Kingdom Tower in Riyadh, injuring at least 13 individuals. The attack marks a serious escalation targeting high-profile commercial and financial infrastructure in the heart of the Saudi capital.",
-      "takeaway": "Renewed ballistic and drone strikes on Gulf urban centers heighten regional security risks and insurance premiums for Middle Eastern infrastructure investments.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss"
+      "tag": "Tata Sons RBI Compliance",
+      "headline": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
+      "summary": "Tata Sons formally committed to the Reserve Bank of India that it will initiate its mandatory public listing within 180 days of securing shareholder approval. The proposed corporate action follows a board vote on November 30, though execution remains contingent on a pending Bombay High Court suit filed by Tata Trusts.",
+      "takeaway": "A potential public float of the Tata Group holding company represents a landmark liquidity event for Indian capital markets and NBFC regulatory history.",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Tech Infrastructure",
-      "headline": "Flights Cancelled Across Japan After Outage Hits Travel Software Firm Amadeus",
-      "summary": "A major technical software failure originating at aviation IT provider Amadeus disrupted operations across Japanese airports, affecting approximately 14,000 travelers. The sudden system outage forced widespread flight cancellations and manual check-in workarounds.",
-      "takeaway": "Heavy reliance on centralized enterprise software vendors creates systemic operational fragility across global civil aviation networks.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss"
+      "tag": "Israel Government Transition",
+      "headline": "Gadi Eisenkot wins confidence vote to form new government in Israel",
+      "summary": "Israeli lawmakers voted to back former military general Gadi Eisenkot in forming a new governing coalition, effectively ending Benjamin Netanyahu's extended grip on power. The incoming administration's primary mandate is to mend internal societal fractures and repair strained international diplomatic ties.",
+      "takeaway": "A transition in Israeli political leadership could recalibrate Middle Eastern diplomatic alignments and defense procurement postures moving into 2027.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,963.35",
-        "change": "+0.11%",
+        "value": "25,854.80",
+        "change": "+0.53%",
         "up": true
       },
       {
         "name": "BSE SENSEX",
-        "value": "84,492.79",
-        "change": "+0.10%",
+        "value": "84,083.72",
+        "change": "+0.29%",
         "up": true
       },
       {
         "name": "NIFTY BANK",
-        "value": "64,295.95",
-        "change": "+0.22%",
+        "value": "64,191.95",
+        "change": "+0.50%",
         "up": true
       },
       {
         "name": "INDIA VIX",
-        "value": "14.43",
-        "change": "+0.01%",
+        "value": "14.89",
+        "change": "+2.56%",
         "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,257.08",
-        "change": "-0.55%",
+        "value": "7,046.57",
+        "change": "-2.90%",
         "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "24,026.10",
-        "change": "-0.66%",
+        "value": "23,334.34",
+        "change": "-2.88%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "50,738.80",
-        "change": "-0.04%",
+        "value": "49,148.59",
+        "change": "-3.13%",
         "up": false
       },
       {
         "name": "NIKKEI 225",
-        "value": "59,354.99",
-        "change": "-1.10%",
+        "value": "57,564.61",
+        "change": "-3.76%",
         "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+0.60%",
+        "change": "+0.33%",
         "up": true
       },
       {
         "symbol": "HAL",
-        "change": "-1.22%",
-        "up": false
-      },
-      {
-        "symbol": "INFOSYS",
-        "change": "+1.94%",
+        "change": "+0.42%",
         "up": true
       },
       {
-        "symbol": "RELIANCE",
-        "change": "-0.17%",
+        "symbol": "INFOSYS",
+        "change": "-1.57%",
         "up": false
       },
       {
+        "symbol": "RELIANCE",
+        "change": "+0.38%",
+        "up": true
+      },
+      {
         "symbol": "HDFC BANK",
-        "change": "-0.51%",
-        "up": false
+        "change": "+1.39%",
+        "up": true
       }
     ]
   }
