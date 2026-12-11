@@ -1,163 +1,163 @@
 {
-  "generated_ist": "11 Dec 2026 · 12:50 PM IST",
+  "generated_ist": "11 Dec 2026 · 09:03 PM IST",
   "atis_code": "INFO ECHO",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "AU Small Finance QIP",
-      "headline": "AU Small Finance Bank shares jump 3% after record ₹6,000-crore QIP",
-      "summary": "AU Small Finance Bank successfully raised ₹6,000 crore via a qualified institutional placement (QIP) priced at ₹960 per share, oversubscribed nearly five times with bids crossing ₹19,000 crore. The capital raise significantly expands the bank's capital adequacy base to support aggressive loan book expansion.",
-      "takeaway": "Strong institutional demand underscores investor confidence in mid-tier retail banking franchises despite broader macroeconomic headwinds and interest rate volatility.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/au-small-finance-bank-shares-jump-3-after-record-6-000-crore-qip-126121100257_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Semiconductor JV",
-      "headline": "Carborundum Universal shares soar 15% on ₹1,200-cr Infineon deal, high volume",
-      "summary": "Murugappa Group's Carborundum Universal rallied 15% on heavy volume following its partnership with Infineon Technologies to establish a ₹1,200 crore ($141 million) silicon carbide wafer facility in India. The plant is engineered to cater to surging domestic and global demand from electric vehicles, renewable energy infrastructure, and data centres.",
-      "takeaway": "This marks a major milestone for India's domestic advanced semiconductor ecosystem, bridging critical supply chain gaps in compound power electronics.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/carborundum-universal-shares-soar-15-on-rs-1-200-cr-infineon-deal-high-volume-should-you-buy-murugappa-group-stock-11796966949346.html"
+      "tag": "NSE Flows",
+      "headline": "AU Small Finance Bank Raises Rs 6,000 Crore via QIP to Strengthen Capital Base",
+      "summary": "AU Small Finance Bank successfully launched a qualified institutional placement (QIP) priced at Rs 960 per share, raising Rs 6,000 crore against an initial target of Rs 4,000 crore due to robust demand. The offering drew strong participation from both foreign and domestic institutional investors, bolstering the bank's capital adequacy ratios.",
+      "takeaway": "The outsized institutional demand reflects continued confidence in mid-tier Indian banking balance sheets despite broader macroeconomic headwinds and rate pressures.",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Swiggy Technical Rally",
-      "headline": "Swiggy extends rally, zooms 12% on huge volume; stock up 24% in three days",
-      "summary": "Swiggy shares surged 12% and featured strongly in technical momentum scans with an RSI reading comfortably above 50, supported by ICICI Securities' endorsement of Instamart's tier-II and tier-III recalibration. The food delivery and quick-commerce major has rallied 24% over a three-day span amid heavy trading volume.",
-      "takeaway": "Internal restructuring and operational expansion into smaller urban clusters are rapidly pivoting market sentiment toward near-term profitability.",
+      "tag": "IPO Pipeline",
+      "headline": "Svatantra Microfin Sets Rs 104-110 Price Band for IPO Opening December 16",
+      "summary": "The Ananya Birla-founded microfinance lender is seeking a valuation of up to ₹10,200 crore through an IPO comprising a fresh issue of ₹1,365 crore and an offer for sale of ₹750 crore. Top institutional backers including Norges Bank and the IFC are queueing up for the ₹650-crore anchor book.",
+      "takeaway": "Strong anchor demand from global institutional heavyweights signals resilient appetite for high-yielding Indian rural microcredit segments.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/buzzing-stock-swiggy-share-extends-rally-zooms-12-on-huge-volume-stock-up-24-in-three-days-126121100410_1.html"
+      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Shadowfax Logistics",
-      "headline": "Shadowfax Technologies surges 5% on heavy volume; zooms 231% since Feb",
-      "summary": "Shadowfax Technologies hit a fresh record high of ₹325.80 on the NSE during Friday's session, registering a massive 163% gain over its IPO issue price of ₹124 per share. Heavy institutional buying has propelled the logistics player up by 231% since February.",
-      "takeaway": "Rapid e-commerce penetration and robust third-party logistics demand continue to command premium valuations for scalable last-mile delivery networks.",
+      "tag": "IPO Governance",
+      "headline": "Navi IPO: ED Cases Against Sachin Bansal and Past RBI Action Highlighted as Key Risks",
+      "summary": "Fintech firm Navi has filed draft papers with SEBI for a ₹3,000 crore all-fresh equity IPO, with risk disclosures flagging pending Enforcement Directorate proceedings against promoter Sachin Bansal and prior regulatory restrictions. Meanwhile, the company's lending arm PhonePe reported a 143% surge in lending revenue to ₹901 crore in H1 FY27.",
+      "takeaway": "Regulatory overhangs and promoter dependency could prompt institutional investors to demand a steeper valuation discount during book-building.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/shadowfax-technologies-surges-5-on-heavy-huge-volume-zooms-231%E2%80%9D-since-feb-126121100409_1.html"
+      "url": "https://www.business-standard.com/markets/ipo/navi-ipo-ed-cases-against-sachin-bansal-past-rbi-action-among-key-risks-126121100883_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "FPI Block Deals",
+      "headline": "GQG Partners Pares 1% Stake in JSW Energy for Rs 713 Crore Following Adani Trim",
+      "summary": "GQG Partners has sold a 0.84% stake in JSW Energy for ₹713 crore, halving its holding in the firm after a previous ₹10,153-crore stake reduction in Adani Power. This transaction underscores a broader pattern of portfolio trimming and profit-taking by major foreign institutional investors in Indian utility equities.",
+      "takeaway": "FPI capital rotation away from capital-intensive Indian power assets suggests a defensive pivot toward high-visibility cash-flow generators.",
+      "source": "Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "US CPI & Fed Rates",
-      "headline": "Gold, silver slide sharply on fears of further US interest rate hikes",
-      "summary": "Domestic MCX gold futures tumbled toward ₹1,25,650 per 10 grams and silver dropped toward ₹1,50,900 per kg as November US CPI inflation held at an annual rate of 3.7%. The sticky inflation print triggered broad Asian equity selloffs and fueled aggressive market bets on further Federal Reserve rate increases.",
-      "takeaway": "A resilient US consumer price index strengthens the US dollar index, creating short-term capital outflow pressures across emerging market equities and commodities.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/gold-silver-slide-sharply-on-fears-of-further-us-interest-rate-hikes-126121100331_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Fiscal Deficit & Pay Panel",
-      "headline": "8th pay panel hikes may raise fiscal burden by 0.6% of GDP in FY28: Icra",
-      "summary": "ICRA estimates that upcoming 8th Pay Commission recommendations could elevate the Centre's fiscal burden by up to 0.6% of GDP in FY28. However, moderating subsidy bills and stringent discretionary spending controls are projected to help contain the fiscal deficit within the 4.4% to 4.5% of GDP band.",
-      "takeaway": "While consumption demand will receive a structural boost from civil servant salary revisions, government bond yields may face supply-side pricing pressures.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/8th-pay-commission-may-cost-centre-up-to-0-6-of-gdp-in-fy28-icra-report-126121001176_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "India-US Energy & Minerals",
-      "headline": "Critical minerals in focus as India, US launch energy security alliance",
-      "summary": "Oil Minister Hardeep Singh Puri and US Energy Secretary Chris Wright formally inaugurated the India-US Energy Security Partnership in Washington. The bilateral pact focuses on diversifying critical mineral supply chains, expanding clean energy trade, and deepening advanced technological cooperation.",
-      "takeaway": "This strategic framework bolsters India's green transition while insulating high-tech manufacturing ecosystems from geopolitical supply bottlenecks.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/critical-minerals-in-focus-as-india-us-launch-energy-security-alliance-126121001355_1.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Civil Aviation Expansion",
-      "headline": "IndiGo shares close to 52-week high despite SpiceJet crisis; is airbus expansion behind this rally?",
-      "summary": "IndiGo shares advanced roughly 1% to near 52-week highs, trading around key technical resistance at ₹5,765 as competitors extended flight cancellations through December 17. The low-cost carrier's massive Airbus order backlog underpins long-term fleet expansion and positions it to capture displaced market share.",
-      "takeaway": "Domestic aviation consolidation consolidates market pricing power for dominant carriers capable of taking immediate delivery of narrowbody aircraft.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/indigo-shares-close-to-52-week-high-despite-spicejet-crisis-is-airbus-expansion-behind-this-rally-target-stoploss-11796968442457.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Global Defense Radar",
-      "headline": "Germany to install anti-ballistic radars on Nato’s eastern flank",
-      "summary": "Berlin is engaged in advanced discussions with Polish and Romanian authorities to deploy cutting-edge anti-ballistic radar equipment along NATO's eastern flank. The military hardware is specifically designed to detect incoming medium and long-range Russian ballistic missile threats in real time.",
-      "takeaway": "Accelerated militarization of European border corridors drives long-term procurement budgets for continental defense prime contractors and sensor manufacturers.",
+      "tag": "Global Macro",
+      "headline": "Oil Tumbles to Four-Month Low as Brent Slumps 6% on Iran Peace Hopes and Middle East Shifts",
+      "summary": "Brent crude fell as much as 6% to hit a four-month low following the ousting of Israeli Prime Minister Benjamin Netanyahu and a U.S. House resolution aimed at restricting military involvement. The sharp commodity sell-off provided crucial relief to importing economies like India.",
+      "takeaway": "Lower crude benchmarks directly alleviate domestic inflationary pressures and improve India's current account deficit outlook.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa"
+      "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "FX & Liquidity",
+      "headline": "Rupee Strengthens to 92.43 per Dollar on Soft Crude Prices and FPI Inflows",
+      "summary": "The Indian rupee appreciated 0.37% on Friday to settle at 92.43 against the US dollar, aided by a 3.8% drop in Brent crude and sustained foreign portfolio inflows. Concurrently, US consumer price data showed annual inflation holding at 3.7% in November, reinforcing hawkish Federal Reserve expectations.",
+      "takeaway": "Persistent global real interest rates near 3% continue to cap emerging market currency gains despite favorable domestic trade inputs.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Geopolitics & Trade",
+      "headline": "India and Czech Republic Elevate Ties to Strategic Partnership, Target Triple Bilateral Trade",
+      "summary": "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis elevated bilateral relations to a strategic partnership during talks in Prague, setting a target to triple annual two-way trade over the next five years. The diplomatic push runs parallel to ongoing third-round FTA negotiations between India and Israel.",
+      "takeaway": "Diversification of manufacturing supply chains into Central Europe creates structured export corridors for Indian engineering and tech firms.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-czech-republic-elevate-ties-to-strategic-level-target-triple-trade-126121100019_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense PSU",
+      "headline": "Antique Stock Broking Highlights Defence Pipeline Exceeding ₹2 Lakh Crore for HAL and BEL",
+      "summary": "Brokerage Antique Stock Broking has issued bullish coverage on Indian defense stocks including HAL, BEL, Mazagon Dock Shipbuilders, and Astra Microwave, citing a domestic naval and aerospace procurement pipeline exceeding ₹2 lakh crore. The note emphasizes robust domestic order books while cautioning investors regarding working capital requirements.",
+      "takeaway": "Long-term revenue visibility for public defense contractors remains exceptionally high, supported by indigenization mandates and export growth.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-hal-bel-mazagon-dock-astra-microwave-antique-broking-lists-4-shares-for-up-to-42-returns-11796980016125.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Defense Radar",
+      "headline": "Germany to Install Anti-Ballistic Radars on NATO's Eastern Flank to Detect Russian Missiles",
+      "summary": "Berlin is actively negotiating with Polish and Romanian authorities to station advanced anti-ballistic radar equipment along NATO's eastern flank capable of tracking inbound Russian ballistic trajectories. This cross-border defense initiative aims to close critical surveillance gaps in European aerospace defense.",
+      "takeaway": "Heightened demand for specialized early-warning radar architecture benefits European and allied defense electronics manufacturers.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1"
     },
     {
       "category": "general",
-      "priority": false,
-      "tag": "Tata Sons RBI Compliance",
-      "headline": "Tata Sons writes to RBI promising to list within 180 days of getting shareholder nod",
-      "summary": "Tata Sons formally committed to the Reserve Bank of India that it will initiate its mandatory public listing within 180 days of securing shareholder approval. The proposed corporate action follows a board vote on November 30, though execution remains contingent on a pending Bombay High Court suit filed by Tata Trusts.",
-      "takeaway": "A potential public float of the Tata Group holding company represents a landmark liquidity event for Indian capital markets and NBFC regulatory history.",
+      "priority": true,
+      "tag": "Corporate Governance",
+      "headline": "Tata Sons Commits to RBI on 180-Day IPO Timeline Subject to Shareholder and Court Approvals",
+      "summary": "Tata Sons has formally written to the Reserve Bank of India pledging to execute its public listing within 180 days of receiving shareholder approval, though the resolution remains tied to ongoing litigation in the Bombay High Court. The move has drawn sharp political criticism from opposition leaders over corporate control mandates.",
+      "takeaway": "A potential Tata Sons public offering would represent a landmark liquidity event for Indian capital markets, fundamentally altering core-holding valuations.",
       "source": "Economic Times",
       "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Israel Government Transition",
-      "headline": "Gadi Eisenkot wins confidence vote to form new government in Israel",
-      "summary": "Israeli lawmakers voted to back former military general Gadi Eisenkot in forming a new governing coalition, effectively ending Benjamin Netanyahu's extended grip on power. The incoming administration's primary mandate is to mend internal societal fractures and repair strained international diplomatic ties.",
-      "takeaway": "A transition in Israeli political leadership could recalibrate Middle Eastern diplomatic alignments and defense procurement postures moving into 2027.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/4c46e87e-b154-4bf3-a4cf-644e8532f421?syn-25a6b1a6=1"
+      "tag": "Labor & AI Impact",
+      "headline": "AI Disruption in Entry-Level Hiring Could Cost U.S. Economy $11 Billion Annually, Report Says",
+      "summary": "New economic modeling by Implan estimates that reduced entry-level hiring in AI-exposed corporate fields could subtract approximately $11 billion annually from US gross domestic product. The findings underscore structural employment risks as white-collar automation accelerates across global markets.",
+      "takeaway": "Corporations face rising pressure to re-skill labor forces as generative technologies disrupt traditional corporate pipeline progression models.",
+      "source": "CNBC",
+      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,854.80",
-        "change": "+0.53%",
+        "value": "25,921.80",
+        "change": "+0.79%",
         "up": true
       },
       {
         "name": "BSE SENSEX",
-        "value": "84,083.72",
-        "change": "+0.29%",
+        "value": "84,623.56",
+        "change": "+0.93%",
         "up": true
       },
       {
         "name": "NIFTY BANK",
-        "value": "64,191.95",
-        "change": "+0.50%",
+        "value": "64,552.90",
+        "change": "+1.07%",
         "up": true
       },
       {
         "name": "INDIA VIX",
-        "value": "14.89",
-        "change": "+2.56%",
+        "value": "14.85",
+        "change": "+2.24%",
         "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,046.57",
-        "change": "-2.90%",
+        "value": "7,081.33",
+        "change": "-2.44%",
         "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "23,334.34",
-        "change": "-2.88%",
+        "value": "23,527.74",
+        "change": "-2.23%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "49,148.59",
-        "change": "-3.13%",
+        "value": "49,353.37",
+        "change": "-2.72%",
         "up": false
       },
       {
@@ -170,27 +170,27 @@
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+0.33%",
+        "change": "+0.41%",
         "up": true
       },
       {
         "symbol": "HAL",
-        "change": "+0.42%",
+        "change": "+0.17%",
         "up": true
       },
       {
         "symbol": "INFOSYS",
-        "change": "-1.57%",
+        "change": "-1.95%",
         "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "+0.38%",
+        "change": "+0.46%",
         "up": true
       },
       {
         "symbol": "HDFC BANK",
-        "change": "+1.39%",
+        "change": "+1.60%",
         "up": true
       }
     ]
