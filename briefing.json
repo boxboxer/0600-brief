@@ -1,117 +1,147 @@
 {
-  "generated_ist": "11 Dec 2026 · 09:03 PM IST",
-  "atis_code": "INFO ECHO",
+  "generated_ist": "12 Dec 2026 · 08:29 PM IST",
+  "atis_code": "INFO FOXTROT",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "AU Small Finance Bank Raises Rs 6,000 Crore via QIP to Strengthen Capital Base",
-      "summary": "AU Small Finance Bank successfully launched a qualified institutional placement (QIP) priced at Rs 960 per share, raising Rs 6,000 crore against an initial target of Rs 4,000 crore due to robust demand. The offering drew strong participation from both foreign and domestic institutional investors, bolstering the bank's capital adequacy ratios.",
-      "takeaway": "The outsized institutional demand reflects continued confidence in mid-tier Indian banking balance sheets despite broader macroeconomic headwinds and rate pressures.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/au-small-finance-bk-raises-rs-6000-cr-via-qip/articleshow/136633031.cms"
+      "tag": "Wealth Creators",
+      "headline": "Bharti Airtel, SBI Lead India's Top 100 Wealth Creators Over Five-Year Study",
+      "summary": "India's top 100 wealth creators added Rs 122 lakh crore between 2021 and 2026, with Bharti Airtel, SBI, and ICICI Bank leading the rankings. Bharti Airtel alone added Rs 8 trillion in shareholder value, followed by SBI at Rs 6.1 trillion and ICICI Bank at Rs 4.8 trillion.",
+      "takeaway": "Large-cap PSUs and telecom heavyweights continue to anchor institutional portfolio outperformance despite broader macroeconomic headwinds.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/rs-8-lakh-crore-in-5-years-sbi-bharti-airtel-among-biggest-wealth-creators-how-many-do-you-know/slideshow/136677783.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "IPO Pipeline",
-      "headline": "Svatantra Microfin Sets Rs 104-110 Price Band for IPO Opening December 16",
-      "summary": "The Ananya Birla-founded microfinance lender is seeking a valuation of up to ₹10,200 crore through an IPO comprising a fresh issue of ₹1,365 crore and an offer for sale of ₹750 crore. Top institutional backers including Norges Bank and the IFC are queueing up for the ₹650-crore anchor book.",
-      "takeaway": "Strong anchor demand from global institutional heavyweights signals resilient appetite for high-yielding Indian rural microcredit segments.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-sets-104-110-price-band-for-ipo-opening-december-16-126121101120_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "IPO Governance",
-      "headline": "Navi IPO: ED Cases Against Sachin Bansal and Past RBI Action Highlighted as Key Risks",
-      "summary": "Fintech firm Navi has filed draft papers with SEBI for a ₹3,000 crore all-fresh equity IPO, with risk disclosures flagging pending Enforcement Directorate proceedings against promoter Sachin Bansal and prior regulatory restrictions. Meanwhile, the company's lending arm PhonePe reported a 143% surge in lending revenue to ₹901 crore in H1 FY27.",
-      "takeaway": "Regulatory overhangs and promoter dependency could prompt institutional investors to demand a steeper valuation discount during book-building.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/navi-ipo-ed-cases-against-sachin-bansal-past-rbi-action-among-key-risks-126121100883_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "FPI Block Deals",
-      "headline": "GQG Partners Pares 1% Stake in JSW Energy for Rs 713 Crore Following Adani Trim",
-      "summary": "GQG Partners has sold a 0.84% stake in JSW Energy for ₹713 crore, halving its holding in the firm after a previous ₹10,153-crore stake reduction in Adani Power. This transaction underscores a broader pattern of portfolio trimming and profit-taking by major foreign institutional investors in Indian utility equities.",
-      "takeaway": "FPI capital rotation away from capital-intensive Indian power assets suggests a defensive pivot toward high-visibility cash-flow generators.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gqg-partners-pares-1-stake-in-jsw-energy-for-rs-713-crore/articleshow/136659198.cms"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Global Macro",
-      "headline": "Oil Tumbles to Four-Month Low as Brent Slumps 6% on Iran Peace Hopes and Middle East Shifts",
-      "summary": "Brent crude fell as much as 6% to hit a four-month low following the ousting of Israeli Prime Minister Benjamin Netanyahu and a U.S. House resolution aimed at restricting military involvement. The sharp commodity sell-off provided crucial relief to importing economies like India.",
-      "takeaway": "Lower crude benchmarks directly alleviate domestic inflationary pressures and improve India's current account deficit outlook.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018?syn-25a6b1a6=1"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "FX & Liquidity",
-      "headline": "Rupee Strengthens to 92.43 per Dollar on Soft Crude Prices and FPI Inflows",
-      "summary": "The Indian rupee appreciated 0.37% on Friday to settle at 92.43 against the US dollar, aided by a 3.8% drop in Brent crude and sustained foreign portfolio inflows. Concurrently, US consumer price data showed annual inflation holding at 3.7% in November, reinforcing hawkish Federal Reserve expectations.",
-      "takeaway": "Persistent global real interest rates near 3% continue to cap emerging market currency gains despite favorable domestic trade inputs.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/rupee-strengthens-to-92-43-per-dollar-on-softer-crude-foreign-inflows-126121101050_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Geopolitics & Trade",
-      "headline": "India and Czech Republic Elevate Ties to Strategic Partnership, Target Triple Bilateral Trade",
-      "summary": "Prime Minister Narendra Modi and Czech Prime Minister Andrej Babis elevated bilateral relations to a strategic partnership during talks in Prague, setting a target to triple annual two-way trade over the next five years. The diplomatic push runs parallel to ongoing third-round FTA negotiations between India and Israel.",
-      "takeaway": "Diversification of manufacturing supply chains into Central Europe creates structured export corridors for Indian engineering and tech firms.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/external-affairs-defence-security/news/india-czech-republic-elevate-ties-to-strategic-level-target-triple-trade-126121100019_1.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense PSU",
-      "headline": "Antique Stock Broking Highlights Defence Pipeline Exceeding ₹2 Lakh Crore for HAL and BEL",
-      "summary": "Brokerage Antique Stock Broking has issued bullish coverage on Indian defense stocks including HAL, BEL, Mazagon Dock Shipbuilders, and Astra Microwave, citing a domestic naval and aerospace procurement pipeline exceeding ₹2 lakh crore. The note emphasizes robust domestic order books while cautioning investors regarding working capital requirements.",
-      "takeaway": "Long-term revenue visibility for public defense contractors remains exceptionally high, supported by indigenization mandates and export growth.",
+      "tag": "IPO Markets",
+      "headline": "PRISM OYO IPO Opens with Moderate Day-One Subscription",
+      "summary": "PRISM, OYO’s parent company, opened its Rs 3,350 crore IPO on December 11, achieving a 0.44 times subscription rate on day one. Retail investors subscribed 52% of their allotted portion ahead of the issue closure on December 15.",
+      "takeaway": "Proceeds slated for debt repayment will alter the balance sheet structure, though tepid initial retail demand reflects lingering caution toward new-age tech listings.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/defence-stocks-to-buy-hal-bel-mazagon-dock-astra-microwave-antique-broking-lists-4-shares-for-up-to-42-returns-11796980016125.html"
+      "url": "https://www.livemint.com/market/ipo/oyo-ipo-siddharth-malhotra-to-ashish-kacholia-check-star-studded-investor-club-backing-ritesh-agarwal-led-prism-11797077645637.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Sector Downgrades",
+      "headline": "BofA Securities Double-Downgrades PI Industries Citing Agrochemical Headwinds",
+      "summary": "BofA Securities double-downgraded PI Industries to Underperform and slashed its target price by 37% to Rs 1,520. The revision reflects weaker farmer economics, intense Chinese competition, and margin compression following a 58% year-to-date wealth erosion.",
+      "takeaway": "Institutional capital is rotating out of chemical cyclicals facing structural pricing pressures from Asian export competition.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/after-58-wealth-erosion-in-2026-ytd-bofa-securities-downgrades-pi-industries-check-share-price-target-rationale-11797065692369.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Corporate Restructuring",
+      "headline": "Vedanta Iron and Steel Approves Consolidation of Three Key Subsidiaries",
+      "summary": "Vedanta Iron and Steel approved a merger proposal integrating subsidiaries ESL Steel, Sesa Resources, and Sesa Mining into the parent entity. The restructuring streamlines mining, logistics, and steel manufacturing operations via share exchange mechanisms.",
+      "takeaway": "Consolidation eliminates subsidiary holding discounts and enhances operational synergies across the metals vertical.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/big-vedanta-group-restructuring-vedanta-iron-and-steel-approves-merger-of-3-subsidiaries-10-key-things-to-know-11797056541265.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Bilateral Trade",
+      "headline": "India and Canada Target $70 Billion Bilateral Trade by 2030 Under CEPA Framework",
+      "summary": "Prime Minister Narendra Modi and Canadian Prime Minister Mark Carney signed key agreements focusing on critical minerals, energy, and skilled labor, targeting $70 billion in bilateral trade by 2030. The framework aims to leverage a Comprehensive Economic Partnership Agreement (CEPA) to resolve current regulatory barriers.",
+      "takeaway": "Closer economic ties open strategic supply chain corridors for critical minerals and energy procurement between the two nations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-canada-target-70-billion-bilateral-trade-by-2030-says-pm-modi-126121200092_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Regional Economy",
+      "headline": "Odisha Unveils Rs 459.5 Crore Shrimp Mission Targeting Rs 15,000 Crore Exports",
+      "summary": "Odisha cleared a Rs 459.5 crore shrimp mission designed to bring 25,000 hectares under scientific aquaculture cultivation. The state targets an annual output of 9 lakh tonnes and export revenues of Rs 15,000 crore by 2036 as part of its Vikash Manthan 2.0 roadmap.",
+      "takeaway": "Agri-export infrastructure investments are accelerating coastal state GDP contributions toward national economic targets.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/odisha-clears-rs-459-5-crore-shrimp-mission-targets-rs-15-000-cr-exports-126121200510_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Energy Security",
+      "headline": "Shipowners Rethink Transhipment Routes as Middle East Conflict Threatens Gulf Oil Flows",
+      "summary": "Iran-backed expansions targeting Gulf oil transit have disrupted maritime logistics following vessel strikes off Fujairah in the Gulf of Oman. Shippers are aggressively re-evaluating transhipment safety protocols amid mounting security premiums.",
+      "takeaway": "Persistent shipping lane disruptions introduce upside volatility to global crude freight rates and maritime insurance costs.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ed09fb88-32de-4cb7-b21b-5bcb855ac369?syn-25a6b1a6=1"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense Procurement",
+      "headline": "German Parliament Clears €3 Billion Military Budget for Patriot Air Defense Interceptors",
+      "summary": "Germany’s parliamentary budget committee approved €3 billion in military procurements, heavily weighted toward replenishing national stocks of Patriot air defense interceptors. The restock comes after Berlin dispatched previous missile batteries to support Ukrainian air defense.",
+      "takeaway": "European defense contractors continue to experience structural order-book expansion as governments rebuild depleted strategic munitions stockpiles.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/11/german-parliament-approves-e3-billion-in-military-purchases-mostly-patriot-missiles/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Defense Radar",
-      "headline": "Germany to Install Anti-Ballistic Radars on NATO's Eastern Flank to Detect Russian Missiles",
-      "summary": "Berlin is actively negotiating with Polish and Romanian authorities to station advanced anti-ballistic radar equipment along NATO's eastern flank capable of tracking inbound Russian ballistic trajectories. This cross-border defense initiative aims to close critical surveillance gaps in European aerospace defense.",
-      "takeaway": "Heightened demand for specialized early-warning radar architecture benefits European and allied defense electronics manufacturers.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/bfac82ff-51af-4fd8-85d9-4b39cae99bfa?syn-25a6b1a6=1"
+      "tag": "Defense Tech & Swarms",
+      "headline": "Lockheed Martin Demonstrates Autonomous Drone Swarms and Stinger Successor",
+      "summary": "Lockheed Martin successfully demonstrated a single operator directing an autonomous swarm of over 30 small uncrewed aircraft systems. Additionally, the company's prospective replacement for the U.S. Army's FIM-92 Stinger missile completed a guided flight test.",
+      "takeaway": "Autonomous drone coordination and next-generation short-range air defense solutions are fast-tracking prototype evaluation pipelines.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/11/lockheed-demonstrates-drone-swarm-autonomy-guided-test-of-potential-stinger-replacement/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "European Aerospace M&A",
+      "headline": "Italy Evaluates Sovereignty Risks as Leonardo Increases Stake in Missile Fuel Firm Avio",
+      "summary": "Italy's state-backed defense prime Leonardo announced intentions to increase its equity stake in missile propellant and space propulsion firm Avio. The defensive move counters a takeover bid by Finnish firm Iceye to protect domestic aerospace sovereignty.",
+      "takeaway": "European governments are aggressively using state-backed entities to block foreign acquisitions of critical tactical propulsion and space assets.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/2026/12/11/italy-weighs-sovereignty-fallout-of-iceyes-bid-for-avio-leonardo-to-up-its-stake/"
+    },
+    {
+      "category": "motorsport",
+      "priority": true,
+      "tag": "F1 Governance",
+      "headline": "FIA Rejects McLaren Right of Review, Securing Red Bull's Third in 2026 Constructors' Standings",
+      "summary": "FIA stewards formally rejected McLaren's right of review petition regarding Lando Norris’s five-second penalty at the Abu Dhabi Grand Prix. The decision finalizes Red Bull's retention of third place in the 2026 Formula 1 constructors' championship standings.",
+      "takeaway": "The ruling closes out the 2026 season championship disputes, locking in crucial constructor prize money distributions for the teams.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/red-bull-retains-third-in-f1-standings-as-mclaren-right-of-review-is-rejected/10882392/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Safety & Data",
+      "headline": "Record 327 Crashes Logged Across 22-Round 2026 MotoGP Season",
+      "summary": "The 2026 MotoGP season concluded its 22-round calendar with a total of 327 recorded crashes across the premier class. The data provides critical safety telemetry for tire manufacturers and chassis engineers ahead of future technical regulation cycles.",
+      "takeaway": "High attrition rates underscore the extreme physical and mechanical limits placed on modern prototype motorcycle aerodynamics and front-end grip.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/crash-stats-revealed-for-motogp-2026/10882421/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": true,
-      "tag": "Corporate Governance",
-      "headline": "Tata Sons Commits to RBI on 180-Day IPO Timeline Subject to Shareholder and Court Approvals",
-      "summary": "Tata Sons has formally written to the Reserve Bank of India pledging to execute its public listing within 180 days of receiving shareholder approval, though the resolution remains tied to ongoing litigation in the Bombay High Court. The move has drawn sharp political criticism from opposition leaders over corporate control mandates.",
-      "takeaway": "A potential Tata Sons public offering would represent a landmark liquidity event for Indian capital markets, fundamentally altering core-holding valuations.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/tata-sons-writes-to-rbi-promising-to-list-within-180-days-of-getting-shareholder-nod/articleshow/136630300.cms"
+      "tag": "Geopolitics",
+      "headline": "US Senate Passes Emergency Funding Bill to Avert Federal Government Shutdown",
+      "summary": "The U.S. Senate voted in favor of spending legislation previously cleared by the House, successfully sending the federal funding bill to President Trump. The legislative action completely averts a potential U.S. government shutdown.",
+      "takeaway": "Removal of immediate fiscal paralysis stabilizes treasury yields and sustains federal contract disbursements across defense and civil sectors.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwj0538ngd21o?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Labor & AI Impact",
-      "headline": "AI Disruption in Entry-Level Hiring Could Cost U.S. Economy $11 Billion Annually, Report Says",
-      "summary": "New economic modeling by Implan estimates that reduced entry-level hiring in AI-exposed corporate fields could subtract approximately $11 billion annually from US gross domestic product. The findings underscore structural employment risks as white-collar automation accelerates across global markets.",
-      "takeaway": "Corporations face rising pressure to re-skill labor forces as generative technologies disrupt traditional corporate pipeline progression models.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/10/ai-entry-level-jobs-us-economy.html"
+      "tag": "Cybersecurity Breaches",
+      "headline": "Ryanair and Jet2 Confirm Data Breach Affecting 575,000 Passengers",
+      "summary": "European carriers Ryanair and Jet2 suffered major cyber security breaches impacting limited personal data belonging to approximately 500,000 and 75,000 customers respectively. The incident highlights escalating digital vulnerabilities across commercial aviation operations.",
+      "takeaway": "Airlines face mounting compliance pressures and remediation expenses as passenger data architectures become primary targets for digital extortion.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "indices": {
@@ -124,8 +154,8 @@
       },
       {
         "name": "BSE SENSEX",
-        "value": "84,623.56",
-        "change": "+0.93%",
+        "value": "84,605.19",
+        "change": "+0.91%",
         "up": true
       },
       {
@@ -144,20 +174,20 @@
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,081.33",
-        "change": "-2.44%",
+        "value": "7,066.17",
+        "change": "-2.64%",
         "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "23,527.74",
-        "change": "-2.23%",
+        "value": "23,587.96",
+        "change": "-1.98%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "49,353.37",
-        "change": "-2.72%",
+        "value": "48,993.88",
+        "change": "-3.43%",
         "up": false
       },
       {
