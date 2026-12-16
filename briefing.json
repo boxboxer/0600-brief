@@ -1,216 +1,226 @@
 {
-  "generated_ist": "14 Dec 2026 · 08:11 PM IST",
-  "atis_code": "INFO ALPHA",
+  "generated_ist": "16 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO CHARLIE",
   "motorsport_schedule": [],
   "items": [
     {
-      "category": "macro",
+      "category": "equities",
       "priority": true,
-      "tag": "CPI Inflation",
-      "headline": "India's retail inflation stays above RBI's ceiling at 6.17% in November",
-      "summary": "India's retail inflation rose to 6.17 per cent in November from 6.09 per cent in October, driven by a surge in food inflation to 9.04 per cent with onion prices spiking 117.87 per cent. This marks the second consecutive month inflation has breached the RBI's 6 per cent tolerance ceiling.",
-      "takeaway": "Persistent inflationary pressures challenge the view that the RBI has concluded its rate-hiking cycle, raising the probability of two additional rate increases.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/retail-inflation-stays-above-rbi-s-6-ceiling-for-2nd-month-at-6-17-in-nov-126121400876_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Trade Deficit",
-      "headline": "India's November merchandise trade deficit widens sharply to $49.63 billion",
-      "summary": "India's merchandise exports rose 11.2 per cent year-on-year to $42.08 billion in November, while imports surged 45 per cent to $91.71 billion, largely driven by higher oil imports. Consequently, the monthly trade deficit widened significantly from $25 billion a year ago to $49.63 billion.",
-      "takeaway": "The ballooning trade deficit places renewed pressure on the INR/USD currency pair and current account balances amid rebounding global crude dynamics.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-s-imports-jump-45-to-91-7-bn-in-nov-driven-by-higher-oil-imports-126121401012_1.html"
+      "tag": "NSE Flows",
+      "headline": "Sensex plunges 922 points post CAS as banking and auto sectors drag Nifty below 25,700",
+      "summary": "Indian equity benchmarks witnessed sharp selling pressure on December 16, 2026, with the Sensex tanking 922 points and dragging the Nifty index below the crucial 25,700 mark. Heavyweights in banking, financial services, and automotive sectors led the market correction amid broader risk-off sentiment.",
+      "takeaway": "This steep technical breakdown challenges multi-month consolidation bands, forcing institutional portfolio rebalancing ahead of the fiscal year-end.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-maruti-share-price-16-december-2026/liveblog/136775058.cms"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "PSU Banking",
-      "headline": "Nifty PSU Bank index slides over 2% following Supreme Court pension revision ruling",
-      "summary": "The Nifty PSU Bank index tumbled more than 2 per cent on Monday, with Punjab National Bank (PNB) dropping 4 per cent. SBI Securities attributed the broad-based sell-off directly to the Supreme Court's pension revision ruling, which threatens to expand banking sector liabilities.",
-      "takeaway": "Public sector lenders face near-term earnings headwinds and higher provisioning requirements as institutions recalibrate actuarial liabilities under the judicial directive.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/nifty-psu-bank-index-slides-over-2-pnb-down-4-what-s-behind-the-fall-126121400366_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Auto Regulation",
-      "headline": "Hero MotoCorp and TVS Motor skid up to 7% on proposed mandatory ABS norms",
-      "summary": "Two-wheeler heavyweights Hero MotoCorp and TVS Motor saw their shares drop by up to 7 per cent following reports that the Ministry of Road Transport and Highways proposed mandatory anti-lock braking systems (ABS) for two-wheelers starting April 2028. Conversely, helmet-maker Studds surged 16 per cent on a parallel proposal requiring manufacturers to supply two helmets per vehicle.",
-      "takeaway": "Mandatory safety equipment upgrades will escalate bill-of-materials (BoM) costs for entry-level two-wheeler manufacturers, potentially compressing near-term operating margins.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/hero-motocorp-tvs-motor-skid-up-to-7-why-are-two-wheeler-stocks-down-126121400573_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "FPI Compliance",
-      "headline": "SEBI expected to drop additional foreign investor disclosure rules next week",
-      "summary": "Markets regulator SEBI is slated to approve a proposal at its December 22 board meeting to eliminate stringent additional disclosure rules introduced in 2023 for foreign portfolio investors. The move aims to roll back compliance burdens that previously required overseas funds to fully identify underlying investors.",
-      "takeaway": "Easing compliance friction should support sustained foreign institutional inflows into Indian equities following recent bouts of volatility.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-to-drop-additional-disclosure-rules-for-foreign-investors-next-week-report/articleshow/136720838.cms"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Market Hours",
-      "headline": "SEBI prioritizes cash market liquidity over extending trading hours",
-      "summary": "SEBI sources confirmed that extending equity market trading hours is not an immediate priority, with the regulator emphasizing that longer sessions could dilute cash liquidity and raise manipulation risks. The primary focus remains on preserving domestic order-book depth and strengthening risk management frameworks.",
-      "takeaway": "Broking houses and institutional participants are spared costly operational overhauls, allowing exchanges to direct resources toward improving cash market transparency.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/extending-equity-market-hours-not-a-priority-for-sebi-focus-on-improving-liquiditysources/articleshow/136729151.cms"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Primary Markets",
-      "headline": "Svatantra Microfin sets ₹104–₹110 price band for ₹2,115 crore IPO",
-      "summary": "Ananya Birla's microlender Svatantra Microfin has established a price band of ₹104 to ₹110 per share for its ₹2,115 crore initial public offering. Retail investors can bid for a minimum lot of 136 shares, requiring an outlay of ₹14,960 at the upper price band.",
-      "takeaway": "Strong primary market activity persists as microfinance institutions test public investor appetite against evolving rural credit growth metrics.",
+      "tag": "Portfolio Reshuffle",
+      "headline": "Jefferies cuts RIL weighting, exits five stocks, and adds LG Electronics and Mahindra & Mahindra",
+      "summary": "In its latest model portfolio rejig, Jefferies trimmed its exposure to Reliance Industries and Information Technology while exiting five counters including Hindustan Zinc due to currency risks and funding costs. The brokerage introduced new positions in consumer discretionary and auto giants such as LG Electronics India and Mahindra & Mahindra.",
+      "takeaway": "The strategic shift highlights institutional rotation away from crowded tech and commodity plays toward high-visibility domestic consumption and auto growth drivers.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/ipo/svatantra-microfin-ipo-ananya-birla-s-microlender-sets-104-110-price-band-for-2-115-crore-issue-11797255378059.html"
+      "url": "https://www.livemint.com/market/stock-market-news/stocks-to-buy-and-sell-jefferies-cuts-weight-on-ril-coforge-exits-hindustan-zinc-adds-lg-electronics-m-m-list-11797409218255.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Trade Deal",
+      "headline": "Motilal Oswal flags US exposure upside for Welspun Living, Avalon Technologies, and LT Foods",
+      "summary": "Analyst coverage from Motilal Oswal highlights seven Indian stocks with high US revenue exposure set to benefit from enhanced tariff competitiveness. The brokerage points to a prospective India-US trade deal as a catalyst for improved market access across textiles and precision manufacturing.",
+      "takeaway": "Export-oriented firms with robust US distribution networks could see substantial margin expansion if trade pact terms materialize favorably.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/welspun-avalon-among-7-stocks-with-highest-us-exposure-motilal-oswal-sees-trade-deal-opportunity/slideshow/136785725.cms"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Microfinance Stress",
+      "headline": "Ujjivan SFB shares hit 52-week low as CreditAccess Grameen loan stress rattles microfinance stocks",
+      "summary": "Ujjivan Small Finance Bank shares plummeted nearly 7 percent on Wednesday following localized loan stress originating in Maharashtra through CreditAccess Grameen. The contagion sparked broad sell-offs across microfinance sector equities and triggered defensive investor exits.",
+      "takeaway": "Rising asset quality concerns in rural micro-lending portfolios threaten short-term earnings visibility across secondary tier-2 banking institutions.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/ujjivan-sfb-shares-fall-as-creditaccess-grameens-loan-stress-rattles-microfinance-sector-stocks-buy-more-or-exit-11797408825317.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Global Macro",
+      "headline": "US Federal Reserve rate hike bets weigh on commodities as gold and silver slide on MCX",
+      "summary": "Precious and industrial metals faced intense liquidation on the MCX, with gold and silver shedding up to 2 percent amid firming US Federal Reserve rate hike expectations. The US central bank's hawkish stance and projections for higher-for-longer borrowing costs boosted the greenback and pressurized commodity valuations.",
+      "takeaway": "A stronger US dollar index combined with elevated Treasury yields will continue to constrain bullion and industrial metal rallies through early 2027.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/live-updates-gold-rate-today-24k-22k-20k-18-carat-mcx-gold-silver-price-in-delhi-hyderabad-chennai-bengaluru-citywise/liveblog/136777005.cms"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Fiscal Deficit",
+      "headline": "Morgan Stanley warns civil service salary review could expand India fiscal deficit by 0.3%-0.5% GDP",
+      "summary": "While the Indian government is expected to maintain its headline fiscal deficit target at 4.3 percent of GDP for the upcoming financial year, Morgan Stanley notes that impending pay revisions risk adding expenditure equivalent to 0.3 to 0.5 percent of GDP. The added outlay could potentially stall fiscal consolidation momentum.",
+      "takeaway": "Increased public sector consumption spending will support domestic demand but complicate sovereign debt management and bond issuance yields.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/salary-review-may-stall-efforts-to-narrow-fiscal-deficit-morgan-stanley-126121600295_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Global Debt",
-      "headline": "Chip-backed AI debt deals surpass $200 billion milestone",
-      "summary": "New asset-backed financing tied directly to high-performance AI chips has surpassed $200 billion, establishing a novel corporate debt class. Lenders are scaling exposure rapidly, though analysts warn of potential vulnerability to accelerated hardware depreciation cycles.",
-      "takeaway": "The rapid expansion of AI-related debt highlights intense capital expenditure demands among tech hyperscalers, shifting credit risk profiles across global banking syndicates.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/f8922b91-410c-4b73-beb6-da307d53bbb7?syn-25a6b1a6=1"
+      "tag": "Energy Flows",
+      "headline": "India's November crude oil imports drop 16% month-on-month to lowest level since August",
+      "summary": "Data from the Petroleum Planning and Analysis Cell revealed that India's crude oil imports fell 16 percent in November compared to the previous month, marking the lowest import volume since August. On an annual basis, inbound crude shipments contracted roughly 6.2 percent from 20.94 million tons recorded in the same period last year.",
+      "takeaway": "Refining throughput adjustments and strategic inventory management are temporarily subduing domestic energy import bills despite global freight fluctuations.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-crude-oil-imports-fall-16-in-november-to-lowest-since-august-126121600595_1.html"
     },
     {
-      "category": "macro",
-      "priority": false,
-      "tag": "Global Trade",
-      "headline": "Xi warns EU against 'de-Sinicising' trade as G20 summit opens",
-      "summary": "Chinese President Xi Jinping cautioned European Union leaders against attempts to 'de-Sinicize' bilateral trade flows during opening G20 sessions. The remarks featured a rare official acknowledgment from Beijing regarding existing trade imbalances with the European bloc.",
-      "takeaway": "Heightened trade friction between Beijing and Brussels underscores ongoing supply chain decoupling risks that impact multinational industrial valuations.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/7d7e5e0d-dac2-463b-9b9c-aa9f3924976e?syn-25a6b1a6=1"
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense UAVs",
+      "headline": "Chinese-made Wing Loong III combat drones identified via satellite imagery at Ethiopian air base",
+      "summary": "Recent satellite intelligence confirms the deployment of Chinese-made Wing Loong III combat unmanned aerial vehicles at Ethiopia's primary air force installation. This development establishes East Africa as the first known export operator of the heavy-payload strike drone outside of China.",
+      "takeaway": "The deployment underscores expanding defense export footprints by Chinese military contractors across strategic Horn of Africa geopolitical corridors.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/15/chinese-made-wing-loong-iii-combat-drones-spotted-at-ethiopian-air-base/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Defense Tech",
-      "headline": "Data Patterns evaluates growth avenues beyond AMCA amid execution focus",
-      "summary": "Data Patterns is positioning itself for major defense programs including radar deliveries, BrahMos missile seekers, and Tejas avionics alongside potential Advanced Medium Combat Aircraft (AMCA) opportunities. Following a soft first-half performance, financial analysts note that translating its order book into recognized revenue remains critical.",
-      "takeaway": "Indigenous defense electronics suppliers must demonstrate steady execution velocity to justify rich valuation multiples derived from long-term national procurement pipelines.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/mark-to-market/data-patterns-has-growth-levers-beyond-amca-but-execution-is-key-11797237139477.html"
+      "tag": "Defense R&D",
+      "headline": "US defense budget bill provision schedules military base pilot program for firefighting drones",
+      "summary": "Pending US congressional defense budget legislation incorporates a mandatory pilot program to test autonomous firefighting drone aircraft at military installations starting next year. The initiative aims to leverage advanced unmanned platforms for rapid emergency response and base asset protection.",
+      "takeaway": "Dual-use application of heavy-lift UAV technology highlights accelerating military-to-civilian tech transfer for critical infrastructure disaster mitigation.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/congress/2026/12/15/pilot-program-will-test-firefighting-drone-aircraft-at-military-bases/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Civil Aviation",
-      "headline": "InterGlobe Aviation shares slip following Microsoft Azure outage flight cancellations",
-      "summary": "InterGlobe Aviation (IndiGo) shares closed down 1.4 per cent after a global Microsoft Azure outage triggered mass IT disruptions, forcing hundreds of flight cancellations. The technical failure impacted over 51,000 passengers as ground operations scrambled to execute manual rebooking protocols.",
-      "takeaway": "Heavy reliance on centralized cloud infrastructure exposes commercial carriers to severe operational and reputational risks during system-wide outages.",
+      "tag": "Commercial Space",
+      "headline": "Tata Motors PV commits ₹4,000 crore to Sanand EV plant as annual capacity targets scale to 1.3 million",
+      "summary": "Tata Motors Passenger Vehicles signed a definitive Memorandum of Understanding with the Gujarat government to invest approximately ₹4,000 crore in a advanced vehicle manufacturing facility at Sanand. Scheduled to break ground for operations by 2028, the project anchors long-term plans to expand group production capacity to 1.3 million units annually by FY31.",
+      "takeaway": "Substantial capital expenditure in greenfield EV and ICE assembly lines cements aggressive capacity expansion despite near-term equity pullbacks.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/interglobe-aviation-shares-edge-lower-as-microsoft-azure-outage-triggers-mass-indigo-flight-cancellations-11797242136488.html"
+      "url": "https://www.livemint.com/market/tata-motors-pv-shares-in-focus-as-company-to-invest-rs-4-000-crore-in-new-plant-stock-down-30-in-2026-11797416100664.html"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Aero",
+      "headline": "Gianpiero Lambiase confirmed to join McLaren F1 team as chief racing officer in July 2027",
+      "summary": "Red Bull racing stalwart Gianpiero Lambiase is set to transition to McLaren as chief racing officer effective July 1, 2027, following the completion of his mandatory gardening leave. Lambiase concluded his tenure with Red Bull at the 2026 Abu Dhabi Grand Prix finale after engineering Max Verstappen since 2016.",
+      "takeaway": "This high-profile engineering coup significantly strengthens McLaren's technical leadership roster for the mid-era 2027 championship campaign.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/lambiase-to-join-mclaren-in-july/10883024/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Management",
+      "headline": "Cadillac F1 executive overhaul continues with departures of Marc Hynes and Pat Symonds",
+      "summary": "Cadillac's nascent Formula 1 project is undergoing a sweeping managerial restructuring under team boss Marcin Budkowski following the exits of chief racing officer Marc Hynes and veteran technical consultant Pat Symonds. Hynes had joined the American outfit full-time ahead of its 2026 debut campaign.",
+      "takeaway": "Early executive churn points to intense developmental pressure as the American entry structures its technical hierarchy for upcoming seasons.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cadillac-f1-overhaul-continues-as-hynes-and-symonds-leave/10883123/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Food Safety",
-      "headline": "FSSAI flags quality testing irregularities in DMart and KRBL rice stocks",
-      "summary": "The Food Safety and Standards Authority of India (FSSAI) flagged testing irregularities involving DMart's Premia rice flour and KRBL's India Gate Basmati rice. Premia samples failed safety checks due to chlorpyrifos residue limits, prompting mandatory batch recalls for affected agricultural products.",
-      "takeaway": "Regulatory scrutiny on packaged food brands underscores compliance risks that can trigger short-term equity sell-offs in consumer staples.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/radhakishan-damani-s-dmart-india-gate-rice-maker-krbl-stocks-in-focus-tomorrow-as-fssai-flags-irregularities-details-11797250974967.html"
-    },
-    {
-      "category": "general",
-      "priority": false,
-      "tag": "Economic Strategy",
-      "headline": "India must prioritize export scale to achieve Viksit Bharat 2047 goals: Gauba",
-      "summary": "Niti Aayog member Rajiv Gauba stated that relying solely on the domestic market will be insufficient for India to escape the middle-income trap and achieve developed nation status by 2047. Speaking at a FICCI event, he emphasized that aggressive export expansion is vital for generating industrial scale and employment.",
-      "takeaway": "Long-term policy alignment will increasingly favor export-oriented manufacturing clusters and trade-pact integration over domestic-only consumption models.",
+      "tag": "Global Macro",
+      "headline": "India flash composite PMI climbs to 58.2 in December driven by surging manufacturing orders",
+      "summary": "India's flash composite Purchasing Managers' Index advanced to 58.2 in December up from 56.6 in November, propelled by accelerated new business wins and export orders across manufacturing sectors. Concurrently, input cost inflation showed signs of ticking higher during the survey period.",
+      "takeaway": "Robust private sector momentum signals decoupling from global growth headwinds, though sticky input cost pressures warrant margin vigilance.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-must-look-beyond-domestic-market-for-viksit-bharat-goal-rajiv-gauba-126121400570_1.html"
+      "url": "https://www.business-standard.com/economy/news/india-s-flash-composite-pmi-rises-to-58-2-in-december-as-orders-pick-up-126121600274_1.html"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Labor Force",
+      "headline": "India's urban and rural unemployment rate dips to 12-month low of 4.7% in November",
+      "summary": "Official labor metrics indicate India's unemployment rate retreated to a 12-month low of 4.7 percent in November, supported by a series-high labor force participation rate of 56.3 percent. Women led employment gains across both rural and urban job sectors.",
+      "takeaway": "Improving workforce absorption metrics reinforce domestic consumption resilience despite monetary tightening across broader lending markets.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-unemployment-rate-falls-to-12-month-low-of-4-7-in-november-126121501331_1.html"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,931.50",
-        "change": "+0.04%",
-        "up": true
+        "value": "25,666.70",
+        "change": "-0.90%",
+        "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "84,350.42",
-        "change": "-0.30%",
+        "value": "83,537.32",
+        "change": "-1.09%",
         "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "64,391.65",
-        "change": "-0.25%",
+        "value": "63,250.95",
+        "change": "-1.30%",
         "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "14.97",
-        "change": "+0.79%",
+        "value": "14.58",
+        "change": "+2.34%",
         "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,110.21",
-        "change": "+0.90%",
-        "up": true
+        "value": "6,893.46",
+        "change": "-2.44%",
+        "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "23,829.56",
-        "change": "+2.12%",
-        "up": true
+        "value": "23,106.43",
+        "change": "-2.04%",
+        "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "49,024.09",
-        "change": "-0.25%",
+        "value": "47,713.51",
+        "change": "-2.61%",
         "up": false
       },
       {
         "name": "NIKKEI 225",
-        "value": "58,683.56",
-        "change": "+1.94%",
-        "up": true
+        "value": "58,033.11",
+        "change": "-0.28%",
+        "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+0.81%",
-        "up": true
+        "change": "-0.87%",
+        "up": false
       },
       {
         "symbol": "HAL",
-        "change": "+0.11%",
-        "up": true
+        "change": "-0.44%",
+        "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "-1.23%",
+        "change": "-3.12%",
         "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.08%",
+        "change": "-2.44%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "+0.85%",
+        "change": "+0.55%",
         "up": true
       }
     ]
