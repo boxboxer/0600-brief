@@ -6,152 +6,142 @@
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "Foreign investors shift focus to 'new India' for growth beyond AI",
-      "summary": "Overseas funds are actively reallocating capital toward quick-commerce platforms, aerospace-expanding auto-parts makers, and precision-engineering companies. This signals a broadening institutional appetite beyond traditional IT and consumer staples.",
-      "takeaway": "Mid-cap precision engineering and specialized industrial suppliers are positioned for strong multiple re-rating as foreign inflows diversify across the NSE.",
+      "tag": "Buyback Halt",
+      "headline": "Patanjali Foods Reconsiders ₹965 Crore Share Buyback After Stock Correction",
+      "summary": "Patanjali Foods paused its ₹965 crore open market share buyback, previously proposed at a cap of ₹400 per share, following a 42% to 44% decline in its share price during 2026. The board cited severe market volatility and minimum spending regulations that rendered the original terms unfavorable for remaining shareholders.",
+      "takeaway": "The suspension highlights corporate governance caution amid severe equity drawdowns, likely weighing on near-term retail sentiment for the stock.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/patanjali-foods-to-revisit-965-cr-share-buyback-terms-after-stock-decline-126121801504_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "FPI Flows",
+      "headline": "Foreign Investors Pivot to New India Growth Sectors Beyond AI and IT",
+      "summary": "Overseas institutional funds are increasingly allocating capital toward quick-commerce platforms, auto-parts makers expanding into aerospace, and precision-engineering companies. This marks a strategic diversification away from traditional IT and consumer staples in search of differentiated domestic growth.",
+      "takeaway": "Mid-cap and niche manufacturing equities stand to benefit from sustained foreign inflows targeting specialized industrial engineering.",
       "source": "Business Standard",
       "url": "https://www.business-standard.com/markets/news/foreign-investors-shift-focus-to-new-india-in-search-of-growth-beyond-ai-126121900104_1.html"
     },
     {
       "category": "equities",
       "priority": false,
+      "tag": "IPO Markets",
+      "headline": "Svatantra Microfin IPO Subscribed 2.31x Driven by Strong QIB Demand",
+      "summary": "Svatantra Microfin's ₹2,115 crore initial public offering received bids for 330.4 million shares against 142.8 million shares on offer. The qualified institutional buyer (QIB) segment led investor participation, getting subscribed 5.06 times.",
+      "takeaway": "Robust institutional appetite underscores continued liquidity depth for microfinance and specialized financial inclusion plays.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/ipo/svatantra-microfin-ipo-subscribed-2-31-times-as-qibs-lead-investor-demand-126121801321_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
       "tag": "Exchange Fees",
-      "headline": "BSE shares surge over 9% as brokerages raise targets after options fee hike",
-      "summary": "BSE shares rallied sharply after brokerages upgraded earnings estimates following the exchange's alignment of options trading fees with the NSE. The structural adjustment enhances revenue visibility across its derivatives segment.",
-      "takeaway": "Higher transaction monetization will likely support sustained margin expansion for exchange operators going into FY27.",
+      "headline": "BSE Shares Rally Over 9% Following Options Fee Realignment With NSE",
+      "summary": "BSE shares surged more than 9% as major brokerages upgraded earnings estimates after the exchange aligned its equity derivatives and options fee structure with NSE. The harmonization aims to capture higher market share in high-frequency retail trading segments.",
+      "takeaway": "Fee structure parity structurally enhances BSE's operating margins and cash flow visibility across high-volume options trading days.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Index Inclusion",
-      "headline": "Vedanta Aluminium eyes $320 million passive inflows on FTSE Russell index inclusion",
-      "summary": "Vedanta Aluminium is set to join FTSE Russell's global equity index, which could trigger approximately $320 million in passive-fund purchases. This inclusion arrives while shares have retreated 33% over the course of 2026, alongside board deliberations on a potential buyback.",
-      "takeaway": "The incoming passive inflows offer a vital liquidity cushion to absorb recent downward price momentum and stabilize shareholder value.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/vedanta-aluminium-shares-down-33-in-2026-can-ftse-inclusion-trigger-320-million-buying-for-anil-agarwal-led-stock-11797655039190.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Banking M&A",
-      "headline": "Kotak Mahindra Bank secures RBI nod to acquire up to 9.99% stake in IndusInd Bank",
-      "summary": "The Reserve Bank of India granted approval for Kotak Mahindra Bank to acquire up to 9.99% of IndusInd Bank's paid-up capital or voting rights. Kotak is mandated to execute the purchase within a one-year window.",
-      "takeaway": "This regulatory clearance paves the way for deeper consolidation and strategic equity positioning within the private banking sector.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/kotak-mahindra-bank-gets-rbi-nod-to-acquire-up-to-9-99-stake-in-indusind-bank-11797615635298.html"
+      "url": "https://www.business-standard.com/markets/news/bse-shares-surge-over-9%2-as-brokerages-raise-targets-after-fee-hike-126121800733_1.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Forex Reserves",
-      "headline": "India's forex reserves rebound by $3.45 billion to $702.04 billion, ending four-week slide",
-      "summary": "Data released by the RBI showed that India's foreign exchange reserves rose by $3.454 billion to reach $702.042 billion for the week ended December 11. The expansion successfully reverses a preceding four-week decline that saw the kitty dip to $698.588 billion.",
-      "takeaway": "The robust accumulation reinforces RBI's currency intervention arsenal and provides strong external sector resilience against global macroeconomic volatility.",
+      "tag": "Energy Security",
+      "headline": "India Navigates Hormuz Oil Shock Successfully While Absorbing $41 Billion Cost",
+      "summary": "India weathered severe disruptions to global energy supplies without domestic petrol or diesel shortages, though the stabilization effort carried a heavy $41 billion financial impact. Oil Minister Hardeep Singh Puri's diplomatic outreach and emergency supply-demand management protected household cooking gas and fuel availability.",
+      "takeaway": "While immediate physical shortages were averted, the elevated import tab underscores India's persistent vulnerability to Middle Eastern geopolitical choke points.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-s-forex-reserves-jump-by-3-454-billion-to-702-042-billion-126121800855_1.html"
+      "url": "https://www.business-standard.com/economy/news/india-rides-out-hormuz-oil-shock-through-diplomacy-but-pays-41-bn-price-126121900334_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Direct Tax",
-      "headline": "Net direct tax collections climb 12.2% to ₹19.07 trillion in FY27 driven by advance tax",
-      "summary": "Central Board of Direct Taxes data indicates net direct tax collections grew 12.16% year-on-year to ₹19.07 lakh crore by December 17. Advance tax mop-up expanded 14.35% to ₹9.01 lakh crore, led by robust 16.81% growth in corporate advance tax payments.",
-      "takeaway": "Solid fiscal revenues keep government deficit targets well-anchored while ensuring uninterrupted capital expenditure momentum.",
+      "tag": "Trade Balances",
+      "headline": "India Trade Wrap 2026 Highlights Record Exports and $129.55 Billion Deficit",
+      "summary": "India's total exports reached a record $863.1 billion in FY26 while ongoing trade negotiations with the US, EU, and Canada progressed. However, rising import demands widened the combined trade deficit to $129.55 billion during the April-November period of FY27.",
+      "takeaway": "Expanding trade deficits warrant close monitoring regarding current account deficit sustainability and foreign exchange reserve buffers.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/finance/news/net-direct-tax-collection-rises-12-16-to-19-07-trillion-in-fy27-so-far-126121800651_1.html"
+      "url": "https://www.business-standard.com/economy/news/india-trade-wrap-2026-record-exports-rising-imports-and-tariff-changes-126121900405_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Trade Pacts",
-      "headline": "India secures $250 billion FDI commitment from Canada under landmark trade deal",
-      "summary": "Commerce and Industry Minister Piyush Goyal announced that India has locked in a $250 billion foreign direct investment commitment from Canada over 15 years. The pact models provisions from the India-EFTA agreement including strict remedial clauses.",
-      "takeaway": "The binding investment pledge is set to supercharge cross-border capital flows into key industrial corridors and infrastructure development.",
+      "tag": "Sanctions & Trade",
+      "headline": "US Imposes Sanctions on Firms Across India, China, UAE, and Pakistan Over Iran Oil",
+      "summary": "Washington enforced Executive Order 13846, targeting eight trading firms, two vessel management companies, a customs broker, a shipping agent, and related assets linked to illicit Iranian oil trade. Entities in India, China, the UAE, and Pakistan were directly implicated in the crackdown.",
+      "takeaway": "Secondary sanctions compliance pressures tighten around regional shipping intermediaries operating within energy transit corridors.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-secures-250-billion-investment-pledge-from-canada-under-fta-goyal-126121801098_1.html"
+      "url": "https://www.business-standard.com/economy/news/us-sanctions-firms-in-india-china-uae-and-pakistan-over-iranian-oil-trade-126121900066_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense Procurement",
+      "headline": "Germany and RTX Sign $1.9 Billion Contract for Patriot Air Defense Systems",
+      "summary": "Germany finalized a $1.9 billion procurement agreement with RTX's Raytheon for advanced Patriot fire units. The acquisition forms part of Berlin's broader $22.16 billion defense modernization initiative aimed at establishing the Bundeswehr as Europe's strongest conventional military force by 2039.",
+      "takeaway": "Accelerated European defense re-armament continues to secure multi-billion-dollar backlogs for tier-1 US prime contractors.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
     },
     {
       "category": "aerospace",
       "priority": true,
       "tag": "Defense Industrial Base",
-      "headline": "L3Harris breaks ground on $1 billion rocket motor campus to triple munitions output",
-      "summary": "L3Harris has initiated construction on a $1 billion solid rocket motor campus in Virginia designed to triple munitions manufacturing capacity. The expansion directly addresses critical military supply chain bottlenecks amid surging global demand.",
-      "takeaway": "Massive capital commitments into solid rocket propulsion underscore multi-year revenue visibility for Tier-1 defense prime contractors and suppliers.",
+      "headline": "L3Harris Breaks Ground on $1 Billion Rocket Motor Campus Amid Surging Demand",
+      "summary": "L3Harris initiated construction on a $1 billion expansion of its solid rocket motor manufacturing campus in Virginia. The industrial footprint aims to triple tactical munitions and missile component production capacity to fulfill expanding military requirements.",
+      "takeaway": "Massive capital expenditure into domestic solid rocket propulsion addresses critical supply bottlenecks across western defense supply chains.",
       "source": "Defense News",
       "url": "https://www.defensenews.com/econ/2026/12/18/l3harris-breaks-ground-on-1b-rocket-motor-campus-as-defense-bill-stalls/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Defense Procurement",
-      "headline": "Germany and RTX Raytheon ink $1.9 billion contract for advanced Patriot fire units",
-      "summary": "Germany has signed a $1.9 billion procurement agreement with RTX's Raytheon for Patriot air defense fire units. This forms part of a broader $22.16 billion national defense initiative aimed at bolstering European military capabilities.",
-      "takeaway": "European re-armament programs continue to drive record backlog conversions for trans-Atlantic aerospace and missile-defense manufacturers.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/germany-rtxs-raytheon-ink-1-9-billion-deal-for-patriot-fire-units/"
+      "tag": "Commercial Aviation",
+      "headline": "MTU Aero Engines Evaluates Takeover Bid for GKN Aerospace Parent Melrose",
+      "summary": "Germany's MTU Aero Engines is weighing a formal takeover approach for UK-listed Melrose Industries, the parent company of aerostructures-to-engines manufacturer GKN Aerospace. Melrose is already the subject of competing buyout interest from a consortium led by Bain Capital.",
+      "takeaway": "Intensifying M&A activity in European aerospace engineering highlights strategic corporate moves to consolidate aero-engine and component manufacturing capabilities.",
+      "source": "Flight Global",
+      "url": "https://www.flightglobal.com/engines/2026/12/mtu-weighs-up-bid-for-gkn-aerospace-parent-melrose/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Semiconductor & Aerospace",
-      "headline": "Unimech Aerospace hits 52-week high following ₹320 crore semiconductor plant groundbreaking",
-      "summary": "Unimech Aerospace shares rallied toward a 52-week high, gaining nearly 15% across recent sessions after holding a groundbreaking ceremony for a ₹320 crore semiconductor manufacturing plant in Bengaluru. The expansion bridges precision aerospace engineering with domestic electronics fabrication.",
-      "takeaway": "Diversification into high-end semiconductor tooling offers high-margin growth vectors alongside core aerospace component fabrication.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/unimech-aerospace-hits-52-week-high-gains-4-mofsl-reiterates-buy-rating-126121800553_1.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Missile Supply Chain",
-      "headline": "RTX awards General Motors defense unit subcontract for Tomahawk missile components",
-      "summary": "Defense contractor RTX awarded a key subcontract to General Motors' defense division to manufacture specialized components for Tomahawk cruise missiles. The partnership expands industrial collaboration between automotive manufacturing infrastructure and defense primes.",
-      "takeaway": "Integrating automotive scale into complex missile supply chains accelerates production scalability for long-range precision strike systems.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/18/rtx-awards-subcontract-to-gm-for-tomahawk-missile-components/"
+      "tag": "Commercial Space",
+      "headline": "UK Scottish Secretary Expresses Confidence in SaxaVord Spaceport Despite Rival Launch",
+      "summary": "Scottish Secretary Douglas Alexander defended the commercial prospects of the UK's SaxaVord spaceport during parliamentary committee questioning. The affirmation follows Isar Aerospace's successful achievement of Europe's first continental orbital launch from Norway's Andoya facility.",
+      "takeaway": "European commercial spaceport competition is intensifying as regulatory clearances and inaugural orbital launch milestones drive market positioning.",
+      "source": "Flight Global",
+      "url": "https://www.flightglobal.com/space/2026/12/prospects-for-saxavord-bright-despite-being-behind-norwegian-rival-scottish-secretary/"
     },
     {
       "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Aero & Engineering",
-      "headline": "Long-standing Ferrari F1 head of track engineering Matteo Togninalli departs Maranello",
-      "summary": "Ferrari Formula 1 squad faces another high-profile departure as vehicle dynamics expert and head of track engineering Matteo Togninalli leaves the team after 23 years. The exit follows closely on the heels of team principal Fred Vasseur's departure, creating structural engineering shifts in Maranello.",
-      "takeaway": "Internal technical restructuring ahead of regulatory convergence periods can introduce transitional setup vulnerabilities for Scuderia Ferrari.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/key-ferrari-f1-engineer-matteo-togninalli-departs-maranello/10883646/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "MotoGP Tech",
-      "headline": "Pedro Acosta transitions from raw rookie to reliable elite performer in MotoGP paddock",
-      "summary": "GasGas/KTM star Pedro Acosta has successfully tempered his initial impulsive racing style to establish consistent podium pace against premier 1000cc machinery. Technical analysts note a sharp improvement in tire management and race simulation telemetry over the season.",
-      "takeaway": "Acosta's methodical evolution into a title-contending rider reshapes the manufacturer grid hierarchy for upcoming championship campaigns.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/how-erratic-acosta-became-one-of-the-most-reliable-riders-in-motogp/10883680/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "general",
       "priority": true,
-      "tag": "Global Geopolitics",
-      "headline": "EU adopts 22nd sanctions package targeting Russian trade curbs through 2029",
-      "summary": "The Council of the European Union adopted its 22nd sanctions package against Moscow, incorporating 163 new entity listings and extending comprehensive restrictions through 2029. The measures aim to choke off financial flows supporting the war effort in Ukraine.",
-      "takeaway": "Prolonged sanctions maintenance enforces enduring compliance costs and structural shifts across global commodities and maritime logistics.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/world-news/eu-adopts-22nd-sanctions-package-on-russia-extends-curbsthrough-2029-126121800327_1.html"
+      "tag": "F1 Power Units",
+      "headline": "General Motors Opens 238,000-Sq-Ft Cadillac F1 V8 Engine Factory in North Carolina",
+      "summary": "General Motors unveiled its GM Performance Power Units facility in Concord, North Carolina, built in partnership with its Formula 1 team shareholder TWG. The 238,000-square-foot plant will design and manufacture works V8 power units tailored for the 2030 F1 technical regulations.",
+      "takeaway": "GM's heavy infrastructure investment cements its long-term technical commitment to self-sufficient power unit manufacturing under upcoming F1 regulations.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cadillac-opens-factory-for-f1-2030-v8-engines/10883874/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Corporate Governance",
-      "headline": "SEBI institutes strict advertising code requiring prior approval for celebrity financial ads",
-      "summary": "Market regulator SEBI rolled out a common advertisement code mandating prior regulatory approval for all celebrity-promoted financial products and services. Endorsers must explicitly clarify that their appearance constitutes brand promotion rather than investment advice.",
-      "takeaway": "The tightened compliance framework curtails aggressive retail marketing channels and enforces heightened disclosure standards across regulated entities.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-mandates-regulatory-nods-for-financial-ads-with-celebrities-126121801432_1.html"
+      "tag": "Defense Policy",
+      "headline": "Japan Approves Major Defense Spending Surge Citing Strategic Threat from China",
+      "summary": "Japan's government officially approved a significant defense budget expansion in response to what officials termed a 'strong sense of crisis.' Tokyo identified Beijing as its greatest strategic challenge, drawing sharp diplomatic condemnation from Beijing over regional security stability.",
+      "takeaway": "Escalating defense outlays in East Asia reinforce sustained procurement tailwinds for domestic and allied defense industrial complexes.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c804w4evprzko"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Geopolitics",
+      "headline": "Ukraine Strikes Strategic Bridge to Crimea Disrupting Regional Transport Links",
+      "summary": "Ukrainian military forces executed a targeted strike against a strategic bridge connecting Russian territory to occupied Crimea. Russia's transport ministry confirmed that train services were temporarily suspended while damage assessments remain ongoing.",
+      "takeaway": "Continued asymmetric interdiction of logistical supply lines in Crimea maintains pressure on Russian military sustainment networks.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cvglrr7804rro"
     }
   ],
   "indices": {
@@ -164,8 +154,8 @@
       },
       {
         "name": "BSE SENSEX",
-        "value": "83,912.12",
-        "change": "+0.39%",
+        "value": "83,654.40",
+        "change": "+0.08%",
         "up": true
       },
       {
