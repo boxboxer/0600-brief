@@ -1,216 +1,226 @@
 {
-  "generated_ist": "21 Dec 2026 · 06:00 AM IST",
-  "atis_code": "INFO ALPHA",
+  "generated_ist": "22 Dec 2026 · 12:24 PM IST",
+  "atis_code": "INFO BRAVO",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
+      "tag": "NSE Flows",
+      "headline": "Sensex plunges over 700 points as Nifty dips below 25,400 amid broad sectoral sell-off",
+      "summary": "The benchmark Sensex plummeted over 700 points with the Nifty sliding below 25,400, driven by heavy selling in media and chemical indices which dropped 2%. Meanwhile, Patanjali Foods and Ambuja Cements were among seven BSE 200 stocks hitting 52-week lows on Monday as the Sensex settled down 377 points at 83,277.",
+      "takeaway": "Broader market weakness and persistent FPI outflows are testing key support thresholds as investors rebalance portfolios ahead of year-end.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hcl-tech-adani-enterprises-share-price-22-december-2026/liveblog/136936331.cms"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Primary Market",
+      "headline": "Six IPOs to open for subscription this week to collectively raise Rs 4,089 crore",
+      "summary": "Six primary market offerings spanning mainboard and SME segments are slated to open this week, targeting a collective capital raise of Rs 4,089 crore. These issuances come as institutional investors evaluate fresh liquidity deployment opportunities despite choppy secondary market conditions.",
+      "takeaway": "Robust primary pipeline activity signals sustained domestic retail and institutional appetite even during broader equity market corrections.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/6-ipos-to-open-for-subscription-this-week-to-collectively-raise-rs-4089-crore-check-the-list/slideshow/136922515.cms"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "Sector Rotation",
+      "headline": "IT stocks face severe correction as Nifty IT sheds 7.5% across 9 sessions",
+      "summary": "Indian IT equities including Infosys, Wipro, Mphasis, and Coforge slumped further, dragging the Nifty IT index down by 7.5% over nine sessions amid a brutal annual downturn. A stronger rupee, elevated US Treasury yields, and subdued global outsourcing demand compounded the selling pressure.",
+      "takeaway": "Technology exporters face prolonged headwinds as macro tightening in Western markets dampens discretionary enterprise tech spending.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/it-stocks-crash-again-mphasis-coforge-wipro-infosys-tcs-fall-as-nifty-it-sheds-7-5-in-9-sessions-key-reasons-why-11797912691259.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Banking Sector",
+      "headline": "City Union Bank recovers 4% following RBI gold loan safeguards scrutiny",
+      "summary": "City Union Bank shares rebounded by approximately 4% after plunging 7.66% in the prior session due to heightened regulatory scrutiny on gold-backed lending. The Reserve Bank of India's strict safeguards mandate advance auction notices, transparent fee structures, and timely collateral returns.",
+      "takeaway": "Enhanced regulatory enforcement on retail lending products is forcing lenders to tighten compliance and audit mechanisms.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/bank-stock-under-rs-200-city-union-bank-shares-recover-after-biggest-fall-since-feb-2023-rbi-gold-loan-rules-in-focus-11797916023083.html"
+    },
+    {
+      "category": "macro",
+      "priority": true,
+      "tag": "Fiscal Policy",
+      "headline": "Centre seeks Parliament nod for Rs 1.10 trillion additional spending in FY27",
+      "summary": "The central government has tabled supplementary demands for grants in the Lok Sabha seeking an additional expenditure of Rs 1,10,426.60 crore for FY27. The package allocates Rs 34,437 crore for food and fertiliser subsidies, Rs 30,614 crore for renewable energy initiatives, and Rs 13,674 crore for defence services.",
+      "takeaway": "Expanded fiscal outlays reflect sustained government commitment to infrastructure, green energy transition, and defense preparedness.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/centre-seeks-parliament-nod-for-1-10-trillion-additional-spending-in-fy27-126122101153_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Core Sector",
+      "headline": "Core sector growth hits 6-month low of 4.5% in November on broad slowdown",
+      "summary": "Growth across India's eight core infrastructure sectors decelerated to a six-month low of 4.5% in November, weighed down by slowing momentum in electricity, coal, and iron ore output. Cement production notably contracted following several periods of robust expansion.",
+      "takeaway": "The broad-based deceleration in industrial inputs points to a temporary cooling in domestic heavy manufacturing activity.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/core-sector-growth-rises-to-4-5-in-november-slows-from-october-s-11-6-126122100824_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Global Trade",
+      "headline": "India trade deals with US, Canada, and EU open access to $60 trillion market",
+      "summary": "Commerce and Industry Minister Piyush Goyal announced in Parliament that sweeping trade agreements with the US, EU, and Canada provide Indian businesses access to markets exceeding $60 trillion in value. These pacts connect domestic commerce to nearly half of global GDP while unlocking over $1 trillion in labor-intensive sectors.",
+      "takeaway": "Bilateral trade frameworks significantly enhance export-oriented manufacturing visibility and long-term foreign direct investment inflows.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/trade-deals-with-us-canada-eu-open-access-to-60-trn-market-piyush-goyal-126122100906_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
       "tag": "Defense PSU",
-      "headline": "HAL shares jump 7% to fresh high amid reports of Tejas Mk1A's IAF induction",
-      "summary": "Hindustan Aeronautics Limited shares surged 7% following reports that the Tejas Mk1A has been cleared for induction by the Indian Air Force. The aircraft accounts for approximately 45% of the company's total order book, prompting brokerages like Jefferies to project a 25% upside.",
-      "takeaway": "This key milestone acts as a major re-rating catalyst for HAL, solidifying domestic manufacturing execution and bolstering long-term revenue visibility.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/hal-shares-jump-7-to-fresh-high-amid-reports-of-tejas-mk1-a-s-iaf-induction-126122100132_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Large Block Deal",
-      "headline": "Adani Enterprises sinks 9% on heavy volume; stock hits 8-month low",
-      "summary": "Adani Enterprises shares plunged up to 9% after a heavy volume block deal where a combined 67.29 million shares, representing 4.97% of total equity, changed hands across NSE and BSE by 09:40 AM. The sharp correction sparked intense market speculation regarding potential stake sales by major investors like GQG Partners.",
-      "takeaway": "Such heavy block-deal activity creates short-term institutional volatility and tests the conviction of major long-only holders in flagship conglomerates.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/adani-enterprises-sinks-9-on-heavy-volume-stock-hits-8-month-low-126122100142_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Supply Agreement",
-      "headline": "Azad Engineering up 9% in weak market; Motilal Oswal initiates 'Buy' rating",
-      "summary": "Azad Engineering rallied 9% after amending its long-term supply agreement with GE Steam Power Switzerland GmbH, extending the pact to December 2032. The extension introduces an incremental contract value of ₹1,481 crore, underlining robust engineering demand.",
-      "takeaway": "The multi-year contract extension provides high earnings visibility and validates precision engineering capabilities for global turbine manufacturers.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/azad-engineering-up-9-in-weak-market-motilal-oswal-initiate-buy-rating-126122100208_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "IPO Pipeline",
-      "headline": "India's largest power discom MSEDCL plans ₹10,000 crore IPO in March",
-      "summary": "MSEDCL announced plans to launch a ₹10,000 crore initial public offering in March to pare debt following an agricultural power business restructuring. The utility intends to deploy up to ₹9,500 crore of the proceeds directly toward balance sheet deleveraging.",
-      "takeaway": "This mega utility offering will test domestic capital market depth for state-backed infrastructure assets heading into the new fiscal year.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/india-s-largest-power-discom-msedcl-plans-10-000-crore-ipo-in-march-126122000531_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": true,
-      "tag": "Global M&A",
-      "headline": "India's $68 billion M&A surge sets stage for stronger dealmaking in 2027",
-      "summary": "Mergers and acquisitions in India reached approximately $68 billion, marking a 27% increase compared to the previous year according to Bloomberg data. This acceleration establishes a resilient baseline for corporate dealmaking and cross-border consolidation heading into 2027.",
-      "takeaway": "Strong corporate balance sheets and strategic private equity interest continue to drive robust consolidation across Indian industrial and consumer sectors.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-s-68-billion-m-a-surge-sets-stage-for-stronger-dealmaking-in-2027-126122100075_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Trade Pacts",
-      "headline": "'India-EU trade pact may draw fresh investment, boost exports to Europe'",
-      "summary": "The recently signed India-EU free trade agreement is expected to incentivize European corporations to diversify supply chains toward India. Experts note the pact will drive fresh capital inflows into electronics, renewable energy, automotive components, and pharmaceuticals.",
-      "takeaway": "The trade agreement provides Indian manufacturers with structural export advantages and positions the country as a primary alternative sourcing hub.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-eu-trade-pact-may-draw-fresh-investment-boost-exports-to-europe-126122000308_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Energy Markets",
-      "headline": "Oil prices rise as West Asia attacks stoke fears over supply disruptions",
-      "summary": "Brent futures climbed 48 cents or 0.53% to $90.50 a barrel, while US WTI February futures rose 50 cents or 0.62% to $81.19. The upward momentum was driven by renewed West Asia attacks heightening market anxiety over potential crude supply disruptions.",
-      "takeaway": "Persistent geopolitical risk premiums in energy markets continue to threaten global inflation targets and input costs for oil-importing nations.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-rise-as-west-asia-attacks-stoke-fears-over-supply-disruptions-126122100052_1.html"
+      "headline": "Shipping Corporation of India shares surge 8% amid strong defense logistics demand",
+      "summary": "Shipping Corporation of India shares advanced 8% to hit an intraday high of Rs 225.20 on the BSE, outperforming the broader market downturn. The shipping stock benefited from increased valuation interest in state-backed maritime logistics and defense-linked transport assets.",
+      "takeaway": "Strategic state-owned logistics providers are attracting institutional flows as India strengthens blue-water trade and naval supply chains.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/defence-stock-shipping-corporation-of-india-jumps-8-despite-sensex-nifty-fall-heres-why-what-lies-ahead-11797912805090.html"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Commercial Aviation",
-      "headline": "VietJet takes delivery of first A330neo",
-      "summary": "VietJet received its first Airbus A330-900 (registered VN-A821) in Ho Chi Minh City, kicking off an expansive delivery cycle comprising 13 additional aircraft. The widebody is configured to seat passengers for long-haul routes as part of a broader acquisition plan for 40 A330-900s.",
-      "takeaway": "Aggressive widebody fleet expansion highlights recovering Southeast Asian long-haul passenger demand and strengthens Airbus's regional delivery pipeline.",
-      "source": "Flight Global",
-      "url": "https://www.flightglobal.com/airlines/2026/12/vietjet-takes-delivery-of-first-a330neo/"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense Aerospace",
-      "headline": "Singapore’s first F-35B rolls out in Fort Worth",
-      "summary": "The Republic of Singapore Air Force's inaugural Lockheed Martin F-35B stealth fighter was officially rolled out at the Fort Worth, Texas production facility. This milestone marks Singapore as the first Southeast Asian nation to field a fifth-generation fighter capability.",
-      "takeaway": "The induction significantly upgrades regional air-defense deterrence profiles and reinforces advanced interoperability frameworks with US defense tech.",
-      "source": "Flight Global",
-      "url": "https://www.flightglobal.com/fixed-wing/2026/12/singapores-first-f-35b-rolls-out-in-fort-worth/"
+      "tag": "Naval Aviation",
+      "headline": "US Navy MQ-25A Stingray completes first nonstop 900-mile ferry flight",
+      "summary": "The U.S. Navy's MQ-25A Stingray unmanned aerial refueler successfully executed its inaugural nonstop ferry flight covering nearly 900 miles on December 20. This milestone marks a critical progression in carrier-based autonomous aviation testing and operational integration.",
+      "takeaway": "Autonomous aerial refuelling platforms are moving closer to fleet deployment, fundamentally altering carrier strike group power projection.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/21/us-navys-mq-25a-stingray-flies-nearly-900-miles-nonstop-for-first-ferry-flight/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Commercial Space",
-      "headline": "SpaceX postpones Starship Flight 16 launch after issue during propellant loading",
-      "summary": "SpaceX aborted its ambitious Starship Flight 16 launch attempt from Brownsville, Texas, following an technical anomaly during propellant loading. The mission was intended to execute a fully-recoverable profile attempting the recovery of both vehicle stages.",
-      "takeaway": "Iterative testing cadences remain exposed to ground-support and propellant-loading hurdles, though rapid turnaround minimizes long-term schedule slippage.",
-      "source": "Flight Global",
-      "url": "https://www.flightglobal.com/space/2026/12/spacex-postpones-starship-flight-16-launch-after-issue-during-propellant-loading/"
+      "tag": "Defense Budget",
+      "headline": "US defense bill stalls in Senate, threatening 65-year streak of annual policy acts",
+      "summary": "The annual U.S. defense policy bill stalled in the Senate, placing the legislative package into the hands of the upcoming congressional session. The delay threatens to break a 65-year consecutive streak of passing routine military pay raises and weapons development allocations.",
+      "takeaway": "Congressional gridlock risks near-term funding friction for multi-year defense procurement programs and military compensation adjustments.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/congress/budget/2026/12/21/defense-bill-stalls-in-senate-leaving-it-for-democratic-controlled-congress/"
     },
     {
-      "category": "aerospace",
+      "category": "motorsport",
       "priority": false,
-      "tag": "Next-Gen Fighters",
-      "headline": "New Chinese fighter appears in skies over Guizhou",
-      "summary": "Social media imagery and video footage surfaced showing a new single-engined fighter aircraft with low-observable characteristics flying over China’s Guizhou province. The development aligns with advanced model prototypes previously showcased at the Zhuhai air show.",
-      "takeaway": "Visual confirmations underscore accelerated flight-testing phases for indigenous tactical aviation platforms in regional aerospace hubs.",
-      "source": "Flight Global",
-      "url": "https://www.flightglobal.com/fixed-wing/2026/12/new-chinese-fighter-appears-in-skies-over-guizhou/"
+      "tag": "F1 Aero",
+      "headline": "Aston Martin restructures technical team as former Honda engineer joins power unit unit",
+      "summary": "Aston Martin has recruited former Honda Formula 1 engineer David George to oversee power unit integration at Silverstone. The engineering restructure also follows the departure of group CEO and former Mercedes HPP chief Andy Cowell.",
+      "takeaway": "F1 teams are aggressively realigning technical leadership hierarchies to optimize upcoming power unit architectures and chassis integration.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/cowell-leaves-aston-martin-as-former-honda-engineer-joins/10884219/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "F1 Engineering",
+      "headline": "Red Bull details engineering factors behind its 2026 F1 performance turnaround",
+      "summary": "Red Bull technical director Pierre Waché revealed that the team's recovery from early-season midfield struggles to third in the constructors' championship was driven by focused multi-variable aerodynamic updates. The Milton Keynes squad overcame an initial development deficit stemming from prolonged 2025 car optimization.",
+      "takeaway": "Advanced in-season correlation and aerodynamic development remain paramount for mitigating regulatory transition deficits in modern F1.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/f1/news/red-bull-explains-the-key-factors-to-an-2026-f1-turnaround/10884144/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Geopolitics",
-      "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
-      "summary": "Fresh military strikes targeted the Crimean Bridge, prompting authorities to temporarily suspend rail transport services across the crossing. Emergency officials are currently inspecting the structural integrity of the bridge for potential bomb or missile damage.",
-      "takeaway": "Continued kinetic targeting of critical logistics infrastructure severely strains military supply lines and transport networks in occupied zones.",
+      "tag": "Global Geopolitics",
+      "headline": "US Congress passes sweeping AI chip export restrictions targeting China",
+      "summary": "The U.S. Congress has enacted bipartisan legislation imposing rigid export controls on advanced artificial intelligence chips destined for China. Beijing's Commerce Ministry criticized the framework, warning of retaliatory countermeasures against American trade restrictions.",
+      "takeaway": "Escalating technological decoupling will compel global semiconductor manufacturers to restructure supply chains and compliance protocols.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/ckq66r34m9z0o?at_medium=RSS&at_campaign=rss"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Civil Unrest",
-      "headline": "Tens of thousands of Hezbollah supporters stage mass protest in central Beirut",
-      "summary": "An estimated 150,000 Hezbollah supporters mobilized in central Beirut to stage a massive demonstration amid severe political friction with the Lebanese state. Security sources categorized the mobilization as part of the armed group's worst confrontation with authorities in nearly twenty years.",
-      "takeaway": "Deepening domestic political polarization threatens state stability and elevates security risks across Lebanon's urban centers.",
+      "tag": "Cyber Intelligence",
+      "headline": "Canada issues national cyber readiness guidelines urging citizens to hold cash",
+      "summary": "The Canadian government has released updated cyber-attack preparedness guidelines urging citizens to maintain physical cash reserves. The advisory highlights escalating systemic risks tied to potential AI-enabled cyber disruptions targeting national payment rails.",
+      "takeaway": "Governments are increasingly institutionalizing operational resilience measures against asymmetric cyber threats to critical financial infrastructure.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cq3dd9xlz8x9o?at_medium=RSS&at_campaign=rss"
+      "url": "https://www.bbc.co.uk/news/articles/cm3eejk80n51o?at_medium=RSS&at_campaign=rss"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,590.60",
-        "change": "-0.54%",
+        "value": "25,320.05",
+        "change": "-0.95%",
         "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "83,326.56",
-        "change": "-0.39%",
+        "value": "82,507.37",
+        "change": "-0.93%",
         "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "63,146.75",
-        "change": "-1.19%",
+        "value": "62,014.60",
+        "change": "-1.42%",
         "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "13.92",
-        "change": "+3.96%",
+        "value": "13.64",
+        "change": "+0.15%",
         "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,301.33",
-        "change": "+4.69%",
+        "value": "7,349.16",
+        "change": "+2.12%",
         "up": true
       },
       {
         "name": "NASDAQ",
-        "value": "24,888.18",
-        "change": "+6.14%",
+        "value": "25,017.28",
+        "change": "+2.45%",
         "up": true
       },
       {
         "name": "DOW JONES",
-        "value": "49,574.63",
-        "change": "+3.46%",
+        "value": "49,799.83",
+        "change": "+1.69%",
         "up": true
       },
       {
         "name": "NIKKEI 225",
-        "value": "61,424.03",
-        "change": "+1.56%",
-        "up": true
+        "value": "61,013.60",
+        "change": "-0.69%",
+        "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+1.41%",
-        "up": true
+        "change": "-1.17%",
+        "up": false
       },
       {
         "symbol": "HAL",
-        "change": "+3.95%",
-        "up": true
+        "change": "-1.21%",
+        "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "+1.52%",
-        "up": true
+        "change": "-0.13%",
+        "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.67%",
+        "change": "-1.13%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "-0.50%",
+        "change": "-0.77%",
         "up": false
       }
     ]
