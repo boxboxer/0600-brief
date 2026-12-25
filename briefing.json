@@ -1,226 +1,236 @@
 {
-  "generated_ist": "24 Dec 2026 · 12:02 PM IST",
-  "atis_code": "INFO DELTA",
+  "generated_ist": "25 Dec 2026 · 12:12 PM IST",
+  "atis_code": "INFO ECHO",
   "motorsport_schedule": [],
   "items": [
     {
-      "category": "equities",
+      "category": "macro",
       "priority": true,
-      "tag": "IPO Listing",
-      "headline": "Carlsberg India makes strong D-Street debut with 20% premium",
-      "summary": "Carlsberg India shares made a strong stock market debut, opening at 509 INR on the NSE (a 19.76% premium) and 510 INR on the BSE (a 20% premium). The brewer's $398 million IPO was subscribed nearly 65 times, driven by rising demand for premium beer.",
-      "takeaway": "The successful listing highlights robust domestic liquidity and strong investor appetite for premium consumer discretionary plays amidst volatile broader market trends.",
+      "tag": "RBI Forex Interventions",
+      "headline": "RBI net sold record $23.84 billion in October as rupee faces intense downward pressure",
+      "summary": "The Reserve Bank of India sold a net $23.84 billion in October, ending four consecutive months of net dollar purchases. This aggressive intervention was triggered by elevated crude oil prices and heavy foreign portfolio outflows that weighed heavily on the rupee.",
+      "takeaway": "Depleted forex buffers and persistent import bills underscore structural headwinds for domestic liquidity and sovereign yield stability.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-makes-strong-d-street-debut-lists-at-20-premium-126122400182_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Fintech & UPI",
-      "headline": "Paytm and Pine Labs crash up to 6% as Centre defers UPI MDR rollout",
-      "summary": "Payment stocks dropped sharply as the Centre confirmed the postponement of the UPI MDR rollout, with Paytm falling 5.6% and Pine Labs declining 4.9%. Market experts view the delay as a temporary setback for monetization, though inevitable in the long term.",
-      "takeaway": "Fintech margins will remain compressed in the near term as key fee-generation mechanisms continue to face regulatory delays.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/payment-stocks-fall-up-to-5-6-as-centre-confirms-upi-mdr-rollout-deferred-126122400155_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Corporate M&A",
-      "headline": "United Spirits tanks 8% following RCSPL subsidiary sale",
-      "summary": "United Spirits' share price declined significantly, trading near its 52-week low after completing the sale of its wholly-owned subsidiary RCSPL on December 17 for a total consideration of 16,660 crore INR. Over the past four days, the stock has dropped 12%.",
-      "takeaway": "The sell-off reflects near-term structural adjustments in earnings base and asset composition following major divestments.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/liquor-stock-united-spirits-tanks-8-trades-near-52-week-low-here-s-why-126122400212_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Market Strategy",
-      "headline": "Emkay outlines top 2027 picks with up to 37% upside potential",
-      "summary": "Emkay released its top stock picks for 2027, highlighting robust earnings visibility, solid corporate balance sheets, and expected foreign inflows, with a Nifty target of 29,500. Preferred names include HDFC Bank, Adani Ports, and L&T.",
-      "takeaway": "Institutional allocators are pivoting towards large-cap balance sheets with strong secular growth drivers to navigate 2027 macro volatility.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/emkays-top-stock-picks-for-2027-hdfc-bank-adani-ports-9-others-with-up-to-37-upside-potential/slideshow/137002998.cms"
+      "url": "https://www.business-standard.com/economy/news/rbi-net-sold-record-48-79-bn-in-october-as-rupee-faces-pressure-126122401409_1.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "SEBI Reforms",
-      "headline": "SEBI approves removal of additional disclosure framework for FPIs",
-      "summary": "The Securities and Exchange Board of India approved scrapping additional disclosure requirements for foreign portfolio investors (FPIs) while easing SME IPO norms. These regulatory changes aim to streamline compliance and boost institutional capital flows.",
-      "takeaway": "Reducing compliance friction for FPIs is expected to improve ease of doing business and encourage deeper foreign capital deployment in Indian equities.",
-      "source": "Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/sebi-approves-removal-of-additional-disclosure-framework-for-fpis-here-the-key-changes-investors-should-know/slideshow/136989090.cms"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "FDI Policy",
-      "headline": "Government eases FDI norms for investors linked to land-border countries",
-      "summary": "India relaxed information disclosure requirements for foreign direct investments routed through overseas entities with minority ownership from land-border countries (LBCs). The relaxation drops stringent rules on beneficial ownership and management control for qualifying investments.",
-      "takeaway": "The targeted easing could unlock delayed cross-border venture and private equity capital flows into Indian technology and manufacturing sectors.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/govt-eas-fdi-norms-for-investors-linked-to-land-border-countries-126122301326_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Global Inflation",
-      "headline": "Core US PCE inflation accelerates to a three-year high",
-      "summary": "The Federal Reserve's preferred inflation gauge showed core PCE rising to a three-year high, matching expectations of a 3.7% year-over-year increase. Higher Treasury yields and persistent inflation continue to weigh on global bullion and equity sentiment.",
-      "takeaway": "Sticky US inflation prints strengthen expectations for a more hawkish Federal Reserve path, keeping upward pressure on global bond yields.",
-      "source": "CNBC",
-      "url": "https://www.cnbc.com/2026/12/23/pce-inflation-november.html"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense Tech & Ballistics",
-      "headline": "Ukraine successfully strikes initial Russian target with homegrown ballistic missile",
-      "summary": "Ukraine announced the successful deployment of its newly developed homegrown ballistic missile against a Russian target. The milestone achievement coincides with preparations for holiday ceasefires amidst ongoing regional conflict.",
-      "takeaway": "Indigenization of strategic strike capabilities alters the regional deterrence calculus and reduces absolute dependence on Western long-range munitions.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/23/ukraine-takes-out-first-russian-target-with-homegrown-ballistic-missile/"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Commercial Space & Defense",
-      "headline": "SpaceX confirms tactical bandwidth throttling of Starshield system in Ukraine",
-      "summary": "SpaceX acknowledged for the first time that it intentionally slowed its Starlink and Starshield satellite communication systems in Ukraine due to unauthorized military drone usage. Ukrainian defense officials noted that the throttling limited tactical interception capabilities.",
-      "takeaway": "The incident highlights the immense geopolitical leverage held by private commercial space operators in sovereign military theatres.",
+      "tag": "Global Energy Costs",
+      "headline": "Energy-importing nations pay $680 billion extra for fuel in 2026 amid geopolitical shocks",
+      "summary": "Geopolitical conflict in Iran and ongoing Ukrainian strikes on Russian oil infrastructure severely disrupted global energy supplies throughout 2026. Consequently, energy-importing nations were forced to absorb an estimated $680 billion in extra fuel costs.",
+      "takeaway": "Sustained high energy input costs squeeze manufacturing margins globally and exacerbate current account deficits across emerging markets.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/c4f5faf4-5e77-45b3-b4d5-8db4944d8f69"
+      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense M&A Regulation",
+      "headline": "Italy increases Golden Power veto usage by 71% in 2026 to safeguard domestic defense firms",
+      "summary": "The Italian government aggressively ramped up its strategic regulatory oversight, increasing the deployment of its 'Golden Power' authority by 71% over local defense and aerospace firms. The move aims to maintain strict state visibility and control over domestic contractors targeted for foreign M&A.",
+      "takeaway": "Cross-border aerospace consolidation in Europe faces heightened bureaucratic friction as sovereign states prioritize domestic industrial security.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "Infrastructure Order Book",
+      "headline": "Bondada Engineering shares surge 17% following record ₹5,600 crore BharatNet project win",
+      "summary": "Bondada Engineering equity prices jumped nearly 17 percent after securing a massive ₹5,600.99-crore BharatNet digital connectivity contract in Gujarat. This represents the company's largest-ever order win, transforming its medium-term revenue visibility.",
+      "takeaway": "Robust execution timelines on large-scale telecom infrastructure projects will drive re-rating potential among specialized Indian engineering firms.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html"
+    },
+    {
+      "category": "general",
+      "priority": true,
+      "tag": "Space Station Operations",
+      "headline": "Christmas Eve spacewalk on ISS hampered by stubborn connector on failing coolant pump",
+      "summary": "Two astronauts executed an urgent spacewalk outside the International Space Station to address a failing coolant pump system. However, the mission was disrupted when they were unable to disconnect a finicky connector on one of four critical ammonia lines.",
+      "takeaway": "Aging orbital infrastructure continues to demand high-risk maintenance interventions, testing the operational endurance of station crews.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Exchange Holidays",
+      "headline": "Trading suspended across NSE and BSE on December 25 for Christmas holiday",
+      "summary": "Equities, derivatives, and SLB segments across the Bombay Stock Exchange and the National Stock Exchange remained closed for the entire day. Normal trading operations will resume following the weekend break.",
+      "takeaway": "Market volumes will likely remain subdued through the holiday-truncated week as institutional participants close their books for calendar year 2026.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Banking Sector Valuation",
+      "headline": "Yes Bank shares rally nearly 7% as SMFG signals openness to raising 25% stake",
+      "summary": "Yes Bank outperformed broader market indices after Japan's Sumitomo Mitsui Financial Group indicated its willingness to scale up its existing 25 percent equity holding. The positive sentiment helped offset headwinds from a weak broader market session.",
+      "takeaway": "Increased foreign strategic interest provides a strong valuation floor for turnaround private lenders navigating balance sheet normalization.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Primary Market Debut",
+      "headline": "Carlsberg India lists at 19.8% premium, closing up 18.5% on market debut",
+      "summary": "Carlsberg India shares debuted strongly at Rs 509 against an IPO issue price of Rs 425 before closing at Rs 503.80. HDFC Securities subsequently initiated coverage on the counter with a 'Buy' recommendation.",
+      "takeaway": "Strong primary market absorption indicates sustained investor appetite for established consumer beverage brands despite broader valuation corrections.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Regulatory Governance",
+      "headline": "SEBI proposes automated trading restrictions across all UPSI events by April 2027",
+      "summary": "The Securities and Exchange Board of India proposed expanding automated trading window closures beyond quarterly results to cover all unpublished price-sensitive information. The phased compliance framework targets rollout across listed entities from April 2027.",
+      "takeaway": "Tighter compliance mechanisms will significantly curb insider trading risks but elevate administrative oversight for corporate secretarial teams.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Cross-Border Capital",
+      "headline": "Outward remittances under LRS climb 6% to $18.2 billion in April-October FY27",
+      "summary": "Overseas remittances under the Liberalised Remittance Scheme rose 6.23% to $18.23 billion during the first seven months of FY27. This expansion was heavily driven by a 71.29% surge in direct investments toward foreign equities and debt instruments.",
+      "takeaway": "Indian wealth holders are accelerating international portfolio diversification despite tighter domestic liquidity conditions.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/outward-remittances-under-lrs-rise-6-in-apr-oct-fy27-to-18-2-bn-126122401412_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Inflationary Momentum",
+      "headline": "RBI bulletin warns that domestic inflation pressures are becoming entrenched and broad-based",
+      "summary": "Reserve Bank of India officials noted that high-frequency indicators reflect steady economic momentum in Q3 FY27 alongside persistent food price pressures. With inflation hovering above the upper tolerance threshold, policy execution faces challenging global constraints.",
+      "takeaway": "The Monetary Policy Committee is expected to maintain a cautious stance, keeping terminal repo rate cut expectations anchored further out.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "FDI Realignment",
+      "headline": "India records net FDI inflows recovery to $42 million in October on reduced capital repatriation",
+      "summary": "A contraction in gross foreign direct investment inflows was successfully offset by substantially lower repatriation and disinvestment figures in October. This dynamic reversed the net outflow trajectory recorded during the corresponding period last year.",
+      "takeaway": "Stabilizing foreign direct investment metrics signal improving investor retention amidst volatile global macroeconomic liquidity conditions.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Indo-Pacific Defense",
-      "headline": "Japan moves to fortify Iwo Jima with strategic military base",
-      "summary": "Japan announced plans to establish a new military base on Iwo Jima to station fighter jets and advanced surveillance drones. The facility aims to bolster regional air defense and surveillance posture in the Western Pacific.",
-      "takeaway": "Tokyo continues to accelerate its outer-island defense architecture investments in response to rising regional security pressures.",
+      "tag": "Military Airlift Logistics",
+      "headline": "Pentagon authorizes expanded military transport flights to support ICE deportation operations",
+      "summary": "Defense Secretary Pete Hegseth approved an Immigration and Customs Enforcement request for hundreds of additional flight hours. Military transport assets will execute deportation logistics between the United States and handling hubs in Honduras.",
+      "takeaway": "Intensified domestic immigration enforcement will maintain high utilization rates for heavy military transport fleet logistics and flight crews.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/23/japan-to-fortify-iwo-jima-with-new-military-base/"
+      "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Engineering",
-      "headline": "Red Bull reflects on 2025 development push and 2026 power unit debut",
-      "summary": "Red Bull analyzed its extraordinary debut as an independent power unit manufacturer for the 2026 season, successfully matching rival Mercedes from race one. Team leadership emphasized that compromises made during the intensive 2025 development cycle were fully justified.",
-      "takeaway": "Red Bull's successful in-house PU transition validates its long-term technical independence under the new engine regulations.",
+      "tag": "MotoGP Regulations",
+      "headline": "MotoGP teams reach unanimous consensus on implementing a structured rider transfer window",
+      "summary": "MotoGP sporting director Carlos Ezpeleta confirmed that all grid teams have agreed to establish a formal rider transfer window. The regulatory update comes after extreme early-season contracting cycles that saw premier riders secure seats months prior to racing action.",
+      "takeaway": "Standardizing rider market timelines will inject structural predictability into team contract negotiations and driver value assessments.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/why-laurent-mekies-will-never-regret-red-bulls-2025-push-that-led-to-2026-compromise/10884560/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "MotoGP Regulation",
-      "headline": "Trackhouse signs Moto2 champion Manuel Gonzalez to finalize 2027 grid",
-      "summary": "Trackhouse completed the 2027 MotoGP grid by signing 2026 Moto2 champion Manuel Gonzalez to replace Ducati-bound Raul Fernandez. Gonzalez secured the promotion following Marc Marquez's surprise retirement announcement at the Valencia Grand Prix.",
-      "takeaway": "A refreshed rider lineup featuring incoming Moto2 champions injects fresh technical feedback dynamics into the premier class ahead of pre-season testing.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/trackhouse-signs-moto2-champion-manu-gonzalez-to-complete-2027-motogp-grid/10884644/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Global Trade",
-      "headline": "US and China agree on a six-month trade truce extension",
-      "summary": "US Treasury Secretary Scott Bessent announced that Washington and Beijing have agreed to extend their trade truce for another six months, moving the Busan Agreement expiration date to July. The extension avoids immediate tariff escalations between the two economic superpowers.",
-      "takeaway": "A temporary trade truce de-escalates near-term supply chain pressures and stabilizes global macroeconomic sentiment entering the new year.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/07d20f82-4e8e-45da-98a8-cd3a722f23c5"
-    },
-    {
-      "category": "general",
-      "priority": false,
-      "tag": "Energy Markets",
-      "headline": "Oil prices drop over 3% as Trump rules out immediate action against Iran",
-      "summary": "Brent crude settled at $90.65 a barrel and WTI at $81.29 after US President Trump ruled out immediate military action against Iran. Thin holiday trading volumes, combined with a firmer US dollar and rising domestic crude inventories, compounded downward price pressure.",
-      "takeaway": "Geopolitical risk premiums in energy markets have compressed temporarily, easing near-term cost burdens for net-importing economies like India.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/commodities/oil-prices-fall-over-3-as-trump-rules-out-immediate-action-against-iran-126122400042_1.html"
+      "tag": "Digital Infrastructure Risk",
+      "headline": "Canadian citizens ramp up physical cash hoarding following systemic cyberattack warnings",
+      "summary": "Citizens across Canada rushed to withdraw physical cash after Ottawa issued advisories urging residents to keep hard currency reserves. The precaution follows warnings that advanced cyberattack campaigns could trigger widespread online banking outages.",
+      "takeaway": "Over-reliance on digital financial architecture leaves developed economies vulnerable to rapid liquidity panics during geopolitical cyber incidents.",
+      "source": "BBC News",
+      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,318.90",
-        "change": "-0.81%",
+        "value": "25,280.40",
+        "change": "-0.96%",
         "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "82,330.56",
-        "change": "-0.77%",
+        "value": "82,141.19",
+        "change": "-0.99%",
         "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "62,963.95",
-        "change": "-0.04%",
+        "value": "62,977.10",
+        "change": "-0.02%",
         "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "13.21",
-        "change": "+1.03%",
-        "up": true
+        "value": "12.65",
+        "change": "-3.18%",
+        "up": false
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,378.44",
-        "change": "+0.40%",
+        "value": "7,430.93",
+        "change": "+1.54%",
         "up": true
       },
       {
         "name": "NASDAQ",
-        "value": "25,028.96",
-        "change": "+0.05%",
+        "value": "25,187.15",
+        "change": "+1.78%",
         "up": true
       },
       {
         "name": "DOW JONES",
-        "value": "50,106.46",
-        "change": "+0.62%",
+        "value": "50,539.15",
+        "change": "+1.52%",
         "up": true
       },
       {
         "name": "NIKKEI 225",
-        "value": "60,699.03",
-        "change": "+0.83%",
-        "up": true
+        "value": "60,280.10",
+        "change": "-0.55%",
+        "up": false
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "-2.16%",
+        "change": "-2.72%",
         "up": false
       },
       {
         "symbol": "HAL",
-        "change": "-0.06%",
+        "change": "-0.86%",
         "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "-2.30%",
+        "change": "-2.03%",
         "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.69%",
+        "change": "-0.50%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "-0.62%",
+        "change": "-0.60%",
         "up": false
       }
     ]
