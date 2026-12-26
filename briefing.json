@@ -1,157 +1,147 @@
 {
-  "generated_ist": "25 Dec 2026 · 12:12 PM IST",
-  "atis_code": "INFO ECHO",
+  "generated_ist": "26 Dec 2026 · 11:55 AM IST",
+  "atis_code": "INFO FOXTROT",
   "motorsport_schedule": [],
   "items": [
     {
-      "category": "macro",
+      "category": "equities",
       "priority": true,
-      "tag": "RBI Forex Interventions",
-      "headline": "RBI net sold record $23.84 billion in October as rupee faces intense downward pressure",
-      "summary": "The Reserve Bank of India sold a net $23.84 billion in October, ending four consecutive months of net dollar purchases. This aggressive intervention was triggered by elevated crude oil prices and heavy foreign portfolio outflows that weighed heavily on the rupee.",
-      "takeaway": "Depleted forex buffers and persistent import bills underscore structural headwinds for domestic liquidity and sovereign yield stability.",
+      "tag": "IPO Pipeline",
+      "headline": "Carlyle-Backed Quest Global Files Draft Papers for ₹10,766 Crore Listing",
+      "summary": "Carlyle-backed Quest Global has filed draft papers for a massive ₹10,766 crore initial public offering, comprising a fresh issue and an offer for sale by founders and existing investors. This represents one of the largest engineering service provider listings on Indian exchanges.",
+      "takeaway": "The massive issue underscores robust private equity exit appetite and deepens institutional tech exposure on Dalal Street.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/rbi-net-sold-record-48-79-bn-in-october-as-rupee-faces-pressure-126122401409_1.html"
+      "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html"
+    },
+    {
+      "category": "equities",
+      "priority": true,
+      "tag": "FPI Flows",
+      "headline": "Primary Market Inflows Cushion India's Net ₹2 Trillion FPI Equity Sell-Off",
+      "summary": "While Foreign Portfolio Investors dumped a net ₹2 trillion worth of shares on Indian stock exchanges through December 24, they injected ₹93,882 crore through the primary market and other routes. This near ₹94,000-crore cushion significantly mitigated broader index downside.",
+      "takeaway": "Robust domestic primary market absorption capacity continues to insulate Indian equities from aggressive foreign capital outflows.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "PSU Dividends",
+      "headline": "Upcoming PSU Dividend Record Dates Feature Indian Oil, IRCON, RVNL and IRCTC",
+      "summary": "Major state-run enterprises including Indian Oil, IRCON, and RVNL have announced interim dividends with record dates slated for December 30 and 31. Meanwhile, IRCTC's board will evaluate its FY27 dividend on December 28 with a January 1 record date.",
+      "takeaway": "High-yield PSU cash distributions provide strong downside support and income visibility for retail and institutional portfolios heading into year-end.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Market Infrastructure",
+      "headline": "CDSL and NSDL Roll Out Unified Account Statement Integrating Bank Deposits",
+      "summary": "Depositories CDSL and NSDL have expanded consolidated account statements to include eligible bank fixed deposits alongside demat and mutual fund holdings. Implementation remains subject to explicit investor consent and individual bank participation.",
+      "takeaway": "This regulatory integration creates a comprehensive wealth dashboard, streamlining asset tracking for retail investors across capital and banking markets.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Energy Costs",
-      "headline": "Energy-importing nations pay $680 billion extra for fuel in 2026 amid geopolitical shocks",
-      "summary": "Geopolitical conflict in Iran and ongoing Ukrainian strikes on Russian oil infrastructure severely disrupted global energy supplies throughout 2026. Consequently, energy-importing nations were forced to absorb an estimated $680 billion in extra fuel costs.",
-      "takeaway": "Sustained high energy input costs squeeze manufacturing margins globally and exacerbate current account deficits across emerging markets.",
+      "tag": "Fiscal Deficit",
+      "headline": "EY Projects FY27 Fiscal Deficit Target of 4.3% Achievable, Falling to 4% in FY28",
+      "summary": "An EY Economy Watch report indicates India is likely to comfortably adhere to its 4.3% fiscal deficit target for the current financial year. Backed by nominal GDP growth projected close to 12.5%, the deficit is expected to consolidate further to 4% of GDP in FY28.",
+      "takeaway": "Sustained fiscal consolidation paired with robust tax buoyancy enhances India's sovereign credit rating optics and sovereign bond yields.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "Clean Energy",
+      "headline": "India's Renewable Energy Capacity Addition Hits Record 52 GW in 2026",
+      "summary": "India added a record 51.69 GW of renewable energy capacity in 2026, marking a 17% increase year-on-year. Solar dominated the expansion, accounting for 44.73 GW, while wind contributed 5.26 GW.",
+      "takeaway": "The aggressive capacity scaling reinforces India's decarbonisation trajectory and attracts substantial domestic and international green infrastructure capital.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "RBI Fiscal Insights",
+      "headline": "Higher Nominal GDP Growth May Provide Centre and States Additional Fiscal Room",
+      "summary": "A recent Reserve Bank of India staff paper notes that higher-than-budgeted nominal GDP growth could bolster tax collections through H2FY27. However, external headwinds such as West Asian geopolitical conflicts and El Niño continue to pose structural fiscal risks.",
+      "takeaway": "Enhanced revenue buffers grant state and central authorities flexibility to maintain public capital expenditure without compromising deficit guardrails.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
+    },
+    {
+      "category": "aerospace",
+      "priority": true,
+      "tag": "Defense & Air Defense",
+      "headline": "Finland Identifies Downed Object as Probable Russian Cruise Missile Amid Border Incursions",
+      "summary": "Finnish authorities confirmed that an aerial object downed within their territory was likely a Russian cruise missile. This security breach coincides with escalated missile barrages targeting Kyiv following the conclusion of the Christmas ceasefire.",
+      "takeaway": "Heightened airspace violations across NATO's eastern flank reinforce European rearmament momentum and defense electronics spending.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/b86bd5f9-5c82-4830-8ddb-cb3d2fc12723"
+      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense M&A Regulation",
-      "headline": "Italy increases Golden Power veto usage by 71% in 2026 to safeguard domestic defense firms",
-      "summary": "The Italian government aggressively ramped up its strategic regulatory oversight, increasing the deployment of its 'Golden Power' authority by 71% over local defense and aerospace firms. The move aims to maintain strict state visibility and control over domestic contractors targeted for foreign M&A.",
-      "takeaway": "Cross-border aerospace consolidation in Europe faces heightened bureaucratic friction as sovereign states prioritize domestic industrial security.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/24/italy-flexes-regulatory-muscles-in-bid-to-keep-tabs-on-local-defense-firms-eyed-for-ma/"
-    },
-    {
-      "category": "equities",
-      "priority": true,
-      "tag": "Infrastructure Order Book",
-      "headline": "Bondada Engineering shares surge 17% following record ₹5,600 crore BharatNet project win",
-      "summary": "Bondada Engineering equity prices jumped nearly 17 percent after securing a massive ₹5,600.99-crore BharatNet digital connectivity contract in Gujarat. This represents the company's largest-ever order win, transforming its medium-term revenue visibility.",
-      "takeaway": "Robust execution timelines on large-scale telecom infrastructure projects will drive re-rating potential among specialized Indian engineering firms.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/bondada-engineering-shares-jump-17-on-5-601-crore-bharatnet-project-win-126122400585_1.html"
-    },
-    {
-      "category": "general",
-      "priority": true,
-      "tag": "Space Station Operations",
-      "headline": "Christmas Eve spacewalk on ISS hampered by stubborn connector on failing coolant pump",
-      "summary": "Two astronauts executed an urgent spacewalk outside the International Space Station to address a failing coolant pump system. However, the mission was disrupted when they were unable to disconnect a finicky connector on one of four critical ammonia lines.",
-      "takeaway": "Aging orbital infrastructure continues to demand high-risk maintenance interventions, testing the operational endurance of station crews.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Exchange Holidays",
-      "headline": "Trading suspended across NSE and BSE on December 25 for Christmas holiday",
-      "summary": "Equities, derivatives, and SLB segments across the Bombay Stock Exchange and the National Stock Exchange remained closed for the entire day. Normal trading operations will resume following the weekend break.",
-      "takeaway": "Market volumes will likely remain subdued through the holiday-truncated week as institutional participants close their books for calendar year 2026.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/stock-market-holiday-are-nse-bse-closed-on-december-25-for-christmas-126122400596_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Banking Sector Valuation",
-      "headline": "Yes Bank shares rally nearly 7% as SMFG signals openness to raising 25% stake",
-      "summary": "Yes Bank outperformed broader market indices after Japan's Sumitomo Mitsui Financial Group indicated its willingness to scale up its existing 25 percent equity holding. The positive sentiment helped offset headwinds from a weak broader market session.",
-      "takeaway": "Increased foreign strategic interest provides a strong valuation floor for turnaround private lenders navigating balance sheet normalization.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/yes-bank-shares-jump-7-as-smfg-keeps-door-open-to-higher-stake-126122401174_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Primary Market Debut",
-      "headline": "Carlsberg India lists at 19.8% premium, closing up 18.5% on market debut",
-      "summary": "Carlsberg India shares debuted strongly at Rs 509 against an IPO issue price of Rs 425 before closing at Rs 503.80. HDFC Securities subsequently initiated coverage on the counter with a 'Buy' recommendation.",
-      "takeaway": "Strong primary market absorption indicates sustained investor appetite for established consumer beverage brands despite broader valuation corrections.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/carlsberg-india-shares-debut-at-19-8-premium-close-18-5-higher-126122400982_1.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Regulatory Governance",
-      "headline": "SEBI proposes automated trading restrictions across all UPSI events by April 2027",
-      "summary": "The Securities and Exchange Board of India proposed expanding automated trading window closures beyond quarterly results to cover all unpublished price-sensitive information. The phased compliance framework targets rollout across listed entities from April 2027.",
-      "takeaway": "Tighter compliance mechanisms will significantly curb insider trading risks but elevate administrative oversight for corporate secretarial teams.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/sebi-proposes-tighter-curbs-on-insider-trading-across-all-upsi-events-126122401049_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Cross-Border Capital",
-      "headline": "Outward remittances under LRS climb 6% to $18.2 billion in April-October FY27",
-      "summary": "Overseas remittances under the Liberalised Remittance Scheme rose 6.23% to $18.23 billion during the first seven months of FY27. This expansion was heavily driven by a 71.29% surge in direct investments toward foreign equities and debt instruments.",
-      "takeaway": "Indian wealth holders are accelerating international portfolio diversification despite tighter domestic liquidity conditions.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/outward-remittances-under-lrs-rise-6-in-apr-oct-fy27-to-18-2-bn-126122401412_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Inflationary Momentum",
-      "headline": "RBI bulletin warns that domestic inflation pressures are becoming entrenched and broad-based",
-      "summary": "Reserve Bank of India officials noted that high-frequency indicators reflect steady economic momentum in Q3 FY27 alongside persistent food price pressures. With inflation hovering above the upper tolerance threshold, policy execution faces challenging global constraints.",
-      "takeaway": "The Monetary Policy Committee is expected to maintain a cautious stance, keeping terminal repo rate cut expectations anchored further out.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/inflationary-pressures-becoming-entrenched-and-broad-based-rbi-bulletin-126122401264_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "FDI Realignment",
-      "headline": "India records net FDI inflows recovery to $42 million in October on reduced capital repatriation",
-      "summary": "A contraction in gross foreign direct investment inflows was successfully offset by substantially lower repatriation and disinvestment figures in October. This dynamic reversed the net outflow trajectory recorded during the corresponding period last year.",
-      "takeaway": "Stabilizing foreign direct investment metrics signal improving investor retention amidst volatile global macroeconomic liquidity conditions.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-s-net-fdi-inflows-recover-to-42-mn-in-october-on-lower-outflows-126122401237_1.html"
+      "tag": "Defense Industrial Complex",
+      "headline": "Saab Positions Gripen Fighter as European Defense Champion Amid Rearmament Wave",
+      "summary": "Swedish defense major Saab is capitalizing on Europe's massive rearmament wave, driven by the operational success and technological maturity of the Gripen fighter jet. The platform has positioned Sweden as a key defense exporter as NATO allies look to field next-generation combat aircraft.",
+      "takeaway": "European defense primes are experiencing multi-decade order book expansions as nations overhaul air combat capabilities.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Military Airlift Logistics",
-      "headline": "Pentagon authorizes expanded military transport flights to support ICE deportation operations",
-      "summary": "Defense Secretary Pete Hegseth approved an Immigration and Customs Enforcement request for hundreds of additional flight hours. Military transport assets will execute deportation logistics between the United States and handling hubs in Honduras.",
-      "takeaway": "Intensified domestic immigration enforcement will maintain high utilization rates for heavy military transport fleet logistics and flight crews.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/pentagon/2026/12/24/hegseth-authorizes-more-military-flights-for-ice-deportations/"
+      "tag": "Commercial Space",
+      "headline": "Amazon Falls Further Behind Starlink in Global Satellite Internet Race",
+      "summary": "Cloud giant Amazon continues to lag behind SpaceX's Starlink in the LEO satellite internet race, remaining heavily tethered to the launch vehicle fortunes of Jeff Bezos’s Blue Origin. Delays in heavy-lift rocket cadences have constricted deployment velocity.",
+      "takeaway": "Launch vehicle supply chain bottlenecks remain the single biggest differentiator in capturing enterprise and consumer satellite broadband market share.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "MotoGP Regulations",
-      "headline": "MotoGP teams reach unanimous consensus on implementing a structured rider transfer window",
-      "summary": "MotoGP sporting director Carlos Ezpeleta confirmed that all grid teams have agreed to establish a formal rider transfer window. The regulatory update comes after extreme early-season contracting cycles that saw premier riders secure seats months prior to racing action.",
-      "takeaway": "Standardizing rider market timelines will inject structural predictability into team contract negotiations and driver value assessments.",
+      "tag": "F1 Technical Regulations",
+      "headline": "FIA Reflects on Complex 2026 F1 Technical Regulations Following Driver Pushback",
+      "summary": "FIA officials have acknowledged that Formula 1's all-new 2026 technical regulations proved \"far more complex than we would like it to be.\" The revolutionary power unit and aerodynamic rules sharply divided the grid at season onset, sparking extensive developmental adaptation.",
+      "takeaway": "Teams face intense engineering overhead and simulation costs as they optimize the intricate hybrid power units under the current ruleset.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/all-motogp-teams-agree-on-introducing-a-transfer-window-carlos-ezpeleta/10884768/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+    },
+    {
+      "category": "motorsport",
+      "priority": false,
+      "tag": "MotoGP Engineering",
+      "headline": "Fabio Quartararo Prepares for Honda Switch as MotoGP Enters 850cc Era",
+      "summary": "As Fabio Quartararo concludes his tenure with Yamaha, paddock analysts anticipate a strong resurgence as he transitions to Honda for MotoGP’s upcoming 850cc engine era. Years spent developing an uncompetitive machine have cemented his technical feedback reputation.",
+      "takeaway": "Engine manufacturer shifts ahead of the 850cc regulatory transition will heavily shuffle rider market dynamics and competitive pecking orders.",
+      "source": "Autosport",
+      "url": "https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Digital Infrastructure Risk",
-      "headline": "Canadian citizens ramp up physical cash hoarding following systemic cyberattack warnings",
-      "summary": "Citizens across Canada rushed to withdraw physical cash after Ottawa issued advisories urging residents to keep hard currency reserves. The precaution follows warnings that advanced cyberattack campaigns could trigger widespread online banking outages.",
-      "takeaway": "Over-reliance on digital financial architecture leaves developed economies vulnerable to rapid liquidity panics during geopolitical cyber incidents.",
+      "tag": "Global Geopolitics",
+      "headline": "China Warns of Global Economic Chaos Over US Semiconductor Legislation",
+      "summary": "Beijing has issued strict warnings regarding potential global economic disruption stemming from aggressive US chip laws. President Trump has similarly acknowledged that the legislation risks triggering a large-scale trade war.",
+      "takeaway": "Escalating semiconductor protectionism threatens to fracture global supply chains and heighten volatility across technology equities.",
       "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo"
+      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Infrastructure & Transport",
+      "headline": "Severe Snowfall and Avalanches Disrupt Transport and Infrastructure in Jammu & Kashmir",
+      "summary": "Adverse weather conditions have forced the suspension of Gulmarg Gondola services for a second consecutive day, alongside the cancellation of 40 flights at Srinagar airport. Meanwhile, tragic avalanches in Bandipora have caused structural damage and casualties.",
+      "takeaway": "Severe winter weather disruptions exact heavy tolls on regional tourism revenues, civil aviation schedules, and local logistics networks.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece"
     }
   ],
   "indices": {
@@ -202,8 +192,8 @@
       },
       {
         "name": "NIKKEI 225",
-        "value": "60,280.10",
-        "change": "-0.55%",
+        "value": "60,245.04",
+        "change": "-0.61%",
         "up": false
       }
     ],
