@@ -1,147 +1,137 @@
 {
-  "generated_ist": "26 Dec 2026 · 11:55 AM IST",
-  "atis_code": "INFO FOXTROT",
+  "generated_ist": "27 Dec 2026 · 11:46 AM IST",
+  "atis_code": "INFO GOLF",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "IPO Pipeline",
-      "headline": "Carlyle-Backed Quest Global Files Draft Papers for ₹10,766 Crore Listing",
-      "summary": "Carlyle-backed Quest Global has filed draft papers for a massive ₹10,766 crore initial public offering, comprising a fresh issue and an offer for sale by founders and existing investors. This represents one of the largest engineering service provider listings on Indian exchanges.",
-      "takeaway": "The massive issue underscores robust private equity exit appetite and deepens institutional tech exposure on Dalal Street.",
+      "tag": "NSE Flows",
+      "headline": "Dalal Street Enters Final Trading Week of 2026 Amid Persistent Foreign Outflows and Nifty Support Tests",
+      "summary": "Indian equities enter the final week of 2026 following a 448-point weekly loss on the Nifty as overhead resistance near record highs constrained upside momentum. Analysts mark key index support at the 25,000 level, with the India VIX easing 5.45% down to 12.66 despite prevailing market weakness.",
+      "takeaway": "Persistent foreign fund outflows and crude oil price trends will dictate near-term sentiment, creating critical defensive allocation opportunities as institutional investors reposition for 2027.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/ipo/carlyle-backed-quest-global-files-draft-papers-for-10-7k-crore-listing-126122500815_1.html"
+      "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "FPI Flows",
-      "headline": "Primary Market Inflows Cushion India's Net ₹2 Trillion FPI Equity Sell-Off",
-      "summary": "While Foreign Portfolio Investors dumped a net ₹2 trillion worth of shares on Indian stock exchanges through December 24, they injected ₹93,882 crore through the primary market and other routes. This near ₹94,000-crore cushion significantly mitigated broader index downside.",
-      "takeaway": "Robust domestic primary market absorption capacity continues to insulate Indian equities from aggressive foreign capital outflows.",
+      "tag": "Largecap Multibaggers",
+      "headline": "Select Large-Cap Stocks Deliver Up to 286% Returns in 2026 Despite Broad Market Correction",
+      "summary": "While the Sensex and Nifty remain down over 3% for 2026, seven large-cap counters with market capitalisations above Rs 50,000 crore have doubled investor wealth. Standout performers like Laurus Labs, Ather Energy, and Welspun Corp achieved gains reaching up to 286% amid sector-specific strength.",
+      "takeaway": "Discretionary accumulation in resilient large-caps highlights structural outperformance in targeted industrial and pharmaceutical segments despite macro headwinds.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Midcap Pharma",
+      "headline": "JM Financial Issues Buy Rating on Specialty Chemical Stock Archean Chemical With Rs 700 Target",
+      "summary": "Archean Chemical shares have rallied nearly 32% over the past month, driven by expected recovery in bromine production and derivative growth. Brokerage JM Financial forecasts this operational momentum to scale EBITDA 2.7 times from FY26 to FY29.",
+      "takeaway": "Strong volume expansion in industrial salt and specialized derivatives underpins robust medium-term cash flow visibility for specialty chemical players.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/foreign-investors-fpi-stock-exchanges-equity-primary-market-ipo-11798179539536.html"
+      "url": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "PSU Dividends",
-      "headline": "Upcoming PSU Dividend Record Dates Feature Indian Oil, IRCON, RVNL and IRCTC",
-      "summary": "Major state-run enterprises including Indian Oil, IRCON, and RVNL have announced interim dividends with record dates slated for December 30 and 31. Meanwhile, IRCTC's board will evaluate its FY27 dividend on December 28 with a January 1 record date.",
-      "takeaway": "High-yield PSU cash distributions provide strong downside support and income visibility for retail and institutional portfolios heading into year-end.",
+      "tag": "NBFC Credit",
+      "headline": "Motilal Oswal Reaffirms Buy on Northern Arc Capital With Rs 315 Target Price",
+      "summary": "Northern Arc Capital shares closed 3.56% higher at Rs 238.40, overcoming a 21% three-month correction supported by promoter Ashish Dhawan's 2.08% stake. Motilal Oswal projects sustained profitable growth across consumer and MSME lending portfolios.",
+      "takeaway": "Dip-buying opportunities in well-capitalized NBFCs offer attractive risk-reward setups ahead of credit expansion cycles in early 2027.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/upcoming-psu-dividend-record-dates-next-week-dec-28-jan-1-indian-oil-ircon-rvnl-and-irctc-amount-stock-returns-11798213348877.html"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "Market Infrastructure",
-      "headline": "CDSL and NSDL Roll Out Unified Account Statement Integrating Bank Deposits",
-      "summary": "Depositories CDSL and NSDL have expanded consolidated account statements to include eligible bank fixed deposits alongside demat and mutual fund holdings. Implementation remains subject to explicit investor consent and individual bank participation.",
-      "takeaway": "This regulatory integration creates a comprehensive wealth dashboard, streamlining asset tracking for retail investors across capital and banking markets.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/cdsl-nsdl-unified-account-statement-bank-fixed-deposits-investments-126122500273_1.html"
+      "url": "https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Fiscal Deficit",
-      "headline": "EY Projects FY27 Fiscal Deficit Target of 4.3% Achievable, Falling to 4% in FY28",
-      "summary": "An EY Economy Watch report indicates India is likely to comfortably adhere to its 4.3% fiscal deficit target for the current financial year. Backed by nominal GDP growth projected close to 12.5%, the deficit is expected to consolidate further to 4% of GDP in FY28.",
-      "takeaway": "Sustained fiscal consolidation paired with robust tax buoyancy enhances India's sovereign credit rating optics and sovereign bond yields.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/fy27-fiscal-deficit-target-of-4-3-achievable-may-fall-to-4-in-fy28-ey-126122500385_1.html"
+      "tag": "RBI Reserves",
+      "headline": "India Forex Reserves Contract by $1.17 Billion to $700.87 Billion Led by Gold Asset Reductions",
+      "summary": "India's foreign exchange reserves declined to $700.87 billion as a $2.1 billion contraction in gold holdings outweighed marginal gains in underlying foreign currency assets. The adjustment mirrors shifting global bullion valuations and central bank rebalancing strategies.",
+      "takeaway": "Subdued reserve levels heighten vulnerability to imported inflation vectors as crude procurement and maritime trade routes face persistent geopolitical friction.",
+      "source": "Mint",
+      "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Clean Energy",
-      "headline": "India's Renewable Energy Capacity Addition Hits Record 52 GW in 2026",
-      "summary": "India added a record 51.69 GW of renewable energy capacity in 2026, marking a 17% increase year-on-year. Solar dominated the expansion, accounting for 44.73 GW, while wind contributed 5.26 GW.",
-      "takeaway": "The aggressive capacity scaling reinforces India's decarbonisation trajectory and attracts substantial domestic and international green infrastructure capital.",
+      "tag": "Energy Security",
+      "headline": "India Oil Sector Eyes Strategic Crude Diversification and Reserve Expansion for 2027",
+      "summary": "Energy analysts project India's oil and gas sector will prioritize supply chain diversification, refining capacity enhancement, and strategic petroleum reserves in 2027. The shift is designed to insulate domestic industrial consumers from ongoing disruptions across critical maritime chokepoints.",
+      "takeaway": "Enhanced logistical resilience and multi-origin procurement agreements will stabilize input costs for downstream refining and petrochemical conglomerates.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/india-s-re-capacity-addition-hits-52-gw-in-2026-solar-accounts-for-45-gw-126122500542_1.html"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "RBI Fiscal Insights",
-      "headline": "Higher Nominal GDP Growth May Provide Centre and States Additional Fiscal Room",
-      "summary": "A recent Reserve Bank of India staff paper notes that higher-than-budgeted nominal GDP growth could bolster tax collections through H2FY27. However, external headwinds such as West Asian geopolitical conflicts and El Niño continue to pose structural fiscal risks.",
-      "takeaway": "Enhanced revenue buffers grant state and central authorities flexibility to maintain public capital expenditure without compromising deficit guardrails.",
-      "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/higher-nominal-gdp-growth-may-give-centre-states-fiscal-room-rbi-paper-126122500572_1.html"
+      "url": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense & Air Defense",
-      "headline": "Finland Identifies Downed Object as Probable Russian Cruise Missile Amid Border Incursions",
-      "summary": "Finnish authorities confirmed that an aerial object downed within their territory was likely a Russian cruise missile. This security breach coincides with escalated missile barrages targeting Kyiv following the conclusion of the Christmas ceasefire.",
-      "takeaway": "Heightened airspace violations across NATO's eastern flank reinforce European rearmament momentum and defense electronics spending.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/3e8bd92e-b0ad-4744-8a82-c7a07e742dc6"
-    },
-    {
-      "category": "aerospace",
-      "priority": true,
-      "tag": "Defense Industrial Complex",
-      "headline": "Saab Positions Gripen Fighter as European Defense Champion Amid Rearmament Wave",
-      "summary": "Swedish defense major Saab is capitalizing on Europe's massive rearmament wave, driven by the operational success and technological maturity of the Gripen fighter jet. The platform has positioned Sweden as a key defense exporter as NATO allies look to field next-generation combat aircraft.",
-      "takeaway": "European defense primes are experiencing multi-decade order book expansions as nations overhaul air combat capabilities.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/ea3b5169-6bbb-448d-a143-76088743c921"
+      "tag": "Defense PSU",
+      "headline": "Indian Defense Equities Record Up to 400% Gains in 2026 on Surging Domestic Indigenization and Exports",
+      "summary": "Domestic defense counters delivered stellar returns of up to 400% through 2026, catalyzed by aggressive government procurement policies and rising international export orders. Increased manufacturing output across public sector undertakings and private contractors drove valuation multiples higher.",
+      "takeaway": "Structural order-book visibility reinforces defense manufacturing as a foundational pillar for domestic capital goods capital allocation.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-200-returns-in-2026/slideshow/137057726.cms"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Commercial Space",
-      "headline": "Amazon Falls Further Behind Starlink in Global Satellite Internet Race",
-      "summary": "Cloud giant Amazon continues to lag behind SpaceX's Starlink in the LEO satellite internet race, remaining heavily tethered to the launch vehicle fortunes of Jeff Bezos’s Blue Origin. Delays in heavy-lift rocket cadences have constricted deployment velocity.",
-      "takeaway": "Launch vehicle supply chain bottlenecks remain the single biggest differentiator in capturing enterprise and consumer satellite broadband market share.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/0a46674e-284c-41e4-8e62-940ac12d5900"
+      "tag": "Commercial MRO",
+      "headline": "Ethiopian Airlines Takes Over Operational Management of Rebranded AirMozambique to Drive Network Efficiency",
+      "summary": "African flag-carrier AirMozambique, formerly known as LAM, has signed an operational management pact with Ethiopian Airlines in Maputo. The partnership aims to modernize scheduling efficiency, improve aircraft turnaround, and expand regional connectivity.",
+      "takeaway": "Pan-African airline consolidation under proven operators elevates regional MRO standards and passenger throughput across emerging aviation corridors.",
+      "source": "FlightGlobal",
+      "url": "https://www.flightglobal.com/airlines/2026/12/ethiopian-airlines-to-take-over-management-of-newly-rebranded-airmozambique/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Naval Defense",
+      "headline": "US Navy Expeditionary Mobile Base USS Hershel 'Woody' Williams Spotted Near Cuba Amid Heightened Tensions",
+      "summary": "Cruise passengers observed the US Navy expeditionary mobile base USS Hershel 'Woody' Williams patrolling off the coast of Cuba over the Christmas holiday. The deployment occurs amid rising regional security anxieties and naval posturing in the Caribbean basin.",
+      "takeaway": "Forward-deployed amphibious staging assets provide rapid-response logistical support for expeditionary strike groups in contested maritime zones.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Technical Regulations",
-      "headline": "FIA Reflects on Complex 2026 F1 Technical Regulations Following Driver Pushback",
-      "summary": "FIA officials have acknowledged that Formula 1's all-new 2026 technical regulations proved \"far more complex than we would like it to be.\" The revolutionary power unit and aerodynamic rules sharply divided the grid at season onset, sparking extensive developmental adaptation.",
-      "takeaway": "Teams face intense engineering overhead and simulation costs as they optimize the intricate hybrid power units under the current ruleset.",
+      "tag": "F1 Aero",
+      "headline": "Cadillac F1 Campaign Hampered by Persistent Infrastructure Constraints and Complex Brake System Deficits",
+      "summary": "Cadillac's debut 2026 Formula 1 season was severely compromised by recurring brake reliability issues stemming from foundational infrastructure limitations. Sergio Perez's team faced prolonged component resolution times due to a lack of institutional depth and workshop redundancy compared to established constructor rivals.",
+      "takeaway": "Advanced motorsport engineering demands massive upfront capital expenditure in simulation and metallurgical validation facilities before competitive parity can be achieved.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/fia-reflects-on-f1s-2026-rules-far-more-complex-than-we-would-like-it-to-be/10884893/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "MotoGP Engineering",
-      "headline": "Fabio Quartararo Prepares for Honda Switch as MotoGP Enters 850cc Era",
-      "summary": "As Fabio Quartararo concludes his tenure with Yamaha, paddock analysts anticipate a strong resurgence as he transitions to Honda for MotoGP’s upcoming 850cc engine era. Years spent developing an uncompetitive machine have cemented his technical feedback reputation.",
-      "takeaway": "Engine manufacturer shifts ahead of the 850cc regulatory transition will heavily shuffle rider market dynamics and competitive pecking orders.",
+      "tag": "Power Unit Engineering",
+      "headline": "Honda Attributes Aston Martin Partnership Struggles to 50% Retirement Rate in F1 2026 Campaign",
+      "summary": "Honda detailed the root causes behind its difficult maiden technical partnership with Aston Martin, which yielded 23 retirements and a 50% mechanical failure rate across the 2026 season. The Silverstone-based outfit finished ahead of only Cadillac in the constructors' standings under the latest power unit regulations.",
+      "takeaway": "Integration bottlenecks under hyper-complex hybrid powertrain regulations continue to punish new manufacturer-team alliances during regulatory reset years.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/the-story-of-fabio-quartararos-rapid-rise-and-eventual-split-with-yamaha/10884896/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
-      "priority": false,
-      "tag": "Global Geopolitics",
-      "headline": "China Warns of Global Economic Chaos Over US Semiconductor Legislation",
-      "summary": "Beijing has issued strict warnings regarding potential global economic disruption stemming from aggressive US chip laws. President Trump has similarly acknowledged that the legislation risks triggering a large-scale trade war.",
-      "takeaway": "Escalating semiconductor protectionism threatens to fracture global supply chains and heighten volatility across technology equities.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss"
-    },
-    {
-      "category": "general",
-      "priority": false,
-      "tag": "Infrastructure & Transport",
-      "headline": "Severe Snowfall and Avalanches Disrupt Transport and Infrastructure in Jammu & Kashmir",
-      "summary": "Adverse weather conditions have forced the suspension of Gulmarg Gondola services for a second consecutive day, alongside the cancellation of 40 flights at Srinagar airport. Meanwhile, tragic avalanches in Bandipora have caused structural damage and casualties.",
-      "takeaway": "Severe winter weather disruptions exact heavy tolls on regional tourism revenues, civil aviation schedules, and local logistics networks.",
+      "priority": true,
+      "tag": "Mining Safety",
+      "headline": "Parliamentary Panel Highlights Severe Directorate General of Mines Safety Staff Shortage Following Bengal Blast",
+      "summary": "Following the tragic Chinakuri mine explosion in West Bengal which claimed 42 lives, a parliamentary committee issued warnings regarding acute staff shortages within the Directorate General of Mines Safety (DGMS). Rescue operations have entered their 14th day with 20 miners still feared trapped beneath debris.",
+      "takeaway": "Regulatory understaffing in hazardous industrial sectors severely compromises safety audits, elevating catastrophe risks and operational liabilities for mining majors.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/gondola-services-in-gulmarg-suspended-for-second-day-amid-snowfall/article71858493.ece"
+      "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Infra Disruptions",
+      "headline": "Srinagar Records Highest Single-Day Snowfall in Over a Decade, Crippling Power Grids and Airport Operations",
+      "summary": "Srinagar received nearly 30 cm of snow in a single day, marking its heaviest winter precipitation in over ten years. The extreme weather snapped power distribution lines, uprooted trees, and forced the cancellation of all flight operations at Srinagar airport until midday.",
+      "takeaway": "Severe meteorological anomalies present immediate logistics bottlenecks for regional transit networks and strain emergency municipal utility responses.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece"
     }
   ],
   "indices": {
@@ -154,8 +144,8 @@
       },
       {
         "name": "BSE SENSEX",
-        "value": "82,141.19",
-        "change": "-0.99%",
+        "value": "82,179.20",
+        "change": "-0.95%",
         "up": false
       },
       {
