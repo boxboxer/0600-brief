@@ -1,216 +1,206 @@
 {
-  "generated_ist": "27 Dec 2026 · 11:46 AM IST",
-  "atis_code": "INFO GOLF",
+  "generated_ist": "29 Dec 2026 · 06:00 AM IST",
+  "atis_code": "INFO BRAVO",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "Dalal Street Enters Final Trading Week of 2026 Amid Persistent Foreign Outflows and Nifty Support Tests",
-      "summary": "Indian equities enter the final week of 2026 following a 448-point weekly loss on the Nifty as overhead resistance near record highs constrained upside momentum. Analysts mark key index support at the 25,000 level, with the India VIX easing 5.45% down to 12.66 despite prevailing market weakness.",
-      "takeaway": "Persistent foreign fund outflows and crude oil price trends will dictate near-term sentiment, creating critical defensive allocation opportunities as institutional investors reposition for 2027.",
+      "tag": "Defense Orders",
+      "headline": "Premier Explosives rallies 13% on securing defence orders worth ₹375 crore",
+      "summary": "Premier Explosives saw heavy trading volume with 7.79 million equity shares changing hands on the NSE and BSE after bagging fresh orders worth ₹374.84 crore from the Ministry of Defence. The multibagger stock has rallied over 1,150% in the past five years amid surging domestic defense indigenization.",
+      "takeaway": "Robust order-book inflows reinforce the growth trajectory of specialized propellant manufacturers within the Indian defense sector.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/markets/news/oil-prices-foreign-investors-trading-activity-may-drive-markets-this-week-126122700170_1.html"
+      "url": "https://www.business-standard.com/markets/news/premier-explosives-rallies-13-on-securing-defence-orders-worth-375-crore-126122900217_1.html"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "Largecap Multibaggers",
-      "headline": "Select Large-Cap Stocks Deliver Up to 286% Returns in 2026 Despite Broad Market Correction",
-      "summary": "While the Sensex and Nifty remain down over 3% for 2026, seven large-cap counters with market capitalisations above Rs 50,000 crore have doubled investor wealth. Standout performers like Laurus Labs, Ather Energy, and Welspun Corp achieved gains reaching up to 286% amid sector-specific strength.",
-      "takeaway": "Discretionary accumulation in resilient large-caps highlights structural outperformance in targeted industrial and pharmaceutical segments despite macro headwinds.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/multibaggers-of-2026-7-largecap-stocks-rally-up-to-286-in-1-year-despite-overall-market-weakness/slideshow/137074829.cms"
+      "tag": "F&O Inclusion",
+      "headline": "Ola Electric shares soar 7% as NSE announces inclusion in F&O segment",
+      "summary": "Ola Electric shares gained nearly 7 per cent following the NSE announcement to introduce futures and options contracts on the stock starting January 27, 2027. Despite the derivative entry providing improved hedging mechanisms, analysts note the broader technical trend remains subdued.",
+      "takeaway": "Derivative inclusion typically enhances institutional participation and liquidity, though retail volatility may persist near term.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/ola-electric-shares-jump-nearly-7-as-nse-entry-into-f-o-segment-126122900142_1.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Midcap Pharma",
-      "headline": "JM Financial Issues Buy Rating on Specialty Chemical Stock Archean Chemical With Rs 700 Target",
-      "summary": "Archean Chemical shares have rallied nearly 32% over the past month, driven by expected recovery in bromine production and derivative growth. Brokerage JM Financial forecasts this operational momentum to scale EBITDA 2.7 times from FY26 to FY29.",
-      "takeaway": "Strong volume expansion in industrial salt and specialized derivatives underpins robust medium-term cash flow visibility for specialty chemical players.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/32-rally-in-one-month-jm-financial-sees-up-to-22-upside-in-specialty-chemical-stock-check-returns-target-price-11798290756489.html"
+      "tag": "Pharma Rally",
+      "headline": "Divi's Labs zooms 51% from October low; hits new high in tepid market",
+      "summary": "Divi's Laboratories share price hit a record high of ₹13,285, gaining 2.5% on the BSE and delivering a 101% return over six months. The rally is heavily supported by CDMO sector optimism, peptide expansion, and robust demand for complex medicines such as GLP-1 drugs.",
+      "takeaway": "Specialized complex API and CDMO players continue to command premium valuations amidst broader market consolidation.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/divi-s-labs-zooms-51-from-october-low-hits-new-high-in-tepid-market-126122900292_1.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "NBFC Credit",
-      "headline": "Motilal Oswal Reaffirms Buy on Northern Arc Capital With Rs 315 Target Price",
-      "summary": "Northern Arc Capital shares closed 3.56% higher at Rs 238.40, overcoming a 21% three-month correction supported by promoter Ashish Dhawan's 2.08% stake. Motilal Oswal projects sustained profitable growth across consumer and MSME lending portfolios.",
-      "takeaway": "Dip-buying opportunities in well-capitalized NBFCs offer attractive risk-reward setups ahead of credit expansion cycles in early 2027.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/ashish-dhawan-portfolio-stock-down-21-in-3-months-but-motilal-oswal-sees-37-returns-ahead-do-you-own-target-price-11798285562756.html"
+      "tag": "Sector Upgrades",
+      "headline": "Emkay upgrades IndiGo to Buy, raises December 2027 target price by 30%",
+      "summary": "Emkay upgraded InterGlobe Aviation to a Buy rating while lifting its target price by 30%. The brokerage cited elevated airfares, persistent capacity constraints across the aviation industry, and a shrinking competitive landscape as drivers.",
+      "takeaway": "Tight domestic capacity continues to secure pricing power for dominant carriers, driving strong medium-term earnings visibility.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/markets/news/emkay-upgrades-indigo-to-buy-raises-december-2027-target-price-by-30-126122900296_1.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "RBI Reserves",
-      "headline": "India Forex Reserves Contract by $1.17 Billion to $700.87 Billion Led by Gold Asset Reductions",
-      "summary": "India's foreign exchange reserves declined to $700.87 billion as a $2.1 billion contraction in gold holdings outweighed marginal gains in underlying foreign currency assets. The adjustment mirrors shifting global bullion valuations and central bank rebalancing strategies.",
-      "takeaway": "Subdued reserve levels heighten vulnerability to imported inflation vectors as crude procurement and maritime trade routes face persistent geopolitical friction.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/commodities/indias-forex-reserves-fall-by-1-17-billion-why-gold-holdings-dragged-down-the-rbis-kitty-11798301626467.html"
+      "tag": "Industrial Output",
+      "headline": "IIP growth falls to 13-month low of 2.8% in November as manufacturing slows",
+      "summary": "India's industrial output growth plunged to 2.8 per cent in November from 14.2 per cent in October. The sharp deceleration was driven by slowing manufacturing, subdued electricity growth, and an outright contraction in the mining sector.",
+      "takeaway": "Cooling industrial momentum points to a near-term domestic manufacturing soft patch, influencing upcoming RBI liquidity assessments.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/india-s-industrial-output-grows-2-8-in-november-shows-govt-data-126122800710_1.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Energy Security",
-      "headline": "India Oil Sector Eyes Strategic Crude Diversification and Reserve Expansion for 2027",
-      "summary": "Energy analysts project India's oil and gas sector will prioritize supply chain diversification, refining capacity enhancement, and strategic petroleum reserves in 2027. The shift is designed to insulate domestic industrial consumers from ongoing disruptions across critical maritime chokepoints.",
-      "takeaway": "Enhanced logistical resilience and multi-origin procurement agreements will stabilize input costs for downstream refining and petrochemical conglomerates.",
+      "tag": "Inflation Outlook",
+      "headline": "Inflation outlook: Food prices, weak winter sowing cloud 2027 outlook",
+      "summary": "India's inflation trajectory is expected to remain elevated through the first half of 2027. Persistently rising food prices, slower winter crop sowing, adverse weather conditions, and West Asian geopolitical risks threaten ongoing budget pressures.",
+      "takeaway": "Persistent food inflation risks complicating monetary policy easing cycles for the central bank well into the next fiscal year.",
       "source": "Business Standard",
-      "url": "https://www.business-standard.com/economy/news/from-crisis-management-to-energy-security-india-s-oil-sector-outlook-2027-126122700176_1.html"
+      "url": "https://www.business-standard.com/economy/news/inflation-outlook-food-prices-weak-winter-sowing-cloud-2027-outlook-126122900174_1.html"
+    },
+    {
+      "category": "macro",
+      "priority": false,
+      "tag": "FPI Flows",
+      "headline": "FPI outflows don't indicate weakness in Indian market: MoS Finance",
+      "summary": "Minister of State for Finance Pankaj Chaudhary stated in the Lok Sabha that foreign portfolio investor outflows do not reflect a lack of global confidence in Indian equities. FPI flows remain dynamic and heavily dependent on shifting global geopolitical tensions and external uncertainties.",
+      "takeaway": "Cross-border capital allocation continues to recalibrate based on global risk-on/risk-off dynamics rather than domestic structural flaws.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/fpi-outflows-don-t-indicate-weakness-in-indian-market-mos-finance-126122800975_1.html"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense PSU",
-      "headline": "Indian Defense Equities Record Up to 400% Gains in 2026 on Surging Domestic Indigenization and Exports",
-      "summary": "Domestic defense counters delivered stellar returns of up to 400% through 2026, catalyzed by aggressive government procurement policies and rising international export orders. Increased manufacturing output across public sector undertakings and private contractors drove valuation multiples higher.",
-      "takeaway": "Structural order-book visibility reinforces defense manufacturing as a foundational pillar for domestic capital goods capital allocation.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/d-streets-defence-darlings-these-8-stocks-rally-up-to-200-returns-in-2026/slideshow/137057726.cms"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Commercial MRO",
-      "headline": "Ethiopian Airlines Takes Over Operational Management of Rebranded AirMozambique to Drive Network Efficiency",
-      "summary": "African flag-carrier AirMozambique, formerly known as LAM, has signed an operational management pact with Ethiopian Airlines in Maputo. The partnership aims to modernize scheduling efficiency, improve aircraft turnaround, and expand regional connectivity.",
-      "takeaway": "Pan-African airline consolidation under proven operators elevates regional MRO standards and passenger throughput across emerging aviation corridors.",
-      "source": "FlightGlobal",
-      "url": "https://www.flightglobal.com/airlines/2026/12/ethiopian-airlines-to-take-over-management-of-newly-rebranded-airmozambique/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Naval Defense",
-      "headline": "US Navy Expeditionary Mobile Base USS Hershel 'Woody' Williams Spotted Near Cuba Amid Heightened Tensions",
-      "summary": "Cruise passengers observed the US Navy expeditionary mobile base USS Hershel 'Woody' Williams patrolling off the coast of Cuba over the Christmas holiday. The deployment occurs amid rising regional security anxieties and naval posturing in the Caribbean basin.",
-      "takeaway": "Forward-deployed amphibious staging assets provide rapid-response logistical support for expeditionary strike groups in contested maritime zones.",
+      "tag": "Defense Strike Ops",
+      "headline": "US used refueling, intelligence, fighter aircraft in Cuba strikes",
+      "summary": "Gen. Dan Caine confirmed that U.S. forces executed precision airstrikes in Havana using four F-35A Lightning fighter jets. The operation was heavily supported by dedicated intelligence and aerial refueling aircraft to secure target vectors.",
+      "takeaway": "Highlights advanced 5th-generation stealth combat deployment and networked logistics efficiency in modern strike operations.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/news/2026/12/26/us-navy-ship-spotted-off-cuba-as-fears-of-military-strike-mount/"
+      "url": "https://www.defensenews.com/air/2026/12/28/us-used-refueling-intelligence-fighter-aircraft-in-cuba-strikes/"
     },
     {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "F1 Aero",
-      "headline": "Cadillac F1 Campaign Hampered by Persistent Infrastructure Constraints and Complex Brake System Deficits",
-      "summary": "Cadillac's debut 2026 Formula 1 season was severely compromised by recurring brake reliability issues stemming from foundational infrastructure limitations. Sergio Perez's team faced prolonged component resolution times due to a lack of institutional depth and workshop redundancy compared to established constructor rivals.",
-      "takeaway": "Advanced motorsport engineering demands massive upfront capital expenditure in simulation and metallurgical validation facilities before competitive parity can be achieved.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/what-cadillacs-ongoing-brake-issues-says-about-its-infrastructure/10885051/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "motorsport",
-      "priority": false,
-      "tag": "Power Unit Engineering",
-      "headline": "Honda Attributes Aston Martin Partnership Struggles to 50% Retirement Rate in F1 2026 Campaign",
-      "summary": "Honda detailed the root causes behind its difficult maiden technical partnership with Aston Martin, which yielded 23 retirements and a 50% mechanical failure rate across the 2026 season. The Silverstone-based outfit finished ahead of only Cadillac in the constructors' standings under the latest power unit regulations.",
-      "takeaway": "Integration bottlenecks under hyper-complex hybrid powertrain regulations continue to punish new manufacturer-team alliances during regulatory reset years.",
-      "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/honda-details-why-it-struggled-in-f1-2026/10885001/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
-    },
-    {
-      "category": "general",
+      "category": "aerospace",
       "priority": true,
-      "tag": "Mining Safety",
-      "headline": "Parliamentary Panel Highlights Severe Directorate General of Mines Safety Staff Shortage Following Bengal Blast",
-      "summary": "Following the tragic Chinakuri mine explosion in West Bengal which claimed 42 lives, a parliamentary committee issued warnings regarding acute staff shortages within the Directorate General of Mines Safety (DGMS). Rescue operations have entered their 14th day with 20 miners still feared trapped beneath debris.",
-      "takeaway": "Regulatory understaffing in hazardous industrial sectors severely compromises safety audits, elevating catastrophe risks and operational liabilities for mining majors.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/west-bengal/parliamentary-panel-warns-about-dgms-staff-shortage-two-weeks-after-chinakuri-mine-blast/article71861388.ece"
+      "tag": "UAV Interceptors",
+      "headline": "Pentagon offers $300K prize for interceptors to destroy jet-powered drones",
+      "summary": "The Pentagon has launched an aggressive initiative offering a $300,000 prize to develop advanced interceptors capable of neutralizing high-speed jet-powered drones. This capability targets emerging aerial threats increasingly deployed by state actors like Russia and Iran.",
+      "takeaway": "Accelerates venture-backed defense tech innovation cycles focusing on low-cost kinetic counter-UAS architectures.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/industry/techwatch/2026/12/28/pentagon-offers-300k-prize-for-interceptors-to-destroy-jet-powered-drones/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Defense Tech Sprints",
+      "headline": "Inside the Pringles-fueled weekend sprints feeding Europe’s defense tech",
+      "summary": "European defense technology hackathons in Paris are drawing builders to rapidly prototype hardware and software solutions. Participants are focusing on physical engineering tasks to bolster European defense resilience and support Ukraine.",
+      "takeaway": "Reflects the growing integration of agile, startup-style dual-use tech sprints into traditional European defense procurement pipelines.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/europe/2026/12/28/inside-the-pringles-fueled-weekend-sprints-feeding-europes-defense-tech/"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Infra Disruptions",
-      "headline": "Srinagar Records Highest Single-Day Snowfall in Over a Decade, Crippling Power Grids and Airport Operations",
-      "summary": "Srinagar received nearly 30 cm of snow in a single day, marking its heaviest winter precipitation in over ten years. The extreme weather snapped power distribution lines, uprooted trees, and forced the cancellation of all flight operations at Srinagar airport until midday.",
-      "takeaway": "Severe meteorological anomalies present immediate logistics bottlenecks for regional transit networks and strain emergency municipal utility responses.",
-      "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/srinagar-snowfall-highest-in-20-years-flight-disruptions-safety/article71861258.ece"
+      "tag": "Global Geopolitics",
+      "headline": "Putin admits Russian missile strayed into Finnish airspace",
+      "summary": "President Vladimir Putin acknowledged that a Russian projectile supposedly bound for Ukraine penetrated deep into Finnish and NATO airspace on December 23. The incident has raised acute defense readiness concerns across Nordic borders.",
+      "takeaway": "Heightens cross-border security friction and prompts accelerated air-defense monitoring protocols among eastern NATO members.",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/7b66a3f1-dd5a-4e67-9bec-3a2a1e0963ed?syn-25a6b1a6=1"
+    },
+    {
+      "category": "general",
+      "priority": false,
+      "tag": "Cybersecurity Fraud",
+      "headline": "Complaints against illegal loan apps more than double in 4 years: Govt",
+      "summary": "Government data revealed that cybercrime complaints related to illegal digital lending applications rose to 66,772 in the first 10 months of 2026. This compares with 54,771 complaints logged in 2025 and 29,142 in 2023.",
+      "takeaway": "Underscores intensifying regulatory scrutiny and enforcement requirements across digital financial marketplaces and app stores.",
+      "source": "Business Standard",
+      "url": "https://www.business-standard.com/economy/news/complaints-against-illegal-loan-apps-more-than-double-in-4-years-govt-126122800942_1.html"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,280.40",
-        "change": "-0.96%",
+        "value": "25,199.65",
+        "change": "-0.75%",
         "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "82,179.20",
-        "change": "-0.95%",
+        "value": "82,007.16",
+        "change": "-0.62%",
         "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "62,977.10",
-        "change": "-0.02%",
+        "value": "62,719.30",
+        "change": "-1.06%",
         "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "12.65",
-        "change": "-3.18%",
-        "up": false
+        "value": "13.17",
+        "change": "+1.71%",
+        "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,430.93",
-        "change": "+1.54%",
+        "value": "7,418.97",
+        "change": "+0.55%",
         "up": true
       },
       {
         "name": "NASDAQ",
-        "value": "25,187.15",
-        "change": "+1.78%",
+        "value": "25,090.63",
+        "change": "+0.25%",
         "up": true
       },
       {
         "name": "DOW JONES",
-        "value": "50,539.15",
-        "change": "+1.52%",
+        "value": "50,481.92",
+        "change": "+0.75%",
         "up": true
       },
       {
         "name": "NIKKEI 225",
-        "value": "60,245.04",
-        "change": "-0.61%",
-        "up": false
+        "value": "60,755.81",
+        "change": "+1.35%",
+        "up": true
       }
     ],
     "movers": [
       {
         "symbol": "BEL",
-        "change": "-2.72%",
+        "change": "-2.95%",
         "up": false
       },
       {
         "symbol": "HAL",
-        "change": "-0.86%",
+        "change": "-3.34%",
         "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "-2.03%",
+        "change": "-1.18%",
         "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.50%",
+        "change": "-1.23%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "-0.60%",
+        "change": "-1.17%",
         "up": false
       }
     ]
