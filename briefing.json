@@ -1,173 +1,183 @@
 {
-  "generated_ist": "30 Dec 2026 · 12:28 PM IST",
-  "atis_code": "INFO CHARLIE",
+  "generated_ist": "01 Jan 2027 · 06:00 AM IST",
+  "atis_code": "INFO ECHO",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "Capital Markets",
-      "headline": "Motilal Oswal Upgrades BSE and NSE Earnings Estimates on Options Turnover Surge",
-      "summary": "Motilal Oswal raised earnings projections for key capital market stocks, citing an 86% surge in average daily options-premium turnover following Sebi's closing-auction revisions. The brokerage reaffirmed bullish targets, positioning BSE and NSE at Rs 5,100 and Rs 3,000 respectively.",
-      "takeaway": "Broader retail options participation continues to structurally underwrite high-margin cash flows for domestic exchange infrastructure providers.",
+      "tag": "NSE Flows",
+      "headline": "India's SME IPO Market Raises Rs 10,315 Crore in 2026 with SEBI Overhauling Framework",
+      "summary": "India's SME IPO market recorded 215 listings raising Rs 10,315 crore in 2026, with Grover Jewells leading gainers at 484.7%. SEBI responded by halving the minimum SME application size to Rs 1 lakh and introducing stricter capitalization rules.",
+      "takeaway": "Lower entry barriers will sustain retail participation while tighter monitoring improves overall asset quality in secondary listings.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/stocks-to-buy-in-2027-motilal-oswal-raises-earnings-estimates-for-bse-nse-2-other-capital-market-stocks-check-target-prices/slideshow/137157584.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/up-to-480-returns-10-sme-ipos-that-delivered-bumper-wealth-to-investors-in-2026/slideshow/137215412.cms"
     },
     {
       "category": "equities",
       "priority": true,
-      "tag": "Infrastructure Orders",
-      "headline": "Ashoka Buildcon Secures Rs 2,758 Crore Jaipur Metro Phase II Contracts",
-      "summary": "Ashoka Buildcon shares rallied nearly 9% after its joint venture secured letters of acceptance for two Jaipur Metro Phase II packages valued at a combined Rs 2,758.31 crore. The infrastructure mandates feature rigorous 36-month execution timelines for elevated viaducts and stations.",
-      "takeaway": "Substantial order-book replenishment provides medium-term revenue visibility, helping counteract recent 12-month corrections in heavy civil construction counters.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/ashoka-buildcon-share-price-jumps-9-on-rs-2-758-crore-order-win-but-stock-down-37-in-2026-experts-decode-key-levels-11798606905261.json"
-    },
-    {
-      "category": "equities",
-      "priority": false,
-      "tag": "FII Inflows",
-      "headline": "Consumer Services and IT Top Foreign Institutional Inflows Through CY26",
-      "summary": "NSDL data indicates foreign portfolio investors deployed capital across 10 distinct sectors in CY26, with seven drawing net inflows exceeding Rs 1,000 crore. Consumer Services led aggregate allocations at Rs 19,591 crore, closely backed by institutional commitments to IT and Capital Goods.",
-      "takeaway": "Selective FII accumulation reflects defensive preference for cash-generative consumer franchises alongside structural tech service exporters.",
+      "tag": "Nifty Derivatives",
+      "headline": "Sensex Slips Over 300 Points and Nifty Falls Below 25,200 Amid Middle East Oil Shock",
+      "summary": "Indian benchmark indices opened lower as geopolitical tensions in the Middle East pushed Brent crude up 7% to $90.2 a barrel. All major sectoral indices traded in the red tracking weak global cues and surging Treasury yields.",
+      "takeaway": "Near-term margin pressures and imported inflation risks will likely keep institutional investors defensive across cyclical sectors.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/fiis-favourite-it-among-10-sectors-that-attracted-foreign-money-in-cy26/slideshow/137137159.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/live-blog/bse-sensex-today-nifty50-stock-market-live-updates-gift-nifty-hdfc-bank-cupid-share-price-01-january-2027/liveblog/137213925.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Tax & Regulation",
-      "headline": "IRFC Tax Demand Plummets to Rs 50,000 From Rs 397 Crore Pre-Budget",
-      "summary": "Indian Railway Finance Corporation shares advanced 3% after authorities slashed its legacy GST dispute tax liability from Rs 397 crore down to a nominal Rs 50,000. Analysts, however, advise caution across railway PSUs ahead of Union Budget 2027 allocations.",
-      "takeaway": "The drastic relief removes a major overhang on the company's balance sheet, though cyclical railway earnings remain sensitive to fiscal outlay shifts.",
+      "tag": "Corporate Actions",
+      "headline": "IRCTC Declares Rs 6 Interim Dividend and Kama Holdings Announces Rs 350 Crore Buyback",
+      "summary": "IRCTC set January 1 as the record date for an interim dividend of Rs 6 per share alongside Kama Holdings' Rs 350 crore share buyback execution. Both corporate actions highlight cash-return strategies for shareholders at the start of 2027.",
+      "takeaway": "Such capital allocation moves provide strong downside support and dividend yield appeal for retail and institutional portfolios.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/irfc-gst-notice-tax-demand-cut-to-rs-50-000-from-rs-397-crore-stock-rises-3-buy-sell-or-hold-before-budget-2027-11798604684174.json"
+      "url": "https://www.livemint.com/market/stock-market-news/dividend-buyback-record-date-today-1st-january-2027-irctc-kama-holdings-check-details-history-11798771642865.html"
+    },
+    {
+      "category": "equities",
+      "priority": false,
+      "tag": "Aviation Earnings",
+      "headline": "SpiceJet Delays Overdue Q1 FY27 Results to January 30 Amid Ongoing Funding Constraints",
+      "summary": "SpiceJet pushed its overdue June-quarter earnings release to January 30 as auditor SRGA conducts reviews following the sudden resignation of Kalyaniwalla & Mistry LLP. The carrier is actively seeking 55 billion rupees to stabilize its balance sheet.",
+      "takeaway": "Persistent audit delays and cash burn heighten credit risks, weighing heavily on creditor confidence and peer valuation multiples.",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Precious Metals",
-      "headline": "Gold Prices Drop 36% From January Records on Global Rate Hike Pressures",
-      "summary": "Gold bullion has tumbled more than 17% over the course of 2026, marking a steep 36% correction from its January all-time high amid aggressive monetary tightening. Traders are closely tracking upcoming Federal Reserve meeting minutes to gauge terminal interest rate trajectories.",
-      "takeaway": "Soaring yields and stronger fiat alternatives have heavily pressured safe-haven assets, prompting portfolio reallocations away from precious commodities.",
+      "tag": "Global Macro",
+      "headline": "US Treasury Yields Hit Multi-Decade Highs as Brent Crude Jumps Above $90 on Middle East Risks",
+      "summary": "The 10-year US Treasury benchmark ended 2026 at its highest level since 1999 amid sticky inflation fears, while Brent crude climbed 7% to $90.2 a barrel following renewed US-Iran conflict speculations. The dollar index simultaneously posted its best yearly gain in a decade.",
+      "takeaway": "Elevated global yields and expensive energy imports will restrict RBI's monetary easing space and pressure the rupee exchange rate.",
       "source": "Mint",
-      "url": "https://www.livemint.com/market/commodities/gold-prices-crash-over-36-from-jan-2026-record-high-can-rates-bounce-back-in-2027-forecast-by-expert-11798608474255.json"
+      "url": "https://www.livemint.com/market/us-treasury-benchmark-ends-the-year-at-highest-level-since-1999-11798754544347.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Global Sanctions",
-      "headline": "A7 Network Emerges as Primary Financial Conduit for Russian Sanction Evasion",
-      "summary": "Investigations reveal that payment network A7 has engineered sophisticated cross-border channels to sustain funding for military operations in Ukraine. The platform plays an instrumental role in routing capital around Western economic restrictions.",
-      "takeaway": "Ongoing leakage through alternative financial networks underscores the persistent challenge of enforcing strict multi-jurisdictional trade embargoes.",
+      "tag": "Trade Wars",
+      "headline": "US Imposes 35% Tariff on Canadian Vehicles and Bans Chinese Cars, Escalating Global Trade Friction",
+      "summary": "President Trump enacted a 35% tariff on Canadian automotive imports and signed legislation banning Chinese cars from the US market. These aggressive protectionist measures threaten massive supply chain disruptions across the $2 trillion North American auto corridor.",
+      "takeaway": "Global automotive OEMs will face acute cost inflation and structural supply re-routing, impacting cross-border manufacturing margins.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/70e3d1df-0d74-40a1-848f-1680c4747a46?syn-25a6b1a6=1"
+      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense Tech",
-      "headline": "US Department of Defense Seeks X-Ray Drone Swarms for WMD Detection",
-      "summary": "The U.S. military has issued a formal requirement for autonomous drone swarms outfitted with advanced X-ray scanning payloads. The initiative aims to detect concealed nuclear warheads and other high-consequence weapons of mass destruction.",
-      "takeaway": "Integration of high-resolution radiation sensors into miniaturized UAV platforms marks a major doctrinal shift in tactical counter-proliferation operations.",
+      "tag": "Defense EW & Satellites",
+      "headline": "Ukraine Seeks Urgent Starlink Substitute as Russian Electronic Warfare Jams Frontline Drones",
+      "summary": "Ukrainian front-line forces report mounting drone losses as intense Russian electronic warfare successfully disrupts Starlink satellite links and slows data throughput. European defense agencies are scrambling to finance and deploy resilient satellite communication alternatives.",
+      "takeaway": "The vulnerability of commercial mega-constellations to sophisticated jamming highlights an urgent need for hardened military tactical satcom architectures.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/industry/techwatch/2026/12/29/dod-want-swarms-of-x-ray-drones-to-detect-nuclear-bombs/"
+      "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "Export Markets",
-      "headline": "Bangladesh Air Force Procures Chengdu J-10CE Fighters to Modernize Fleet",
-      "summary": "Bangladesh has formalized an acquisition agreement with Chengdu Aircraft Corporation to purchase J-10CE multirole fighter jets. This procurement significantly expands Beijing's footprint as a primary aerospace systems exporter across South Asia.",
-      "takeaway": "Regional defense procurement shifts highlight expanding Chinese aerospace market penetration at the expense of traditional Western and Russian suppliers.",
+      "tag": "Space Tech & Propulsion",
+      "headline": "DARPA Initiates Study on Asteroid Mining for In-Space Rocket Propellant Production",
+      "summary": "The US Defense Advanced Research Projects Agency launched an exploratory program to harvest rocket propellant directly from near-Earth asteroids. The initiative aims to lower the logistical mass penalty of launching chemical fuel from Earth's gravity well.",
+      "takeaway": "Successful in-space resource utilization could fundamentally transform deep-space mission economics and alter long-term aerospace procurement.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/29/bangladesh-turns-to-china-for-fighter-jets-to-modernize-its-air-force/"
+      "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/"
+    },
+    {
+      "category": "aerospace",
+      "priority": false,
+      "tag": "Strategic Nuclear Posture",
+      "headline": "Pentagon Report Highlights China's Transition Toward Launch-on-Warning Nuclear Posture",
+      "summary": "A newly released Pentagon assessment reveals Beijing is shifting operational parameters toward a 'launch-on-warning' nuclear strategy. Arms control analysts warn this compressed decision window significantly elevates inadvertent escalation risks during crises.",
+      "takeaway": "Heightened nuclear readiness will drive increased US and Indo-Pacific allied investments in space-based infrared early-warning satellite constellations.",
+      "source": "Defense News",
+      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Management",
-      "headline": "Red Bull Secures Team Principal Laurent Mekies on Long-Term Deal Through 2031",
-      "summary": "Red Bull has locked in key leadership stability by extending Team Principal Laurent Mekies' contract through the end of 2031. This follows Max Verstappen's landmark multi-year extension keeping the driver with the Milton Keynes outfit until 2030.",
-      "takeaway": "Securing top technical and managerial leadership early insulates the outfit against aggressive paddock poaching under upcoming regulatory frameworks.",
+      "tag": "F1 Aero & Power Units",
+      "headline": "Cadillac F1 Project Faces Strict Time Constraints as Factory Construction Ramps Up in Indiana",
+      "summary": "Sergio Perez noted that Cadillac's new F1 venture cannot afford long-term development delays given the compressed regulatory timeline. The TWG Motorsports and General Motors partnership is scaling up its Fishers factory to build proprietary power units.",
+      "takeaway": "Building an independent ICE and chassis simultaneously under cost cap rules requires exceptional engineering execution to avoid back-of-the-grid penalties.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/red-bull-ties-down-two-more-key-f1-figures-after-max-verstappen-and-laurent-mekies/10885384/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "MotoGP Safety",
-      "headline": "Marc Marquez Offers Technical Guidance to Alleviate Rider Fatigue and Calendar Stress",
-      "summary": "Retiring MotoGP icon Marc Marquez has expressed willingness to advise series promoters on mitigating extreme physical strain caused by expanded race calendars. Growing injury tallies have reignited paddock debates regarding sustainable scheduling.",
-      "takeaway": "Addressing workload attrition is critical for maintaining grid health and preserving premier talent longevity against relentless commercial expansion.",
+      "tag": "F1 Power Unit Development",
+      "headline": "Red Bull Power Trains Tops FIA ADUO Rankings Following Internal Combustion Engine Review",
+      "summary": "The FIA's initial Additional Development and Upgrade Opportunities assessment ranked Red Bull ahead of rivals like Mercedes. The evaluation specifically focused on internal combustion engine refinements executed independently of full power unit assemblies.",
+      "takeaway": "Targeted ICE optimization under the ADUO framework gives powertrain manufacturers crucial performance leverage ahead of upcoming regulatory resets.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/motogp/news/marc-marquez-ready-to-help-motogp-take-better-care-of-riders-if-they-need-my-advice-i-will-try-to-h/10885445/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": true,
-      "tag": "Macro Weather",
-      "headline": "Persistent El Nino Conditions Threaten Indian Rabi Crop Yields Through May 2027",
-      "summary": "The Indian government informed Parliament that strong El Nino meteorological conditions are projected to persist through March-May 2027. The abnormal weather pattern poses severe downside risks to core Rabi season staple harvests including wheat, mustard, and lentils.",
-      "takeaway": "Prolonged agricultural stress introduces domestic food inflation vulnerabilities that could constrain future monetary policy easing by the Reserve Bank.",
+      "tag": "India Policy & Sports",
+      "headline": "President Assents to National Anti-Doping Amendment Bill, Criminalizing PED Supply Networks",
+      "summary": "The Indian government notified the Presidential assent given on December 31, 2026, to the National Anti-Doping (Amendment) Bill. The legislation officially criminalizes the commercial supply and distribution of performance-enhancing drugs across the country.",
+      "takeaway": "Strict penal provisions will align Indian sports governance with global WADA standards and deter illicit pharmaceutical distribution rings.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/parliament-winter-session-2026-lok-sabha-rajya-sabha-bjp-congress-debate-live-updates-december-30-2026/article71871175.ece"
+      "url": "https://www.thehindu.com/news/national/president-gives-assent-to-national-anti-doping-amendment-bill-supply-of-peds-criminalised/article71878956.ece"
     },
     {
       "category": "general",
       "priority": false,
-      "tag": "Cybersecurity",
-      "headline": "Google Reports Theft of Core Artificial Intelligence Code in Holiday Cyber Breach",
-      "summary": "Google confirmed that proprietary source code for advanced AI systems was compromised during a sophisticated cyber-attack over the Christmas period. The breach highlights escalating security vulnerabilities targeting frontier technology developers.",
-      "takeaway": "Accelerating commercial adoption of artificial intelligence models is drawing increasingly aggressive state-backed and criminal intellectual property espionage.",
-      "source": "BBC News",
-      "url": "https://www.bbc.co.uk/news/articles/cw3dd82971jgo"
+      "tag": "Geopolitics & Trade",
+      "headline": "US Trade Representative Highlights Interim Bilateral Trade Agreement with India as Major 2026 Win",
+      "summary": "USTR Greer formally listed the substantial conclusion of the interim bilateral trade agreement with India, announced by Prime Minister Modi and President Trump in Miami on December 14, among key 2026 milestones. The framework resolves several long-standing tariff disputes.",
+      "takeaway": "Institutionalized bilateral trade pacts provide export certainty and enhance manufacturing supply chain integration between Washington and New Delhi.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/ustr-greer-lists-trade-deal-with-india-among-concrete-wins-in-2026/article71878862.ece"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,202.10",
-        "change": "-0.29%",
+        "value": "25,241.75",
+        "change": "-0.27%",
         "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "82,119.51",
-        "change": "-0.08%",
+        "value": "81,899.22",
+        "change": "-0.43%",
         "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "62,688.75",
-        "change": "-0.26%",
+        "value": "62,771.65",
+        "change": "-0.30%",
         "up": false
       },
       {
         "name": "INDIA VIX",
-        "value": "13.01",
-        "change": "-0.69%",
-        "up": false
+        "value": "13.45",
+        "change": "+0.60%",
+        "up": true
       }
     ],
     "global": [
       {
         "name": "S&P 500",
-        "value": "7,393.40",
-        "change": "-0.51%",
+        "value": "7,265.61",
+        "change": "-1.73%",
         "up": false
       },
       {
         "name": "NASDAQ",
-        "value": "24,936.33",
-        "change": "-1.00%",
+        "value": "24,493.17",
+        "change": "-1.78%",
         "up": false
       },
       {
         "name": "DOW JONES",
-        "value": "50,455.94",
-        "change": "-0.16%",
+        "value": "49,520.80",
+        "change": "-1.85%",
         "up": false
       },
       {
@@ -180,27 +190,27 @@
     "movers": [
       {
         "symbol": "BEL",
-        "change": "+0.11%",
-        "up": true
+        "change": "-1.01%",
+        "up": false
       },
       {
         "symbol": "HAL",
-        "change": "-0.31%",
+        "change": "-0.70%",
         "up": false
       },
       {
         "symbol": "INFOSYS",
-        "change": "-0.11%",
-        "up": false
-      },
-      {
-        "symbol": "RELIANCE",
-        "change": "+0.07%",
+        "change": "+0.11%",
         "up": true
       },
       {
+        "symbol": "RELIANCE",
+        "change": "-0.19%",
+        "up": false
+      },
+      {
         "symbol": "HDFC BANK",
-        "change": "-1.24%",
+        "change": "-0.74%",
         "up": false
       }
     ]
