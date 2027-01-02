@@ -1,174 +1,154 @@
 {
-  "generated_ist": "01 Jan 2027 · 12:56 PM IST",
-  "atis_code": "INFO ECHO",
+  "generated_ist": "02 Jan 2027 · 06:00 AM IST",
+  "atis_code": "INFO FOXTROT",
   "motorsport_schedule": [],
   "items": [
     {
       "category": "equities",
       "priority": true,
-      "tag": "NSE Flows",
-      "headline": "NSE market cap surges to Rs 501 lakh crore in 2026 despite Nifty 50 declining 3.1%",
-      "summary": "India's NSE market capitalisation increased by 5.9% in 2026 to reach Rs 501 lakh crore, up from Rs 474 lakh crore in 2025, even though the benchmark Nifty 50 fell 3.1%. Simultaneously, the SME IPO market recorded 215 listings raising Rs 10,315 crore, with top performers like Grover Jewells surging 484.7%.",
-      "takeaway": "Broader market breadth and robust primary issuance offset headline index consolidation, pointing to sustained domestic retail and institutional participation across small- and mid-cap segments.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/nse-market-cap-rises-by-6-to-rs-501-lakh-crore-in-2026-despite-niftys-3-fall-key-highlights-11798781285337.html"
+      "tag": "IPO Outlook",
+      "headline": "India's Record 2026 Mainboard IPO Run Raises ₹1.98 Lakh Crore With ₹2 Lakh Crore Awaiting Approval",
+      "summary": "India successfully raised ₹1,97,887 crore across 141 mainboard IPOs in 2026, with fresh capital accounting for nearly half of the proceeds. A robust pipeline of approximately ₹2 lakh crore in offerings awaits regulatory approval, setting up a busy 2027 featuring marquee names like PhonePe, Razorpay, and Zepto.",
+      "takeaway": "Primary market liquidity remains exceptionally strong, providing sustained deployment avenues for domestic institutional investors despite secondary market volatility.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/ipo-outlook-2027-141-ipos-raised-rs-1-98-lakh-cr-in-2026-will-indias-record-run-continue-phonepe-razorpay-in-focus-11798866602005.html"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Fixed Income",
-      "headline": "IndiaBonds expects 50 bps more RBI tightening, targets 5-7 year G-Secs",
-      "summary": "IndiaBonds co-founder Vishal Goenka projects at least 50 bps of additional RBI tightening to push the repo rate to 6.5% or higher ahead of an extended pause. He favors positioning in 5-7 year government securities and select 2-3 year corporate bonds offering yields of 10-11%.",
-      "takeaway": "Fixed-income investors should lock in high yields in quality corporate paper before the terminal rate is reached.",
+      "tag": "IT Sector Laggards",
+      "headline": "Nifty IT Index Slips 16% in 2026 as Emkay and Nomura Gauge Turnaround and 2027 Upside Potential",
+      "summary": "The Nifty IT index dropped 16% in 2026 with seven of ten constituents closing in negative territory. Analysts from Nomura have identified selective heavyweights like TCS, Infosys, and Coforge with upside potential of up to 67%, while Emkay maintains cautious stances on select laggards.",
+      "takeaway": "Depressed valuations offer long-term accumulation zones for institutional portfolios, conditional on macroeconomic recovery in key Western enterprise tech spend markets.",
       "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/beyond-rate-cuts-what-will-shape-indias-fixed-income-markets-in-2027/articleshow/137217277.cms"
+      "url": "https://economictimes.indiatimes.com/markets/stocks/news/7-biggest-it-stock-losers-of-2026-are-infosys-ltm-and-others-ripe-for-a-turnaround-check-target-prices/slideshow/137241236.cms"
     },
     {
       "category": "equities",
       "priority": false,
-      "tag": "Sector Rotation",
-      "headline": "Defensive stocks stumble in 2026 as tech and consumer leaders correct up to 24%",
-      "summary": "Traditional defensive heavyweights lagged through 2026, with Infosys falling 24%, BPCL dropping 23%, and TCS sliding 22%. Meanwhile, consumer names like ITC and Hindustan Unilever declined 16% and 9% respectively, as safe-haven flows rotated out of established large-cap anchors.",
-      "takeaway": "Valuation compression in historical safety plays signals a shifting risk appetite toward high-growth small caps and specialized cyclicals.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/gold-wasnt-the-only-safe-haven-to-disappoint-in-2026-these-6-defensive-stocks-also-fell-up-to-24/slideshow/137216990.cms"
+      "tag": "Infrastructure Capex",
+      "headline": "IRCON International JV Secures ₹920 Crore Ahmedabad Metro Order Amid 71% Correction From Peak",
+      "summary": "IRCON shares drew fresh investor attention after its 51% joint venture with Patel Infra Engineering bagged a ₹919.62 crore Ahmedabad Metro construction contract. Despite this major order win, the stock remains down nearly 70% from its July 2024 highs amid broader sector moderation in railway execution.",
+      "takeaway": "Order book replenishment provides vital revenue visibility for state-owned engineering firms, though near-term execution timelines remain critical for margin recovery.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/stock-market-news/ircon-international-shares-to-be-in-focus-as-jv-bags-rs-920-crore-gujarat-metro-order-stock-down-71-from-peak-11798810682808.html"
     },
     {
       "category": "equities",
-      "priority": true,
-      "tag": "Corporate Earnings",
-      "headline": "SpiceJet delays overdue June-quarter results to January 30 amid auditor exit and funding crunch",
-      "summary": "SpiceJet has postponed its Q1 earnings release to January 30 while auditor SRGA reviews financial statements, following the December 5 resignation of Kalyaniwalla & Mistry LLP over missing documentation. The distressed carrier is seeking 55 billion rupees in funding to stabilize operations.",
-      "takeaway": "Persistent governance and liquidity overhangs continue to depress investor confidence in the aviation sector's tier-two operators.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/earnings/spicejet-delays-overdue-june-quarter-results-amid-funding-crisis/articleshow/137213754.cms"
+      "priority": false,
+      "tag": "Copper Tariffs",
+      "headline": "Trump's 15% Copper Tariff Sparks Global Price Rally, Testing Polycab and KEI Industries Margins",
+      "summary": "A newly imposed 15% US tariff on copper imports has triggered an acute global commodity price rally, directly impacting Indian cable manufacturers like Polycab, KEI Industries, and RR Kabel. While higher realizations could support top-line revenue, input cost inflation poses immediate margin compression risks.",
+      "takeaway": "Downstream electrical and cabling plays will need agile pass-through pricing mechanisms to protect operating margins against volatile raw material cost curves.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/explained-how-polycab-kei-and-rr-kabel-could-face-margin-pressure-as-trump-s-15-copper-tariff-sends-prices-soaring-11798817586086.html"
     },
     {
       "category": "macro",
       "priority": true,
-      "tag": "Global Macro",
-      "headline": "US markets face 2027 headwinds from 16.4% projected profit growth, AI spending, and 5.04% 10-year yield",
-      "summary": "Following a 2026 where US earnings rose 34% but the S&P 500 gained only 8.4%, analysts project 16.4% profit growth for 2027. Key macro risks include elevated AI capital expenditure, rising Federal Reserve rate paths, a 5.04% 10-year Treasury yield, and looming tariff structures.",
-      "takeaway": "Higher risk-free rates globally are forcing institutional portfolios to reassess equity risk premiums and geographic diversification.",
-      "source": "The Economic Times",
-      "url": "https://economictimes.indiatimes.com/markets/stocks/news/2027-us-markets-outlook-10-factors-indian-investors-cannot-ignore/articleshow/137216468.cms"
+      "tag": "Global Energy Shock",
+      "headline": "Renewed West Asia Hostilities Push Brent Crude Above $90 as Petronet LNG Invokes Force Majeure",
+      "summary": "Escalating military strikes by the US and Israel against Iran have driven Brent crude past the $90 threshold, compounding supply tightness from 2026 where prices spiked up to $126. Concurrently, Petronet LNG invoked force majeure due to severe Strait of Hormuz shipping disruptions and Qatari production infrastructure damage.",
+      "takeaway": "Sustained high energy input costs threaten India's current account deficit and domestic manufacturing margins, prompting defensive portfolio positioning toward energy-secured assets.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/petronet-lng-invokes-force-majeure-qatar-supply-uncertainty-raises-concerns-over-indias-gas-imports-11798800995228.html"
     },
     {
       "category": "macro",
       "priority": false,
-      "tag": "Trade Wars",
-      "headline": "Trump escalates North American trade tensions by imposing 35% tariff on Canadian automotive imports",
-      "summary": "US President Trump announced a 35% tariff on Canadian cars, drawing swift rebukes and threatening to heavily disrupt the world's second-largest automotive sector. The move intensifies regional trade friction and stokes fears of an inflation-driven affordability crisis.",
-      "takeaway": "Cross-border supply chains in the automotive sector face severe cost pressures that could impact component manufacturers globally.",
+      "tag": "Critical Minerals",
+      "headline": "US Project Vault Faces Headwinds as $12 Billion Critical Minerals Scheme Struggles for Import Deals",
+      "summary": "The United States' $12 billion Project Vault initiative has encountered significant friction in securing binding import agreements for strategic metals. Despite acute geopolitical anxiety over supply chain resilience, the scheme has had limited impact on pricing stability across global metal markets.",
+      "takeaway": "Industrial consumers must continue navigating fragmented supply chains and volatile spot markets for key transition and defense minerals without government-backed pricing floors.",
       "source": "Financial Times",
-      "url": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1"
-    },
-    {
-      "category": "macro",
-      "priority": false,
-      "tag": "Geopolitics",
-      "headline": "Oil prices climb over 6% on Middle East escalation risks and anticipated US strikes on Iran",
-      "summary": "Crude benchmarks spiked following reports that President Trump discussed resuming major combat operations against Iran during high-level meetings. Although Trump noted 'nothing imminent,' market speculation over potential supply disruptions drove immediate volatility.",
-      "takeaway": "Energy markets remain hyper-sensitive to geopolitical headlines, directly feeding back into domestic Indian import bill and inflation projections.",
-      "source": "Financial Times",
-      "url": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800"
+      "url": "https://www.ft.com/content/bffc22de-4530-4c97-9213-6dac391d81a5"
     },
     {
       "category": "aerospace",
       "priority": true,
-      "tag": "Defense & EW",
-      "headline": "Ukraine and NATO allies urgently seek Starlink alternatives as Russian electronic warfare jams terminals",
-      "summary": "Ukrainian frontline forces report increasing drone losses and severely throttled SpaceX Starlink connectivity due to intensified Russian electronic warfare jamming. The operational bottleneck has accelerated European initiatives to field resilient sovereign satellite alternatives to Elon Musk's constellation.",
-      "takeaway": "The vulnerability of commercial mega-constellations to military-grade jamming highlights an urgent defense requirement for hard-encrypted tactical satcom networks.",
+      "tag": "Defense & Airspace Disruption",
+      "headline": "US-Israel Airstrikes on Iran Trigger Regional Escalation and International Flight Rerouting",
+      "summary": "Following a prolonged lull, US and Israel launched major military strikes against Iran utilizing heavy non-nuclear munitions, plunging the region into renewed geopolitical turmoil. In response, carriers including Air India, Air India Express, and IndiGo announced widespread international flight delays, cancellations, and reroutings across Gulf corridors.",
+      "takeaway": "Aviation turbine fuel (ATF) cost spikes and extended flight paths over West Asian airspace will significantly elevate operating expenditures for commercial airlines.",
       "source": "Defense News",
-      "url": "https://www.defensenews.com/global/europe/2026/12/31/slowed-by-spacex-jammed-by-russia-ukraine-and-allies-need-a-starlink-satellite-substitute-fast/"
+      "url": "https://www.defensenews.com/news/your-marine-corps/2027/01/01/us-israel-launch-new-airstrikes-against-iran-after-months-long-lull-in-fighting/"
     },
     {
       "category": "aerospace",
       "priority": false,
-      "tag": "ISRO & Space",
-      "headline": "DARPA investigates asteroid mining for deep-space rocket propellant architecture",
-      "summary": "The US Defense Advanced Research Projects Agency has initiated exploratory research into extracting water and propellant minerals from near-Earth asteroids. Proponents argue that sourcing orbital fuel directly from space bodies would exponentially lower payload logistics costs for interplanetary missions.",
-      "takeaway": "Long-term commercial and military space exploration is shifting focus toward in-situ resource utilization (ISRU) to bypass heavy Earth-launch mass constraints.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/space/2026/12/31/darpa-explores-mining-asteroids-for-rocket-propellant/"
-    },
-    {
-      "category": "aerospace",
-      "priority": false,
-      "tag": "Global Defense",
-      "headline": "Pentagon report warns China is advancing toward a 'launch-on-warning' strategic nuclear posture",
-      "summary": "A newly released US defense assessment highlights that Beijing is actively pursuing a high-readiness nuclear posture that could execute retaliatory strikes upon early warning detection. Arms control analysts warn that compressing decision-making windows drastically increases the risk of catastrophic escalation.",
-      "takeaway": "Shifts in Indo-Pacific nuclear doctrines necessitate increased regional intelligence-surveillance-reconnaissance (ISR) spending and robust early-warning architecture.",
-      "source": "Defense News",
-      "url": "https://www.defensenews.com/global/asia-pacific/2026/12/31/china-pursues-launch-on-warning-nuclear-posture-new-pentagon-report-says/"
+      "tag": "Commercial Space",
+      "headline": "Anthropic's 74% Valuation Surge Sets High Bar for Tech Sector Profitability Ahead of OpenAI 2027 IPO",
+      "summary": "Anthropic's robust 74% equity rally highlights intense investor appetite for frontier artificial intelligence infrastructure, alongside warning signs regarding scaling compute costs and profitability. These market dynamics establish crucial valuation benchmarks for OpenAI as it prepares for a highly anticipated 2027 public offering.",
+      "takeaway": "Venture capital and institutional tech allocations remain directly tethered to the compute-efficiency ratios and margin sustainability of generative AI foundational models.",
+      "source": "Livemint",
+      "url": "https://www.livemint.com/market/ipo/us-markets-anthropics-74-rally-comes-with-3-warning-signs-for-openais-2027-ipo-what-investors-should-watch-11798865862286.html"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Aero",
-      "headline": "Cadillac F1 project battles strict time constraints in building infrastructure and custom power units",
-      "summary": "Driver Sergio Perez has cautioned that the TWG Motorsports and General Motors partnership cannot afford long-term delays as they race against time in Formula 1. The American-backed entity is aggressively developing a sprawling new factory in Fishers, Indiana, while simultaneously engineering an in-house power unit for upcoming regulatory cycles.",
-      "takeaway": "Entering F1 under tight technical deadlines requires unprecedented capital expenditure and rapid technological scaling to bridge the performance gap with incumbent works teams.",
+      "tag": "F1 Powertrain Regs",
+      "headline": "FIA Reports Noticeable Performance Gains from 2027 F1 Powertrain Tweaks Over Winter Development",
+      "summary": "Formula 1's single-seater director Nikolas Tombazis confirmed that regulatory powertrain adjustments for the 2027 season will deliver a noticeable performance difference based on early driver telemetry. Teams are projected to unlock over 40 brake horsepower (bhp) across the winter development cycle to counter the battery-charge dominance seen in early 2026 rounds.",
+      "takeaway": "Power unit manufacturers are prioritizing aggressive thermal efficiency and energy recovery deployments to maximize usable lap-time deltas under the revised regulatory framework.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/we-are-against-time-why-cadillac-had-to-stop-thinking-long-term/10885764/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/f1/news/fia-2027-f1-tweaks-will-make-noticeable-difference/10885891/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
     },
     {
       "category": "motorsport",
       "priority": false,
-      "tag": "F1 Aero",
-      "headline": "Red Bull secures top FIA ranking in first ADUO evaluation period based on internal combustion gains",
-      "summary": "Red Bull emerged ahead of rival Mercedes in the initial FIA Additional Development and Upgrade Opportunities (ADUO) assessment period. The evaluation specifically measured internal combustion engine enhancements rather than the complete power unit assembly, highlighting Red Bull's independent powertrain development capabilities.",
-      "takeaway": "Power unit development under current regulations continues to provide subtle competitive advantages ahead of major upcoming technical overhauls.",
+      "tag": "MotoGP Heritage",
+      "headline": "Ducati Absorbs Shock Retirement of Eight-Time MotoGP World Champion Marc Marquez",
+      "summary": "Ducati successfully navigated the abrupt departure of eight-time MotoGP world champion Marc Marquez, who announced his retirement in Valencia following a dominant title run capped at Portimao. The manufacturer's poise underscores deep structural depth as the premier motorcycle racing series transitions into a new competitive era.",
+      "takeaway": "Team marketing strategies and rider developmental lineups will undergo substantial restructuring to fill the commercial void left by one of the sport's defining icons.",
       "source": "Autosport",
-      "url": "https://www.autosport.com/f1/news/how-red-bull-made-major-strides-with-its-f1-engine-without-aduo-upgrades/10885705/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-F1&utm_term=News&utm_content=uk"
+      "url": "https://www.autosport.com/motogp/news/farewell-to-the-great-marc-marquez/10885844/?utm_source=RSS&utm_medium=referral&utm_campaign=RSS-MOTOGP&utm_term=News&utm_content=uk"
     },
     {
       "category": "general",
       "priority": true,
-      "tag": "Global Intelligence",
-      "headline": "Over 60 killed and dozens missing after massive avalanche buries Gurez village in Jammu and Kashmir",
-      "summary": "Rescue operations led by eight Army teams have recovered bodies and rescued 107 survivors following a devastating avalanche in the Gurez sector of Bandipora. Severe weather and heavy snowfall continue to impede logistics, prompting the Jammu and Kashmir government to cancel New Year events and issue alerts across 12 districts.",
-      "takeaway": "Extreme Himalayan weather events demand advanced predictive disaster mitigation frameworks and reinforced high-altitude logistical infrastructure.",
+      "tag": "Disaster Response",
+      "headline": "Kashmir Avalanche Death Toll Reaches 72 With 10 Missing as Indian Army Intensifies Gurez Valley Rescues",
+      "summary": "Rescue operations have been aggressively scaled up across Jammu, Kashmir, and Ladakh after a series of devastating avalanches pushed the confirmed death toll to 72, leaving 10 individuals missing. Severe communication grid failures and heavy snow accumulation have severely hampered accessibility to remote settlements in Bandipora's Gurez Valley.",
+      "takeaway": "High-altitude logistics and emergency response infrastructure require immediate technological upgrades to mitigate weather-induced isolation in sensitive border sectors.",
       "source": "The Hindu",
-      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/jammu-kashmir-bandipora-gurez-avalanche-death-toll-rescue-operations-weather-today-live-updates-january-1-2027/article71878842.ece"
+      "url": "https://www.thehindu.com/news/national/jammu-and-kashmir/army-intensifies-rescue-operations-in-avalanche-hit-gurez-valley-in-jk/article71882716.ece"
     },
     {
       "category": "general",
-      "priority": false,
-      "tag": "Trade & Supply",
-      "headline": "China cuts provisional import tariffs on 936 product categories under new January 2027 trade rules",
-      "summary": "Beijing's implementation of reduced import duties on nearly a thousand product lines effective January 1 is expected to impact global trade flows. The policy change opens potential export avenues for Indian manufacturers operating in pharmaceuticals, specialty chemicals, steel, and agricultural processing.",
-      "takeaway": "Lowered Chinese import barriers create tactical export opportunities for select Asian suppliers navigating shifting bilateral trade agreements.",
-      "source": "Mint",
-      "url": "https://www.livemint.com/market/stock-market-news/chinas-new-trade-rules-from-january-1-2027-which-sectors-and-stocks-could-be-affected-check-winners-losers-l-11798772566055.html"
+      "priority": true,
+      "tag": "Urban Infrastructure",
+      "headline": "Karnataka Government Imposes 20% Surge Pricing Cap on App-Based Taxis Across Greater Bengaluru",
+      "summary": "The Karnataka government has officially capped cab surge pricing at a maximum of 20% over base rates and revised minimum fare structures across all vehicle categories. The new regulations apply immediately to taxi operations throughout Bengaluru and within a 40 km radius of the Greater Bengaluru Authority (GBA) limits.",
+      "takeaway": "Ride-hailing aggregators will face margin adjustments and algorithmic re-engineering to comply with state-enforced tariff caps while retaining driver network incentives.",
+      "source": "The Hindu",
+      "url": "https://www.thehindu.com/news/national/karnataka/karnataka-caps-cab-surge-pricing-at-20-revises-minimum-fares-across-vehicle-categories/article71880640.ece"
     }
   ],
   "indices": {
     "india": [
       {
         "name": "NIFTY 50",
-        "value": "25,326.50",
-        "change": "+0.07%",
-        "up": true
+        "value": "25,275.50",
+        "change": "-0.14%",
+        "up": false
       },
       {
         "name": "BSE SENSEX",
-        "value": "82,312.41",
-        "change": "+0.08%",
-        "up": true
+        "value": "82,228.83",
+        "change": "-0.02%",
+        "up": false
       },
       {
         "name": "NIFTY BANK",
-        "value": "62,936.00",
-        "change": "-0.04%",
+        "value": "62,838.00",
+        "change": "-0.19%",
         "up": false
       },
       {
         "name": "INDIA VIX",
         "value": "13.37",
-        "change": "+0.00%",
-        "up": true
+        "change": "-0.04%",
+        "up": false
       }
     ],
     "global": [
@@ -200,7 +180,7 @@
     "movers": [
       {
         "symbol": "BEL",
-        "change": "-0.50%",
+        "change": "-0.38%",
         "up": false
       },
       {
@@ -210,17 +190,17 @@
       },
       {
         "symbol": "INFOSYS",
-        "change": "-0.54%",
+        "change": "-1.14%",
         "up": false
       },
       {
         "symbol": "RELIANCE",
-        "change": "-0.73%",
+        "change": "-0.02%",
         "up": false
       },
       {
         "symbol": "HDFC BANK",
-        "change": "-0.26%",
+        "change": "-0.64%",
         "up": false
       }
     ]
